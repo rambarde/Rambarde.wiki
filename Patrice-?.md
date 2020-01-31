@@ -1,0 +1,5 @@
+[Home](https://github.com/Amaury-F/rambarde/wiki) > [Personnages](https://github.com/Amaury-F/rambarde/wiki#personnages) > [Patrice ?](https://github.com/Amaury-F/rambarde/wiki/Patrice-%3F)
+## Définition
+"Patrice ?" fait partie des forces du mal. Il souhaite le retour de [Gora](https://github.com/Amaury-F/rambarde/wiki/Gora). C'est un imposteur qui prend le rôle de [Patrice](https://github.com/Amaury-F/rambarde/wiki/Patrice) à [La Guilde™](https://github.com/Amaury-F/rambarde/wiki/La-Guilde%E2%84%A2) afin de garder en œil sur les activités de [Théodore](https://github.com/Amaury-F/rambarde/wiki/Th%C3%A9odore) et possiblement de les mener, lui et ses [clients](https://github.com/Amaury-F/rambarde/wiki/Clients), à leur perte.
+
+Son déguisement en faux Patrice est particulièrement rudimentaire mais personne ne se rend compte de la supercherie. 
