@@ -1,9 +1,9 @@
-[Home](https://github.com/Amaury-F/rambarde/wiki) > [Phases de jeu](https://github.com/Amaury-F/rambarde/wiki#phases-de-jeu) > [Expéditions](https://github.com/Amaury-F/rambarde/wiki/Exp%C3%A9ditions) > [Combat](https://github.com/Amaury-F/rambarde/wiki/Combat)
+[Home](https://github.com/rambarde/rambarde/wiki) > [Phases de jeu](https://github.com/rambarde/rambarde/wiki#phases-de-jeu) > [Expéditions](https://github.com/rambarde/rambarde/wiki/Exp%C3%A9ditions) > [Combat](https://github.com/rambarde/rambarde/wiki/Combat)
 ## Définition
 
-Les combats font partie intégrante du jeu. Ils opposent les [clients](https://github.com/Amaury-F/rambarde/wiki/Clients) aux [monstres](https://github.com/Amaury-F/rambarde/wiki/Monstres). Ils se jouent au tour par tour.
+Les combats font partie intégrante du jeu. Ils opposent les [clients](https://github.com/rambarde/rambarde/wiki/Clients) aux [monstres](https://github.com/rambarde/rambarde/wiki/Monstres). Ils se jouent au tour par tour.
 
-[Théodore](https://github.com/Amaury-F/rambarde/wiki/Th%C3%A9odore) est en retrait. Il influe sur les combats de manière indirecte.
+[Théodore](https://github.com/rambarde/rambarde/wiki/Th%C3%A9odore) est en retrait. Il influe sur les combats de manière indirecte.
 
 Dans un combat, nous distinguons 3 phases. L'ensemble des 3 phases est appelé un tour de jeu.
 * Phase composition
@@ -11,7 +11,7 @@ Dans un combat, nous distinguons 3 phases. L'ensemble des 3 phases est appelé u
 * Phase résolution
 
 ## Conditions de victoire et de défaite
-Les clients gagnent si l'endurance ("points de vie") de chaque monstre tombe à 0. Ils progressent dans l'[expédition](https://github.com/Amaury-F/rambarde/wiki/Exp%C3%A9ditions). S'il s'agissait du dernier combat, l'expédition est gagnée et les récompenses sont importantes.
+Les clients gagnent si l'endurance ("points de vie") de chaque monstre tombe à 0. Ils progressent dans l'[expédition](https://github.com/rambarde/rambarde/wiki/Exp%C3%A9ditions). S'il s'agissait du dernier combat, l'expédition est gagnée et les récompenses sont importantes.
 
 Les monstres gagnent si l'endurance de chaque client tombe à 0. L'expédition est perdue, les clients ne sont pas satisfaits et les gains sont très limités.
 
@@ -24,24 +24,24 @@ La scène de combat est affichée (les clients à gauche, face aux monstres à d
 
 La barre d'endurance (de points de vie) est affichée en dessous de chaque combattant. 
 
-La [roue des compétences](https://github.com/Amaury-F/rambarde/wiki/Roue-des-comp%C3%A9tences) de chaque client et monstre est affichée. Elle indique quelle [compétence](https://github.com/Amaury-F/rambarde/wiki/Comp%C3%A9tences) va être utilisée par chacun des combattants à la fin du tour. 
+La [roue des compétences](https://github.com/rambarde/rambarde/wiki/Roue-des-comp%C3%A9tences) de chaque client et monstre est affichée. Elle indique quelle [compétence](https://github.com/rambarde/rambarde/wiki/Comp%C3%A9tences) va être utilisée par chacun des combattants à la fin du tour. 
 
-Les clients et monstres peuvent subir et/ou infliger des [statuts](https://github.com/Amaury-F/rambarde/wiki/Statuts), également affichés.
+Les clients et monstres peuvent subir et/ou infliger des [statuts](https://github.com/rambarde/rambarde/wiki/Statuts), également affichés.
 
 Théodore est affiché en arrière-plan.
 
 ## Phase composition
-Au cours de cette phase, le joueur choisit quels [morceaux](https://github.com/Amaury-F/rambarde/wiki/Morceaux) il souhaite jouer et dans quel ordre. Ces choix s'effectuent via un menu déroulant apparaissant en bas de l'écran. Ce menu comprend 2 volets, le joueur peut switcher librement entre ces volets.
+Au cours de cette phase, le joueur choisit quels [morceaux](https://github.com/rambarde/rambarde/wiki/Morceaux) il souhaite jouer et dans quel ordre. Ces choix s'effectuent via un menu déroulant apparaissant en bas de l'écran. Ce menu comprend 2 volets, le joueur peut switcher librement entre ces volets.
 
 Quand il est prêt, le joueur appuie sur un bouton de validation. On passe alors à la prochaine phase. Il y a un popup si on clique sur validation sans avoir joué de morceau “Voulez-vous vraiment passer un tour sans jouer de morceau?”.
 
 ### Volet morceaux
 
-C'est ici que le joueur choisit quel(s) morceau(x) il souhaite jouer et dans quel ordre. Il peut choisir parmi les morceaux innés (effets simples, généralistes) et les morceaux des [instruments](https://github.com/Amaury-F/rambarde/wiki/Instruments) équipés (effets spécialisés, puissants). Il ne pourra utiliser les morceaux que de l'un des deux instruments équipés au cours du tour. 
+C'est ici que le joueur choisit quel(s) morceau(x) il souhaite jouer et dans quel ordre. Il peut choisir parmi les morceaux innés (effets simples, généralistes) et les morceaux des [instruments](https://github.com/rambarde/rambarde/wiki/Instruments) équipés (effets spécialisés, puissants). Il ne pourra utiliser les morceaux que de l'un des deux instruments équipés au cours du tour. 
 
 Le joueur a accès à une timeline sur lesquels il peut drag’n’drop les morceaux et les réarranger : cela correspond aux morceaux qu’il va utiliser. Quand il drag’n’drop un morceau sur cette timeline, il clique ensuite sur la cible de ce morceau sur la scène de combat (_exemple : pour redonner 5 PV à l’archer, on drag’n’drop la compétence de soin dans la timeline, puis on clique sur l’archer_). Le nombre de slots de cette timeline représente le nombre de morceaux que le joueur va pouvoir jouer ce tour-ci.
 
-Utiliser un morceau ne réalise pas tout de suite son effet. Il ajoute d’abord sa mélodie à la [partition](https://github.com/Amaury-F/rambarde/wiki/Partition). On dit donc que chaque morceau “coûte” de la place sur la partition. 
+Utiliser un morceau ne réalise pas tout de suite son effet. Il ajoute d’abord sa mélodie à la [partition](https://github.com/rambarde/rambarde/wiki/Partition). On dit donc que chaque morceau “coûte” de la place sur la partition. 
 
 [Comment fonctionne le volet morceaux en vidéo (00:27)](https://www.youtube.com/watch?v=DaNjhMuh0Yc&feature=youtu.be)
 

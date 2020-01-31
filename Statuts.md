@@ -1,12 +1,12 @@
-[Home](https://github.com/Amaury-F/rambarde/wiki) > [Phases de jeu](https://github.com/Amaury-F/rambarde/wiki#phases-de-jeu) > [Expéditions](https://github.com/Amaury-F/rambarde/wiki/Exp%C3%A9ditions) > [Combats](https://github.com/Amaury-F/rambarde/wiki/Combat) > [Statuts](https://github.com/Amaury-F/rambarde/wiki/Statuts)
+[Home](https://github.com/rambarde/rambarde/wiki) > [Phases de jeu](https://github.com/rambarde/rambarde/wiki#phases-de-jeu) > [Expéditions](https://github.com/rambarde/rambarde/wiki/Exp%C3%A9ditions) > [Combats](https://github.com/rambarde/rambarde/wiki/Combat) > [Statuts](https://github.com/rambarde/rambarde/wiki/Statuts)
 
 ## Définition
 
-Un statut est une altération passive infligée à un [client](https://github.com/Amaury-F/rambarde/wiki/Clients) ou à un [monstre](https://github.com/Amaury-F/rambarde/wiki/Monstres) lors d'un [combat](https://github.com/Amaury-F/rambarde/wiki/Combat).
+Un statut est une altération passive infligée à un [client](https://github.com/rambarde/rambarde/wiki/Clients) ou à un [monstre](https://github.com/rambarde/rambarde/wiki/Monstres) lors d'un [combat](https://github.com/rambarde/rambarde/wiki/Combat).
 
-Les différents statuts sont de durée variable (fixe, jusqu'à guérison, jusqu'à la fin de l'[expédition](https://github.com/Amaury-F/rambarde/wiki/Exp%C3%A9ditions)...). 
+Les différents statuts sont de durée variable (fixe, jusqu'à guérison, jusqu'à la fin de l'[expédition](https://github.com/rambarde/rambarde/wiki/Exp%C3%A9ditions)...). 
 
-Les statuts peuvent affecter les [statistiques](https://github.com/Amaury-F/rambarde/wiki/Statistiques) ou le comportement des monstres et clients.
+Les statuts peuvent affecter les [statistiques](https://github.com/rambarde/rambarde/wiki/Statistiques) ou le comportement des monstres et clients.
 
 ## Liste complète des statuts
 
