@@ -127,7 +127,7 @@ Les statuts peuvent affecter les [statistiques](https://github.com/rambarde/ramb
         <tr>
             <td>15</td>
             <td>Chaotique</td>
-            <td>Le combattant affecté choisit une cible aléatoire parmi l'intégralité des combattants (clients et monstres) lorsqu'il utilise ses compétences.</td>
+            <td>Le combattant affecté choisit une cible aléatoire parmi l'intégralité des combattants (clients et monstres) lorsqu'il utilise ses compétences. Un combattant chaotique ignore les marques (ID 21).</td>
             <td>✔️</td>
             <td>✔️</td>
         </tr>
@@ -156,6 +156,20 @@ Les statuts peuvent affecter les [statistiques](https://github.com/rambarde/ramb
             <td>19</td>
             <td>Riposte</td>
             <td>À chaque que le combattant affecté est ciblé par une compétence d'un monstre, il contre-attaque avec la compétence [NOM] [ID].</td>
+            <td>❌</td>
+            <td>❌</td>
+        </tr>
+        <tr>
+            <td>20</td>
+            <td>Déstabilisé</td>
+            <td>La cible effectue ses compétences avec 30% de précision en moins. </td>
+            <td>✔️</td>
+            <td>✔️</td>
+        </tr>
+        <tr>
+            <td>21</td>
+            <td>Marqué</td>
+            <td>La cible est toujours prise pour cible par le camp adverse. Si plusieurs combattants du même camp sont marqués, seuls ceux-ci peuvent être pris pour cible.</td>
             <td>❌</td>
             <td>❌</td>
         </tr>
