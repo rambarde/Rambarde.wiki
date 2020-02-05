@@ -3,27 +3,44 @@
 
 La Guilde™ est l'établissement géré par [Théodore](https://github.com/rambarde/rambarde/wiki/Th%C3%A9odore). Il est le hub central du jeu. Depuis la Guilde™, le joueur peut gérer l'entreprise, préparer ses [clients](https://github.com/rambarde/rambarde/wiki/Clients) et partir en [expédition](https://github.com/rambarde/rambarde/wiki/Exp%C3%A9ditions).
 
-## Menus
+## Généralités
+Dans La Guilde™, le joueur peut accéder à tout menu à tout moment en cliquant sur l'élément de décor correspondant OU sur la liste des boutons (qui représente la liste des menus). Ces deux formes de navigation rendent la scène de La Guilde™ ergonomique.
 
-### Clients
+![Schéma de l'écran de Guilde](https://imagizer.imageshack.com/img924/2760/pMXEFp.png) <br>
+_Sur ce schéma il n'y a pas la liste des menus, qu'il faudrait rajouter, ainsi que le bouton PRÊT._
 
+Quand un menu est ouvert (chaque menu est une boîte de dialogue qui vient se superposer à la scène), on peut également naviguer d'un menu à un autre via une barre de navigation redirigeant vers tous les autres menus. Ainsi, un joueur voulant accéder à 2 menus différents (ou switcher entre plusieurs menus) peut le faire rapidement, sans avoir à repasser par l'écran général de Guide. Cette barre peut se trouver sur le côté, au-dessus, ou en-dessous des fenêtres. Exemple de ce type de navigation dans _Darkest Dungeon_ :
+
+![Exemple de navigation de menu à menu (Darkest Dungeon)](https://imagizer.imageshack.com/img923/6131/0B2AIM.png)
+
+## Bouton prêt
+Un bouton prêt est présent en bas de l’écran. Il faut cliquer sur prêt pour lancer l’expédition **à condition d’avoir déjà choisi une équipe et un parcours**. Deux icônes sont présentes sur le bouton, représentant l’équipe et le parcours, qui sont grisées et qui réagissent en fonction de la complétion ou non des conditions.
+* Si aucune condition n’est remplie, cliquer sur le bouton prêt highlight les éléments de décor qui redirigent vers la composition des équipes + le choix des parcours.
+* Si 1 des 2 conditions est remplie, cliquer sur le bouton ouvre directement la fenêtre correspondant à la condition non remplie.
+* Si les 2 conditions sont remplies, cliquer sur le bouton lance l’expédition.
+
+***
+## ⚠️ Menu clients
+**Ce menu est très important car le joueur doit ABSOLUMENT s'y rendre pour pouvoir lancer l'expédition suivante.** Il doit doit y avoir un feedback adapté sur l'écran de Guilde pour inciter le joueur à se rendre sur ce menu pour choisir une équipe tant qu'il ne l'a pas fait (un point d'exclamation qui clignote par exemple).
 * Consultation et gestion des clients (quelle [classe](https://github.com/rambarde/rambarde/wiki/Classes) ils veulent jouer, quelles [compétences](https://github.com/rambarde/rambarde/wiki/Comp%C3%A9tences), quelles [statistiques](https://github.com/rambarde/rambarde/wiki/Statistiques), etc).
 * Consultation et attribution des équipements ([armes](https://github.com/rambarde/rambarde/wiki/Armes) et [armures](https://github.com/rambarde/rambarde/wiki/Armures)).
 
-### Carte
-
+## ⚠️ Menu carte
+**Ce menu est très important car le joueur doit ABSOLUMENT s'y rendre pour pouvoir lancer l'expédition suivante.** Il doit doit y avoir un feedback adapté sur l'écran de Guilde pour inciter le joueur à se rendre sur ce menu pour choisir un parcours tant qu'il ne l'a pas fait (un point d'exclamation qui clignote par exemple).
 * Consultation des [parcours](https://github.com/rambarde/rambarde/wiki/Parcours) disponibles pour y mener la prochaine [expédition](https://github.com/rambarde/rambarde/wiki/Exp%C3%A9ditions).
 * Choix d'une expédition.
 
-### Commandes
+## Menu boutique
 
 * Consultation et achat (et vente ?) des armes, armures et [instruments](https://github.com/rambarde/rambarde/wiki/Instruments).
 
-### Amélioration des parcours
+## Menu amélioration des parcours
 
 * Le joueur peut dépenser de l'[or](https://github.com/rambarde/rambarde/wiki/Or) pour [améliorer les parcours](https://github.com/rambarde/rambarde/wiki/Exp%C3%A9ditions#am%C3%A9lioration-des-parcours), modifiant ainsi les expéditions qui y prennent place.
 * Consultation et achat de nouveaux parcours.
 
-### Répertoire et instruments
+## Répertoire et instruments
 
 * Consultation et sélection des [morceaux](https://github.com/rambarde/rambarde/wiki/Morceaux) et des instruments.
+
+## Synthèse : Diagramme des menus
