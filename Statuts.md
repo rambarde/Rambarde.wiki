@@ -22,14 +22,14 @@ Les statuts peuvent affecter les [statistiques](https://github.com/rambarde/ramb
         <tr>
             <td>0</td>
             <td>Régénération</td>
-            <td>La cible récupère 15% de son endurance au début de son tour.</td>
+            <td>La cible récupère une partie de son endurance au début de son tour.</td>
             <td>✔️</td>
             <td>❌</td>
         </tr>
         <tr>
             <td>1</td>
             <td>Poison</td>
-            <td>La cible perd 15% de son endurance au début de son tour.</td>
+            <td>La cible perd une partie de son endurance au début de son tour.</td>
             <td>❌</td>
             <td>✔️</td>
         </tr>
@@ -50,7 +50,7 @@ Les statuts peuvent affecter les [statistiques](https://github.com/rambarde/ramb
         <tr>
             <td>4</td>
             <td>Implacable</td>
-            <td>La prochaine compétence de la cible est utilisée à 100% de chances de critiques. Si la cible est aussi affectée par un bonus / malus aux chances de critique, celui-ci n'est pas affiché et ses effets sont écrasés par ceux d'Implacable. Cependant, il continue à se réduire naturellement comme n'importe quel bonus / malus.</td>
+            <td>La prochaine compétence de la cible est utilisée à 100% de précision et de chances de critiques. Si la cible est aussi affectée par un bonus aux chances de critique, celui-ci n'est pas affiché et ses effets sont écrasés par ceux d'Implacable. Cependant, il continue à se réduire naturellement comme n'importe quel bonus.</td>
             <td>✔️</td>
             <td>❌</td>
         </tr>
@@ -64,14 +64,14 @@ Les statuts peuvent affecter les [statistiques](https://github.com/rambarde/ramb
         <tr>
             <td>6</td>
             <td>Précipitation</td>
-            <td>La cible joue en premier, même si elle n'a pas été influencée par Théodore. Si plusieurs combattants sont affectés, ils jouent tous en premier selon l'ordre "Théodore de gauche à droite" puis "les autres de gauche à droite", et les autres combattants agissent selon l'ordre classique.</td>
+            <td>La cible joue en premier, même si elle n'a pas été influencée par Théodore. Si plusieurs combattants sont affectés, ils jouent tous en premier selon l'ordre "Théodore de gauche à droite" puis "les autres de gauche à droite", et les autres combattants agissent selon l'ordre classique. Si Précipitation est appliqué sur un combattant déjà affecté par Traînard, celui-ci est soigné de ce dernier.</td>
             <td>❌</td>
             <td>❌</td>
         </tr>
         <tr>
             <td>7</td>
             <td>Traînard</td>
-            <td>La cible joue en dernier, même si elle a été influencée par Théodore. Si plusieurs combattants sont affectés, d'abord les autres combattants agissent selon l'ordre classique, puis les traînards jouent selon l'ordre "Théodore de gauche à droite" suivi de "les autres de gauche à droite".</td>
+            <td>La cible joue en dernier, même si elle a été influencée par Théodore. Si plusieurs combattants sont affectés, d'abord les autres combattants agissent selon l'ordre classique, puis les traînards jouent selon l'ordre "Théodore de gauche à droite" suivi de "les autres de gauche à droite". Si Traînard est appliqué sur un combattant déjà affecté par Précipitation, celui-ci est soigné de ce dernier.</td>
             <td>❌</td>
             <td>❌</td>
         </tr>
@@ -155,7 +155,7 @@ Les statuts peuvent affecter les [statistiques](https://github.com/rambarde/ramb
         <tr>
             <td>19</td>
             <td>Riposte</td>
-            <td>À chaque que le combattant affecté est ciblé par une compétence d'un monstre, il contre-attaque avec la compétence [NOM] [ID].</td>
+            <td>À chaque fois que le combattant affecté est ciblé par une compétence d'un monstre, il contre-attaque avec la compétence [NOM] [ID].</td>
             <td>❌</td>
             <td>❌</td>
         </tr>
