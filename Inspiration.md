@@ -1,3 +1,5 @@
+[Home](https://github.com/rambarde/rambarde/wiki) > [Phases de jeu](https://github.com/rambarde/rambarde/wiki#phases-de-jeu) > [Expéditions](https://github.com/rambarde/rambarde/wiki/Exp%C3%A9ditions) > [Combats](https://github.com/rambarde/rambarde/wiki/Combat) > [Inspiration](https://github.com/rambarde/rambarde/wiki/Inspiration)
+
 ## Définition
 
 L'inspiration est une ressource à la disposition de [Théodore](https://github.com/rambarde/rambarde/wiki/Th%C3%A9odore), qui le renforce et peut être dépensée pour jouer des [morceaux](https://github.com/rambarde/rambarde/wiki/Morceaux) plus puissants, qui en échange remplissent la jauge Ahuil.
