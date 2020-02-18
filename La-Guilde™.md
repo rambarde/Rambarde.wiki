@@ -33,7 +33,7 @@ On peut résumer la navigation sur le menu de Guilde par ce diagramme :
 
 ![Schéma du menu équipe](https://imagizer.imageshack.com/img924/7940/eE6HFr.png)
 
-## ⚠️ Menu carte (ou expédition)
+## ⚠️ Menu expédition
 **Ce menu est très important car le joueur doit ABSOLUMENT s'y rendre pour pouvoir lancer l'expédition suivante. Il doit doit y avoir un feedback adapté sur l'écran de Guilde pour inciter le joueur à se rendre sur ce menu pour choisir un parcours tant qu'il ne l'a pas fait (un point d'exclamation qui clignote par exemple).**
 * Consultation des [parcours](https://github.com/rambarde/rambarde/wiki/Parcours) disponibles pour y mener la prochaine [expédition](https://github.com/rambarde/rambarde/wiki/Exp%C3%A9ditions).
 * Achat de nouveaux parcours.
@@ -42,13 +42,13 @@ On peut résumer la navigation sur le menu de Guilde par ce diagramme :
 
 ![Schéma du menu carte](https://imagizer.imageshack.com/img924/1971/nE3g6f.png)
 
-## Menu boutique (ou commandes)
+## Menu boutique
 
 * Consultation et achat (et vente ?) des armes, armures et [instruments](https://github.com/rambarde/rambarde/wiki/Instruments).
 
 ![Schéma du menu boutique](https://imagizer.imageshack.com/img921/3227/1QDaMW.png)
 
-## Menu instruments (ou Théodore)
+## Menu Théodore
 
 * Consultation et sélection des [morceaux](https://github.com/rambarde/rambarde/wiki/Morceaux) et des instruments.
 
