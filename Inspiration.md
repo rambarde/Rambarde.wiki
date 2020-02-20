@@ -19,5 +19,5 @@ Durant la [phase composition](https://github.com/rambarde/rambarde/wiki/Combat#p
 ## Économie
 
 Théodore obtient de l'inspiration lorsqu'il utilise des morceaux de Tier 1 et que ceux-ci sont joués correctement par le joueur. Chacun apporte une valeur fixe d'inspiration, spécifique à chaque morceau. Lorsque le joueur rate une mélodie, Théodore perd une valeur fixe d'inspiration, commune à tous les morceaux.
-Jouer des morceaux de Tier 2 et 3 consomme de l'inspiration et remplissement la jauge de Transe (toutes deux valeurs spécifiques à chaque morceau). Lorsque que celle-ci est pleine, le joueur peut placer le morceau de Transe sur la partition. Jouer le morceau de Transe vide immédiatement l'intégralité de la jauge.
+Jouer des morceaux de Tier 2 et 3 consomme de l'inspiration et remplissement la jauge de Transe (toutes deux valeurs spécifiques à chaque morceau). Lorsque que celle-ci est pleine, le joueur peut placer le [morceau de Transe](https://github.com/rambarde/rambarde/wiki/Morceaux#morceaux-de-transe) sur la partition. Jouer le morceau de Transe vide immédiatement l'intégralité de la jauge.
 L'inspiration et la jauge de Transe se conservent d'un combat à l'autre, mais pas d'une expédition à l'autre.
