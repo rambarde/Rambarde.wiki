@@ -15,6 +15,7 @@ Ce wiki fait office de Game Design Document. D'ici, vous pouvez accéder à tout
      *  Les [faux combats](https://github.com/rambarde/rambarde/wiki/Faux-combats)
      *  Les [combats](https://github.com/rambarde/rambarde/wiki/Combat)
           *  Les [roues des compétences](https://github.com/rambarde/rambarde/wiki/Roue-des-comp%C3%A9tences)
+          *  L'[inspiration](https://github.com/rambarde/rambarde/wiki/Inspiration)
           *  La [partition](https://github.com/rambarde/rambarde/wiki/Partition)
           *  Les [statuts](https://github.com/rambarde/rambarde/wiki/Statuts)
 
