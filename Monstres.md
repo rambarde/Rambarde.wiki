@@ -3,8 +3,12 @@
 
 Les monstres sont les ennemis que doivent affronter les [clients](https://github.com/rambarde/rambarde/wiki/Clients) lors des [combats](https://github.com/rambarde/rambarde/wiki/Combat). 
 
-À chaque monstre est attribuée une [race](https://github.com/rambarde/rambarde/wiki/Races), qui détermine le pool de [compétences](https://github.com/rambarde/rambarde/wiki/Comp%C3%A9tences) que le monstre peut utiliser ainsi que ses [statistiques](https://github.com/rambarde/rambarde/wiki/Statistiques).
+À chaque monstre sont associées ses [statistiques](https://github.com/rambarde/rambarde/wiki/Statistiques) de base, ainsi que le pool de [compétences](https://github.com/rambarde/rambarde/wiki/Comp%C3%A9tences) qui lui seront disponibles. Quelques compétences sont choisies parmi ce pool et agencées pour composer la [roue de compétences](https://github.com/rambarde/rambarde/wiki/Roue-des-comp%C3%A9tences) du monstre.
 
-## Liste complète des monstres
+## Monstres de la forêt
 
-et là on met tout
+les trucs
+
+## Monstres de la crypte
+
+les machins
