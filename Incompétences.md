@@ -5,6 +5,161 @@ Une incompétence est une case sur la [roue des compétences](https://github.com
 
 Les [monstres](https://github.com/rambarde/rambarde/wiki/Monstres) n'ont pas d'incompétence.
 
-## Liste complète des incompétences
+## Incompétences communes
 
-et là on met tout
+Tous les clients, quelle que soit leur classe, peuvent utiliser une de ces incompétences.
+
+<table>
+    <tr>
+        <td><b>ID</b></td>
+        <td><b>Nom</b></td>
+        <td><b>Flavor</b></td>
+        <td><b>Effet</b></td>
+    </tr>
+    <tr>
+        <td>0</td>
+        <td>Trébuchement</td>
+        <td>“Ouille”</td>
+        <td>Aucun effet</td>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>Tête en l’air</td>
+        <td>“Ah, c’était mon tour là ?”</td>
+        <td>Aucun effet</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>Rattrapage de justesse</td>
+        <td>“C’est pas passé loin...” </td>
+        <td>ATQ 100% ; un ennemi</td>
+    </tr>
+    <tr>
+        <td>3</td>
+        <td>Erreur bête </td>
+        <td>“Fichtre !” </td>
+        <td>ATQ 100% ; soi-même</td>
+    </tr>
+    <tr>
+        <td>4</td>
+        <td>Ligaments croisés </td>
+        <td>*Bruits de douleur*</td>
+        <td>ATQ 25% + <i>Traînard 2</i> ; soi-même</td>
+    </tr>
+    <tr>
+        <td>5</td>
+        <td>Hésitation </td>
+        <td>“J’le sens pas trop là…” </td>
+        <td><i>Inapte 1</i> ; soi-même</td>
+    </tr>
+    <tr>
+        <td>6</td>
+        <td>Peur bleue </td>
+        <td>“Mais… Ce sont de vrais monstres ?!” </td>
+        <td><i>Déstabilisé 5</i> ; soi-même</td>
+    </tr>
+    <tr>
+        <td>7</td>
+        <td>Acouphène </td>
+        <td>“Quoi ? J’entends plus rien !” </td>
+        <td><i>Assourdi 5</i> ; soi-même</td>
+    </tr>
+</table>
+
+## Incompétences de classe
+
+Chaque client possède deux incompétences possibles supplémentaires selon sa classe.
+
+<table>
+    <tr>
+        <td><b>ID</b></td>
+        <td><b>Classe</b></td>
+        <td><b>Nom</b></td>
+        <td><b>Flavor</b></td>
+        <td><b>Effet</b></td>
+    </tr>
+    <tr>
+        <td>8</td>
+        <td>Paladin</td>
+        <td>Gonflé à bloc</td>
+        <td>“J’ai rien senti !” </td>
+        <td>Soin 100% + PROT ⮝⮝⮝ ; soi-même</td>
+    </tr>
+    <tr>
+        <td>9</td>
+        <td>Paladin</td>
+        <td>Dégonflé </td>
+        <td>“C’est pas moi j’ai rien fait pardon” </td>
+        <td>PROT ⮟⮟⮟ ; soi-même + <i>Marqué 2</i> ; un allié</td>
+    </tr>
+    <tr>
+        <td>10</td>
+        <td>Capitaine</td>
+        <td>Discours de maître </td>
+        <td>“Mes amis, c’est aujourd’hui que nous entrons dans l’Histoire !”</td>
+        <td>ATQ ⮝⮝ + PROT ⮝⮝ + CRIT ⮝⮝ ; tous les alliés</td>
+    </tr>
+    <tr>
+        <td>11</td>
+        <td>Capitaine</td>
+        <td>Discours pas super </td>
+        <td>“Ok c’est mal barré mais ça va aller hein” </td>
+        <td>PROT ⮟⮟ ; tous les alliés</td>
+    </tr>
+    <tr>
+        <td>12</td>
+        <td>Duelliste</td>
+        <td>Prise de confiance </td>
+        <td>“Laissez-moi faire.”</td>
+        <td> ATQ ⮝⮝⮝ + PROT ⮝⮝⮝ + CRIT ⮝⮝⮝ ; soi-même</td>
+    </tr>
+    <tr>
+        <td>13</td>
+        <td>Duelliste</td>
+        <td>Excès de confiance </td>
+        <td>“Eh regardez, les yeux fermés !” :</td>
+        <td>ATQ 100% ; un allié</td>
+    </tr>
+    <tr>
+        <td>14</td>
+        <td>Roublard</td>
+        <td>Coup chanceux </td>
+        <td>“Trop bien j’ai chopé la carotide !”</td>
+        <td>ATQ 200% ; un ennemi</td>
+    </tr>
+    <tr>
+        <td>15</td>
+        <td>Roublard</td>
+        <td>Prétentieux </td>
+        <td>“Arrêtez de me dire quoi faire !”</td>
+        <td><i>Confus 3</i> + <i>Imprévisible 3</i> ; soi-même</td>
+    </tr>
+    <tr>
+        <td>16</td>
+        <td>Astromancien</td>
+        <td>Astres alignés </td>
+        <td>“Ah ben ça tombe bien” </td>
+        <td>Soin 50% ; tous les clients</td>
+    </tr>
+    <tr>
+        <td>17</td>
+        <td>Astromancien</td>
+        <td>Ciel voilé </td>
+        <td>“C’est pas moi c’est les cartes”</td>
+        <td>Guérit <i>Régénération, Fortitude, Discipliné</i> ; tous les clients</td>
+    </tr>
+    <tr>
+        <td>18</td>
+        <td>Élémentaliste</td>
+        <td>Très grosse boule de feu </td>
+        <td>“Baboom !” </td>
+        <td>ATQ 100% ; tous les ennemis</td>
+    </tr>
+    <tr>
+        <td>19</td>
+        <td>Élémentaliste</td>
+        <td>Surcharge </td>
+        <td>“Oups” </td>
+        <td>ATQ 50% ; tous les clients</td>
+    </tr>
+</table>
