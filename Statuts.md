@@ -14,6 +14,7 @@ Les statuts peuvent affecter les [statistiques](https://github.com/rambarde/ramb
     <tbody>
          <tr>
             <td><b>ID</b></td>
+<td><b>Type</b></td>
             <td><b>Nom</b></td>
             <td><b>Descriptif</b></td>
             <td><b>Théodore</b></td>
@@ -21,6 +22,7 @@ Les statuts peuvent affecter les [statistiques](https://github.com/rambarde/ramb
         </tr>
         <tr>
             <td>0</td>
+<td><b>Points de vie</b></td>
             <td>Régénération</td>
             <td>La cible récupère une partie de son endurance au début de son tour.</td>
             <td>✔️</td>
@@ -28,6 +30,7 @@ Les statuts peuvent affecter les [statistiques](https://github.com/rambarde/ramb
         </tr>
         <tr>
             <td>1</td>
+<td><b>Points de vie</b></td>
             <td>Poison</td>
             <td>La cible perd une partie de son endurance au début de son tour.</td>
             <td>❌</td>
@@ -35,120 +38,137 @@ Les statuts peuvent affecter les [statistiques](https://github.com/rambarde/ramb
         </tr>
         <tr>
             <td>2</td>
-            <td>Implacable</td>
-            <td>La prochaine compétence de la cible est utilisée à 100% de précision et de chances de critiques. Si la cible est aussi affectée par un bonus aux chances de critique, celui-ci n'est pas affiché et ses effets sont écrasés par ceux d'Implacable. Cependant, il continue à se réduire naturellement comme n'importe quel bonus.</td>
-            <td>✔️</td>
-            <td>❌</td>
-        </tr>
-        <tr>
-            <td>3</td>
-            <td>Étourdi</td>
-            <td>La cible n'agit pas à son tour de jeu (et sa roue n'avance pas d'un cran).</td>
-            <td>❌</td>
-            <td>❌</td>
-        </tr>
-        <tr>
-            <td>4</td>
-            <td>Précipitation</td>
-            <td>La cible joue en premier, même si elle n'a pas été influencée par Théodore. Si plusieurs combattants sont affectés, ils jouent tous en premier selon l'ordre "Théodore de gauche à droite" puis "les autres de gauche à droite", et les autres combattants agissent selon l'ordre classique. Si Précipitation est appliqué sur un combattant déjà affecté par Traînard, celui-ci est soigné de ce dernier.</td>
-            <td>❌</td>
-            <td>❌</td>
-        </tr>
-        <tr>
-            <td>5</td>
-            <td>Traînard</td>
-            <td>La cible joue en dernier, même si elle a été influencée par Théodore. Si plusieurs combattants sont affectés, d'abord les autres combattants agissent selon l'ordre classique, puis les traînards jouent selon l'ordre "Théodore de gauche à droite" suivi de "les autres de gauche à droite". Si Traînard est appliqué sur un combattant déjà affecté par Précipitation, celui-ci est soigné de ce dernier.</td>
-            <td>❌</td>
-            <td>❌</td>
-        </tr>
-        <tr>
-            <td>6</td>
-            <td>Confus</td>
-            <td>Au début du round, la roue de la cible tourne jusqu'à une compétence aléatoire.</td>
-            <td>❌</td>
-            <td>✔️</td>
-        </tr>
-        <tr>
-            <td>7</td>
-            <td>Imprévisible</td>
-            <td>La roue de la cible est invisible.</td>
-            <td>❌</td>
-            <td>✔️</td>
-        </tr>
-        <tr>
-            <td>8</td>
-            <td>Maudit</td>
-            <td>Si a son tour, la cible réalise une incompétence, elle est immédiatement épuisée.</td>
-            <td>❌</td>
-            <td>❌</td>
-        </tr>
-        <tr>
-            <td>9</td>
-            <td>Inapte</td>
-            <td>Au début du round, la roue de la cible tourne jusqu'à son incompétence.</td>
-            <td>❌</td>
-            <td>❌</td>
-        </tr>
-        <tr>
-            <td>10</td>
-            <td>Discipliné</td>
-            <td>La prochaine fois qu'un client devait utiliser une incompétence, sa roue avance immédiatement d'un cran et il utilise la compétence suivante.</td>
-            <td>✔️</td>
-            <td>❌</td>
-        </tr>
-        <tr>
-            <td>11</td>
-            <td>Assourdi</td>
-            <td>La cible n'est pas affectée par les morceaux de Théodore, qu'ils soient ciblés ou non.</td>
-            <td>✔️</td>
-            <td>❌</td>
-        </tr>
-        <tr>
-            <td>12</td>
-            <td>Exalté</td>
-            <td>À son tour de jeu, la cible utilise sa compétence actuelle et immédiatement la suivante.</td>
-            <td>✔️</td>
-            <td>❌</td>
-        </tr>
-        <tr>
-            <td>13</td>
-            <td>Invisible</td>
-            <td>Le combattant affecté ne peut pas être ciblé par les compétences des monstres.</td>
-            <td>❌</td>
-            <td>✔️</td>
-        </tr>
-        <tr>
-            <td>14</td>
-            <td>Grâce</td>
-            <td>La cible revient immédiatement à 25% de son endurance max après être épuisé.</td>
-            <td>✔️</td>
-            <td>❌</td>
-        </tr>
-        <tr>
-            <td>15</td>
-            <td>Condamné</td>
-            <td>Si ce statut n'est pas soigné avant la fin de son timer, la cible est immédiatement épuisée.</td>
-            <td>❌</td>
-            <td>✔️</td>
-        </tr>
-        <tr>
-            <td>16</td>
-            <td>Riposte</td>
-            <td>À chaque fois que le combattant affecté est ciblé par une compétence d'un monstre, il contre-attaque avec la compétence [NOM] [ID].</td>
-            <td>❌</td>
-            <td>❌</td>
-        </tr>
-        <tr>
-            <td>17</td>
+<td><b>Précision</b></td>
             <td>Déstabilisé</td>
             <td>La cible effectue ses compétences avec 30% de précision en moins. </td>
             <td>✔️</td>
             <td>✔️</td>
         </tr>
         <tr>
-            <td>18</td>
+            <td>3</td>
+<td><b>Précision & Critique</b></td>
+            <td>Implacable</td>
+            <td>La prochaine compétence de la cible est utilisée à 100% de précision et de chances de critiques. Si la cible est aussi affectée par un bonus aux chances de critique, celui-ci n'est pas affiché et ses effets sont écrasés par ceux d'Implacable. Cependant, il continue à se réduire naturellement comme n'importe quel bonus.</td>
+            <td>✔️</td>
+            <td>❌</td>
+        </tr>
+        <tr>
+            <td>4</td>
+<td><b>Ordre de jeu</b></td>
+            <td>Étourdi</td>
+            <td>La cible n'agit pas à son tour de jeu (et sa roue n'avance pas d'un cran).</td>
+            <td>❌</td>
+            <td>❌</td>
+        </tr>
+        <tr>
+            <td>5</td>
+<td><b>Ordre de jeu</b></td>
+            <td>Précipitation</td>
+            <td>La cible joue en premier, même si elle n'a pas été influencée par Théodore. Si plusieurs combattants sont affectés, ils jouent tous en premier selon l'ordre "Théodore de gauche à droite" puis "les autres de gauche à droite", et les autres combattants agissent selon l'ordre classique. Si Précipitation est appliqué sur un combattant déjà affecté par Traînard, celui-ci est soigné de ce dernier.</td>
+            <td>❌</td>
+            <td>❌</td>
+        </tr>
+        <tr>
+            <td>6</td>
+<td><b>Ordre de jeu</b></td>
+            <td>Traînard</td>
+            <td>La cible joue en dernier, même si elle a été influencée par Théodore. Si plusieurs combattants sont affectés, d'abord les autres combattants agissent selon l'ordre classique, puis les traînards jouent selon l'ordre "Théodore de gauche à droite" suivi de "les autres de gauche à droite". Si Traînard est appliqué sur un combattant déjà affecté par Précipitation, celui-ci est soigné de ce dernier.</td>
+            <td>❌</td>
+            <td>❌</td>
+        </tr>
+        <tr>
+            <td>7</td>
+<td><b>Roue</b></td>
+            <td>Confus</td>
+            <td>Au début du round, la roue de la cible tourne jusqu'à une compétence aléatoire.</td>
+            <td>❌</td>
+            <td>✔️</td>
+        </tr>
+        <tr>
+            <td>8</td>
+<td><b>Roue</b></td>
+            <td>Imprévisible</td>
+            <td>La roue de la cible est invisible.</td>
+            <td>❌</td>
+            <td>✔️</td>
+        </tr>
+        <tr>
+            <td>9</td>
+<td><b>Roue</b></td>
+            <td>Inapte</td>
+            <td>Au début du round, la roue de la cible tourne jusqu'à son incompétence.</td>
+            <td>❌</td>
+            <td>❌</td>
+        </tr>
+ <tr>
+            <td>10</td>
+<td><b>Roue</b></td>
+            <td>Exalté</td>
+            <td>À son tour de jeu, la cible utilise sa compétence actuelle et immédiatement la suivante.</td>
+            <td>✔️</td>
+            <td>❌</td>
+        </tr>
+ <tr>
+            <td>11</td>
+<td><b>Roue (si incompétence)</b></td>
+            <td>Discipliné</td>
+            <td>La prochaine fois qu'un client devait utiliser une incompétence, sa roue avance immédiatement d'un cran et il utilise la compétence suivante.</td>
+            <td>✔️</td>
+            <td>❌</td>
+        </tr>
+        <tr>
+            <td>12</td>
+<td><b>Mort (si incompétence)</b></td>
+            <td>Maudit</td>
+            <td>Si a son tour, la cible réalise une incompétence, elle est immédiatement épuisée.</td>
+            <td>❌</td>
+            <td>❌</td>
+        </tr>
+<tr>
+            <td>13</td>
+<td><b>Mort</b></td>
+            <td>Condamné</td>
+            <td>Si ce statut n'est pas soigné avant la fin de son timer, la cible est immédiatement épuisée.</td>
+            <td>❌</td>
+            <td>✔️</td>
+        </tr>
+        <tr>
+            <td>14</td>
+<td><b>Ciblage</b></td>
+            <td>Assourdi</td>
+            <td>La cible n'est pas affectée par les morceaux de Théodore, qu'ils soient ciblés ou non.</td>
+            <td>✔️</td>
+            <td>❌</td>
+        </tr>
+        <tr>
+            <td>15</td>
+<td><b>Ciblage</b></td>
+            <td>Invisible</td>
+            <td>Le combattant affecté ne peut pas être ciblé par les compétences des monstres.</td>
+            <td>❌</td>
+            <td>✔️</td>
+        </tr>
+        <tr>
+            <td>16</td>
+<td><b>Ciblage</b></td>
             <td>Marqué</td>
             <td>La cible est toujours prise pour cible par le camp adverse. Si plusieurs combattants du même camp sont marqués, seuls ceux-ci peuvent être pris pour cible.</td>
+            <td>❌</td>
+            <td>❌</td>
+        </tr>
+        <tr>
+            <td>17</td>
+<td><b>Spécial</b></td>
+            <td>Grâce</td>
+            <td>La cible revient immédiatement à 25% de son endurance max après être épuisé.</td>
+            <td>✔️</td>
+            <td>❌</td>
+        </tr>
+<tr>
+            <td>18</td>
+<td><b>Spécial</b></td>
+            <td>Riposte</td>
+            <td>À chaque fois que le combattant affecté est ciblé par une compétence d'un monstre, il contre-attaque avec la compétence [NOM] [ID].</td>
             <td>❌</td>
             <td>❌</td>
         </tr>
