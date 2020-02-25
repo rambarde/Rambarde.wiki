@@ -18,8 +18,8 @@ Tous les clients, quelle que soit leur classe, peuvent utiliser une de ces incom
     </tr>
     <tr>
         <td>0</td>
-        <td>Trébuchement</td>
-        <td>“Ouille”</td>
+        <td>Éternuement</td>
+        <td>“Atchoum”</td>
         <td>Aucun effet</td>
     </tr>
     <tr>
@@ -82,14 +82,14 @@ Chaque client possède deux incompétences possibles supplémentaires selon sa c
         <td>8</td>
         <td>Paladin</td>
         <td>Gonflé à bloc</td>
-        <td>“J’ai rien senti !” </td>
+        <td>“Vous ne passerez pas !” </td>
         <td>Soin 100% + PROT ⮝⮝⮝ ; soi-même</td>
     </tr>
     <tr>
         <td>9</td>
         <td>Paladin</td>
         <td>Dégonflé </td>
-        <td>“C’est pas moi j’ai rien fait pardon” </td>
+        <td>“Vous pouvez le frapper lui plutôt ?” </td>
         <td>PROT ⮟⮟⮟ ; soi-même + <i>Marqué 2</i> ; un allié</td>
     </tr>
     <tr>
@@ -123,15 +123,15 @@ Chaque client possède deux incompétences possibles supplémentaires selon sa c
     <tr>
         <td>14</td>
         <td>Roublard</td>
-        <td>Coup chanceux </td>
-        <td>“Trop bien j’ai chopé la carotide !”</td>
+        <td>Assassin enthousiaste</td>
+        <td>“Celui-là, je me le fais !”</td>
         <td>ATQ 200% ; un ennemi</td>
     </tr>
     <tr>
         <td>15</td>
         <td>Roublard</td>
-        <td>Prétentieux </td>
-        <td>“Arrêtez de me dire quoi faire !”</td>
+        <td>Assassin égoïste</td>
+        <td>“Je me débrouille très bien sans vous.”</td>
         <td><i>Confus 3</i> + <i>Imprévisible 3</i> ; soi-même</td>
     </tr>
     <tr>
@@ -146,19 +146,19 @@ Chaque client possède deux incompétences possibles supplémentaires selon sa c
         <td>Astromancien</td>
         <td>Ciel voilé </td>
         <td>“C’est pas moi c’est les cartes”</td>
-        <td>Guérit <i>Régénération, Fortitude, Discipliné</i> ; tous les clients</td>
+        <td>Guérit <i>Régénération, Implacable, Précipitation, Exalté, Discipliné, Invisible, Grâce</i> ; tous les clients</td>
     </tr>
     <tr>
         <td>18</td>
         <td>Élémentaliste</td>
-        <td>Très grosse boule de feu </td>
+        <td>Supernova</td>
         <td>“Baboom !” </td>
         <td>ATQ 100% ; tous les ennemis</td>
     </tr>
     <tr>
         <td>19</td>
         <td>Élémentaliste</td>
-        <td>Surcharge </td>
+        <td>Explosion précoce</td>
         <td>“Oups” </td>
         <td>ATQ 50% ; tous les clients</td>
     </tr>
