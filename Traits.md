@@ -10,81 +10,147 @@ Un trait représente un effet passif qui peut être positif ou négatif. Un clie
     <tr>
         <td><b>ID</b></td>
         <td><b>Nom</b></td>
+<td><b>Flavor</b></td>
         <td><b>Effet</b></td>
     </tr>
     <tr>
         <td>0</td>
         <td>Tricheur</td>
+<td>"Non je n’suis pas mort ! Il ne m’a pas touché !"</td>
         <td>Reçoit <i>Grâce P~</i> au début de l’expédition. Gain d’or -15%.</td>
     </tr>
     <tr>
         <td>1</td>
-        <td>Bruyant</td>
-        <td>Reçoit <i>Marqué 2</i> au début de chaque combat.</td>
+        <td>Touche-à-tout</td>
+<td>“Ma maman m’a toujours dit que j’étais meilleur que les autres.”</td>
+        <td>ATQ +5% ; PRO +5% ; CRIT +5% ; END +5%</td>
     </tr>
     <tr>
         <td>2</td>
-        <td>Ivrogne</td>
-        <td>Au début de chaque tour, le client a 15% de chances de subir ATQ ⮝ et <i>Déstabilisé 1</i>.</td>
-    </tr>
-    <tr>
-        <td>3</td>
-        <td>Dur de la feuille</td>
-        <td>Au début de chaque tour, le client a 15% de chances de subir <i>Assourdi</i> 1.</td>
-    </tr>
-    <tr>
-        <td>4</td>
         <td>Prudent</td>
+<td>Sait que les coups sont compris dans le contrat.</td>
         <td>PROT +10% ; ATQ -10%</td>
     </tr>
     <tr>
-        <td>5</td>
-        <td>Maladroit</td>
-        <td>Le client a 5% de chances de blesser un autre combattant à hauteur de 25% de son ATQ chaque fois qu’il inflige des dégâts.</td>
-    </tr>
-    <tr>
-        <td>6</td>
-        <td>Discipline naturelle</td>
-        <td>Lorsque le client tombe sur son incompétence, il a 35% de chances de passer directement à la compétence suivante.</td>
-    </tr>
-    <tr>
-        <td>7</td>
+        <td>3</td>
         <td>Rusé</td>
-        <td>ATQ -10% ; CRIT +10%</td>
+<td>Pas très costaud, mais a plus d’un tour dans son sac.</td>
+        <td>CRIT +10% ; ATQ -10%</td>
     </tr>
     <tr>
+        <td>4</td>
+        <td>Muse</td>
+<td>Sa beauté légèrement supérieure à la moyenne compense son important manque de neurones.</td>
+        <td>Tant que la muse est dans l’équipe, tous les gains d’inspiration de Théodore augmentent de 10%.</td>
+    </tr>
+    <tr>
+        <td>5</td>
+        <td>Bruyant</td>
+<td>“COMMENT ÇA JE FAIS TROP DE BRUIT ?!”</td>
+        <td>Au début de chaque combat, reçoit <i>Marqué 2</i>.</td>
+    </tr>
+ <tr>
+        <td>6</td>
+        <td>Impatient</td>
+<td>“Dégagez de mon chemin, j’ai pas que ça à faire.”</td>
+        <td>Au début de chaque combat, a 50% de subir <i>Implacable</i>.</td>
+    </tr>
+ <tr>
+        <td>7</td>
+        <td>Sadique</td>
+<td>“C’est ici qu’on peut taper les gens sans avoir de problème ?”</td>
+        <td>À chaque attaque réussie, regagne 5% d'END.</td>
+    </tr>
+  <tr>
         <td>8</td>
-        <td>Protecteur</td>
-        <td>Le client a 10% de chance de prendre une attaque ennemie à la place d’un allié.</td>
-    </tr>
-    <tr>
-        <td>9</td>
-        <td>Nouveau riche</td>
-        <td>Donne X d’or à la récompense finale pour chaque ennemi qu’il achève, mais a 10% d’ATQ en moins.</td>
-    </tr>
-    <tr>
-        <td>10</td>
-        <td>Rancunier</td>
-        <td>Le client a 20% de chance de <i>Marquer 2</i> un ennemi qui l’a blessé. </td>
-    </tr>
-    <tr>
-        <td>11</td>
         <td>Vengeur</td>
+<td>N’aime pas qu’on touche à ses camarades.</td>
         <td>Si un client s’épuise, ATQ ⮝⮝⮝ + PROT ⮝⮝⮝ + CRIT ⮝⮝⮝</td>
+    </tr>
+<tr>
+        <td>9</td>
+        <td>Dur de la feuille</td>
+<td>“Qu’est-ce qu’il dit ?”</td>
+        <td>À chaque tour, a 15% de chances d'être <i>Assourdi</i>.</td>
+    </tr>
+  <tr>
+        <td>10</td>
+        <td>Balance</td>
+<td>“Si tu me touches, je vais le dire.”</td>
+        <td>À chaque fois qu'un ennemi le blesse, a 20% de chance de le <i>Marquer 2</i>.</td>
+    </tr>
+  <tr>
+        <td>11</td>
+        <td>Pleurnicheur</td>
+<td>“Allez-y sans moi, je ne suis qu’un fardeau pour le groupe.”</td>
+        <td>A une PROT très faible (5%) mais chaque fois qu’il est blessé, ses alliés ont 20% de chances de recevoir ATQ ⮝⮝</td>
     </tr>
     <tr>
         <td>12</td>
-        <td>Chance du débutant</td>
-        <td>Le client a une CRIT de 30% mais passe à CRT 0% pendant 4 tours après chaque attaque critique réussie.</td>
+        <td>Discipline naturelle</td>
+<td>Avec des clients comme ça, plus besoin de superviseur.</td>
+        <td>Lorsqu'il tombe sur son incompétence, a 35% de chances de passer directement à la compétence suivante.</td>
     </tr>
     <tr>
         <td>13</td>
-        <td>Martyr</td>
-        <td>Le client a une PROT de 5% mais chaque fois qu’il est blessé, ses alliés ont 20% de chance de recevoir PRE ⮝ + ATQ ⮝</td>
+        <td>Esprit de meute </td>
+<td>“L’esprit d’équipe jusqu’au bout !”</td>
+        <td>Chaque fois qu’un allié subit un malus ou reçoit un bonus, ce client a 10% de chance de le recevoir aussi.</td>
+    </tr>
+</table>
+
+## Envies
+Les envies peuvent remplacer un trait. Un client a donc soit un trait, soit une envie.
+
+Une envie représente un objectif secondaire. Si l'objectif est accompli, le joueur reçoit un bonus de +20% d'or de la part de ce client à la fin de l'expédition.
+## Liste des envies
+<table>
+    <tr>
+        <td><b>ID</b></td>
+        <td><b>Nom</b></td>
+<td><b>Flavor</b></td>
+        <td><b>Effet</b></td>
     </tr>
     <tr>
         <td>14</td>
-        <td>Esprit de meute </td>
-        <td>Chaque fois qu’un allié subit un malus ou reçoit un bonus, ce client a 10% de chance de le recevoir aussi.</td>
+        <td>Massacreur</td>
+<td>“Je veux du sang. Beaucoup de sang.”</td>
+        <td>Envie : Veut porter le coup de grâce à X ennemis ou plus. ACCOMPLIR CETTE ENVIE OCTROIE UN BONUS D’OR.</td>
+    </tr>
+    <tr>
+        <td>15</td>
+        <td>Martyr</td>
+<td>“Souvenez-vous de moi comme le héros qui nous a fait gagner.”</td>
+        <td>Envie : Veut que l’expédition soit une réussite en s’étant épuisé au cours de celle-ci. ACCOMPLIR CETTE ENVIE OCTROIE UN BONUS D’OR.</td>
+    </tr>
+    <tr>
+        <td>16</td>
+        <td>Egoïste</td>
+<td>“Comment ça “c’est un jeu d’équipe” ?”</td>
+        <td>Envie : Veut finir l’expédition seul. ACCOMPLIR CETTE ENVIE OCTROIE UN BONUS D’OR.</td>
+    </tr>
+    <tr>
+        <td>17</td>
+        <td>Fan</td>
+<td>“J’adore ce que vous faites !”</td>
+        <td>Envie : Veut que Théodore utilise au moins deux fois son morceau de Transe. ACCOMPLIR CETTE ENVIE OCTROIE UN BONUS D’OR.</td>
+    </tr>
+    <tr>
+        <td>18</td>
+        <td>Exigeant</td>
+<td>“Je compte sur vous.”</td>
+        <td>Envie : Ne veut faire aucune incompétence. ACCOMPLIR CETTE ENVIE OCTROIE UN BONUS D’OR.</td>
+    </tr>
+    <tr>
+        <td>19</td>
+        <td>Puriste</td>
+<td>“Vous êtes là pour nous superviser, pas pour nous aider.”</td>
+        <td>Envie : Veut que Théodore n’utilise aucun morceau de Transe. ACCOMPLIR CETTE ENVIE OCTROIE UN BONUS D’OR.</td>
+    </tr>
+ <tr>
+        <td>20</td>
+        <td>Pacifiste</td>
+<td>“Faites l’amour, pas trop la guerre.”</td>
+        <td>Envie : Veut porter le coup de grâce à moins de X ennemis. ACCOMPLIR CETTE ENVIE OCTROIE UN BONUS D’OR.</td>
     </tr>
 </table>
