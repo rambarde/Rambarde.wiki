@@ -23,7 +23,7 @@ Un trait représente un effet passif qui peut être positif ou négatif. Un clie
         <td>1</td>
         <td>Touche-à-tout</td>
 <td>“Ma maman m’a toujours dit que j’étais meilleur que les autres.”</td>
-        <td>ATQ +5% ; PRO +5% ; CRIT +5% ; END +5%</td>
+        <td>ATQ +5% ; PROT +5% ; CRIT +5% ; END +5%</td>
     </tr>
     <tr>
         <td>2</td>
