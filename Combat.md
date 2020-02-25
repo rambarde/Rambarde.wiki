@@ -39,6 +39,8 @@ Quand il est prêt, le joueur appuie sur un bouton de validation. On passe alors
 
 C'est ici que le joueur choisit quel(s) morceau(x) il souhaite jouer et dans quel ordre. Il peut choisir parmi les morceaux innés (effets simples, généralistes) et les morceaux des [instruments](https://github.com/rambarde/rambarde/wiki/Instruments) équipés (effets spécialisés, puissants). Il ne pourra utiliser les morceaux que de l'un des deux instruments équipés au cours du tour. 
 
+Une ressource essentielle pendant le choix des morceaux est l'[inspiration](https://github.com/rambarde/rambarde/wiki/Inspiration).
+
 Le joueur a accès à une timeline sur lesquels il peut drag’n’drop les morceaux et les réarranger : cela correspond aux morceaux qu’il va utiliser. Quand il drag’n’drop un morceau sur cette timeline, il clique ensuite sur la cible de ce morceau sur la scène de combat (_exemple : pour redonner 5 PV à l’archer, on drag’n’drop la compétence de soin dans la timeline, puis on clique sur l’archer_). Le nombre de slots de cette timeline représente le nombre de morceaux que le joueur va pouvoir jouer ce tour-ci.
 
 Utiliser un morceau ne réalise pas tout de suite son effet. Il ajoute d’abord sa mélodie à la [partition](https://github.com/rambarde/rambarde/wiki/Partition). On dit donc que chaque morceau “coûte” de la place sur la partition. 
