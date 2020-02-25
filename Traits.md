@@ -25,12 +25,12 @@ Un trait représente un effet passif qui peut être positif ou négatif. Un clie
     <tr>
         <td>2</td>
         <td>Ivrogne</td>
-        <td>Au début de chaque tour, le client à 15% de chances de subir ATQ ⮝ et <i>Déstabilisé 1</i>.</td>
+        <td>Au début de chaque tour, le client a 15% de chances de subir ATQ ⮝ et <i>Déstabilisé 1</i>.</td>
     </tr>
     <tr>
         <td>3</td>
         <td>Dur de la feuille</td>
-        <td>Au début de chaque tour, le client à 15% de chances de subir <i>Assourdi</i>.</td>
+        <td>Au début de chaque tour, le client a 15% de chances de subir <i>Assourdi</i>.</td>
     </tr>
     <tr>
         <td>4</td>
@@ -40,7 +40,7 @@ Un trait représente un effet passif qui peut être positif ou négatif. Un clie
     <tr>
         <td>5</td>
         <td>Maladroit</td>
-        <td>Le client à 5% de chances de blesser un autre combattant à hauteur de 25% de son ATQ chaque fois qu’il inflige des dégâts.</td>
+        <td>Le client a 5% de chances de blesser un autre combattant à hauteur de 25% de son ATQ chaque fois qu’il inflige des dégâts.</td>
     </tr>
     <tr>
         <td>6</td>
@@ -55,7 +55,7 @@ Un trait représente un effet passif qui peut être positif ou négatif. Un clie
     <tr>
         <td>8</td>
         <td>Protecteur</td>
-        <td>Le client à 10% de chance de prendre une attaque ennemie à la place d’un allié.</td>
+        <td>Le client a 10% de chance de prendre une attaque ennemie à la place d’un allié.</td>
     </tr>
     <tr>
         <td>9</td>
@@ -65,7 +65,7 @@ Un trait représente un effet passif qui peut être positif ou négatif. Un clie
     <tr>
         <td>10</td>
         <td>Rancunier</td>
-        <td>Le client à 20% de chance de <i>Marquer 2</i> un ennemi qui l’a blessé. </td>
+        <td>Le client a 20% de chance de <i>Marquer 2</i> un ennemi qui l’a blessé. </td>
     </tr>
     <tr>
         <td>11</td>
@@ -75,16 +75,16 @@ Un trait représente un effet passif qui peut être positif ou négatif. Un clie
     <tr>
         <td>12</td>
         <td>Chance du débutant</td>
-        <td>Le client à une CRIT de 30% mais passe à CRT 0% pendant 4 tours après chaque attaque critique réussie.</td>
+        <td>Le client a une CRIT de 30% mais passe à CRT 0% pendant 4 tours après chaque attaque critique réussie.</td>
     </tr>
     <tr>
         <td>13</td>
-        <td>Victime</td>
-        <td>Le client à une PROT de 5% mais chaque fois qu’il est blessé, ses alliés ont 20% de chance de recevoir PRE ⮝ + ATQ ⮝</td>
+        <td>Martyr</td>
+        <td>Le client a une PROT de 5% mais chaque fois qu’il est blessé, ses alliés ont 20% de chance de recevoir PRE ⮝ + ATQ ⮝</td>
     </tr>
     <tr>
         <td>14</td>
         <td>Esprit de meute </td>
-        <td>Chaque fois qu’un allié subit un malus ou reçoit un bonus, ce client à 10% de chance de le recevoir aussi.</td>
+        <td>Chaque fois qu’un allié subit un malus ou reçoit un bonus, ce client a 10% de chance de le recevoir aussi.</td>
     </tr>
 </table>
