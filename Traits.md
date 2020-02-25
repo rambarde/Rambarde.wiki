@@ -71,7 +71,7 @@ Un trait représente un effet passif qui peut être positif ou négatif. Un clie
         <td>9</td>
         <td>Dur de la feuille</td>
 <td>“Qu’est-ce qu’il dit ?”</td>
-        <td>À chaque tour, a 15% de chances d'être <i>Assourdi</i>.</td>
+        <td>À chaque tour, a 15% de chances d'être <i>Assourdi 1</i>.</td>
     </tr>
   <tr>
         <td>10</td>
