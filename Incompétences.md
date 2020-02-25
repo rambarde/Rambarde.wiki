@@ -117,7 +117,7 @@ Chaque client possède deux incompétences possibles supplémentaires selon sa c
         <td>13</td>
         <td>Duelliste</td>
         <td>Excès de confiance </td>
-        <td>“Eh regardez, les yeux fermés !” :</td>
+        <td>“Eh regardez, les yeux fermés !”</td>
         <td>ATQ 100% ; un allié</td>
     </tr>
     <tr>
