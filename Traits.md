@@ -30,7 +30,7 @@ Un trait représente un effet passif qui peut être positif ou négatif. Un clie
     <tr>
         <td>3</td>
         <td>Dur de la feuille</td>
-        <td>Au début de chaque tour, le client a 15% de chances de subir <i>Assourdi</i>.</td>
+        <td>Au début de chaque tour, le client a 15% de chances de subir <i>Assourdi</i> 1.</td>
     </tr>
     <tr>
         <td>4</td>
