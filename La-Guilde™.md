@@ -42,6 +42,8 @@ On peut résumer la navigation sur le menu de Guilde par ce diagramme :
 
 ![Schéma du menu carte](https://imagizer.imageshack.com/img924/1971/nE3g6f.png)
 
+![Schéma du menu carte V2](https://imagizer.imageshack.com/img924/972/tyqZZt.png)
+
 ## Menu boutique
 
 * Consultation et achat (et vente ?) des armes, armures et [instruments](https://github.com/rambarde/rambarde/wiki/Instruments).
