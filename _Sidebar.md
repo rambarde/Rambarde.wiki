@@ -28,7 +28,6 @@
      *  Les [statistiques](https://github.com/rambarde/rambarde/wiki/Statistiques)
      *  Les [traits](https://github.com/rambarde/rambarde/wiki/Traits)
 - Les [monstres](https://github.com/rambarde/rambarde/wiki/Monstres)
-     *  Les [races](https://github.com/rambarde/rambarde/wiki/Races)
      *  Les [compétences](https://github.com/rambarde/rambarde/wiki/Comp%C3%A9tences)
      *  Les [statistiques](https://github.com/rambarde/rambarde/wiki/Statistiques)
 
