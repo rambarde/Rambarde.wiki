@@ -461,37 +461,37 @@ Il existe également des compétences négatives, les [incompétences](https://g
         <td>72</td>
         <td>Commandant Gobelin</td>
         <td>Magne-toi !</td>
-        <td>ATQ ⮝⮝ ; un autre monstre</td>
+        <td>ATQ ⮝⮝⮝ ; un autre monstre</td>
     </tr>
     <tr>
         <td>73</td>
         <td>Commandant Gobelin</td>
         <td>Bougez-vous !</td>
-        <td>ATQ ⮝ ; tous les autres monstres + <i>Étourdi 1</i> ; soi</td>
+        <td>ATQ ⮝⮝ ; tous les autres monstres + <i>Étourdi 1</i> ; soi</td>
     </tr>
     <tr>
         <td>74</td>
         <td>Commandant Gobelin</td>
         <td>Vise mieux !</td>
-        <td>CRIT ⮝⮝ ; un autre monstre</td>
+        <td>CRIT ⮝⮝⮝ ; un autre monstre</td>
     </tr>
     <tr>
         <td>75</td>
         <td>Commandant Gobelin</td>
         <td>Appliquez-vous !</td>
-        <td>CRIT ⮝ ; tous les autres monstres+ <i>Étourdi 1</i> ; soi</td>
+        <td>CRIT ⮝⮝ ; tous les autres monstres+ <i>Étourdi 1</i> ; soi</td>
     </tr>
     <tr>
         <td>76</td>
         <td>Commandant Gobelin</td>
         <td>Tiens-toi droit !</td>
-        <td>PROT ⮝⮝ ; un autre monstre</td>
+        <td>PROT ⮝⮝⮝ ; un autre monstre</td>
     </tr>
     <tr>
         <td>77</td>
         <td>Commandant Gobelin</td>
         <td>Maintenez votre garde ! </td>
-        <td>PROT ⮝ ; tous les autres monstres + <i>Étourdi 1</i> ; soi</td>
+        <td>PROT ⮝⮝ ; tous les autres monstres + <i>Étourdi 1</i> ; soi</td>
     </tr>
     <tr>
         <td>78</td>
