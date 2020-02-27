@@ -7,7 +7,14 @@ Lors des expéditions, les clients et le joueur devront faire face à des [comba
 
 ## Déroulement
 
-Les expéditions sont une suite de [combats](https://github.com/rambarde/rambarde/wiki/Combat). Remporter un combat permet au joueur de progresser dans l'expédition. Il se déplace sur la carte jusqu'au combat suivant. De temps à autre, plusieurs routes seront proposées au joueur, celui-ci devra alors en choisir une avant de passer au combat suivant.
+Les expéditions sont une suite de [combats](https://github.com/rambarde/rambarde/wiki/Combat). Remporter un combat permet au joueur de progresser dans l'expédition. Il se déplace sur la carte jusqu'au combat suivant. De temps à autre, plusieurs routes seront proposées au joueur, celui-ci devra alors en choisir une avant de passer au combat suivant. Parmi les routes proposées, une seule se conforme aux règles normales, les autres sont toutes soumises à des règles spéciales. Cela peut signifier : 
+* L’application de statuts sur une partie ou l’ensemble des combattants (Poison / Déstabilisé / Régénération etc …).
+* L’application de modifications de stats plus directes telles que des dégâts périodiques, une réduction de stats max … En gros, des influences directes sur le système de combat.
+* L’arrivée de renforts sous certaines conditions (trop de temps à passé, tous les ennemis doivent être vaincus simultanément …).
+* Une restriction du nombre de tours pour considérer le combat une victoire.
+* De manière générale, des combats plus difficiles (ennemis plus puissants / nombreux).
+
+Le joueur aura connaissance à l'avance de la difficulté relative des différents chemins qui lui sont proposés. Prendre les chemins plus difficiles augmentent la récompense reçue en fin d'expédition.
 
 ![Mockup choix de chemins en expédition](https://imagizer.imageshack.com/img921/7160/1RHfxq.jpg)
 
@@ -21,11 +28,10 @@ Si le joueur remporte le dernier combat de l'expédition (généralement un boss
 
 À la fin d'une expédition, le joueur reçoit des récompenses (toujours de l'[or](https://github.com/rambarde/rambarde/wiki/Or), éventuellement d'autres récompenses ???) en fonction de la réussite ou l'échec de l'expédition (critère principal), et de la satisfaction des clients.
 
-### Pourboire : c'est encore à définir mais j'ai pas envie de supprimer mon petit paragraphe :(
+### Pourboire
 
-Certains clients (ou tous ? à définir) sont générés avec une envie particulière : c'est un objectif secondaire à remplir au cours de l'expédition. Si l'envie du client est respectée, les récompenses à la fin de la mission sont augmentées (mais ne sont pas réduites si l'envie n'est pas respectée).
+Certains clients sont générés avec une [envie](https://github.com/rambarde/rambarde/wiki/Traits#envies) particulière (qui remplace alors un [trait](https://github.com/rambarde/rambarde/wiki/Traits)) : c'est un objectif secondaire à remplir au cours de l'expédition. Si l'envie du client est respectée, les récompenses à la fin de la mission sont augmentées (mais ne sont pas réduites si l'envie n'est pas respectée).
 
-_(renvoi sur la liste exhaustive des envies des clients)_
 
 ## Amélioration des parcours
 
@@ -35,4 +41,3 @@ Chaque expédition prend place dans un [parcours](https://github.com/rambarde/ra
 * Récompenses
 * Ennemis
 * Évènements aléatoires
-* Faux combats
