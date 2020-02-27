@@ -120,7 +120,7 @@ Il existe également des compétences négatives, les [incompétences](https://g
         <td>17</td>
         <td>Duelliste</td>
         <td>Touché!</td>
-        <td>ATQ 90% + ATQ ⮝ ; un monstre</td>
+        <td>ATQ 90% ; un monstre + ATQ ⮝ ; soi</td>
     </tr>
     <tr>
         <td>18</td>
