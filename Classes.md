@@ -149,7 +149,7 @@ Lorsqu'un [client](https://github.com/rambarde/rambarde/wiki/Clients) est géné
     <tr>
         <td>17</td>
         <td>Touché!</td>
-        <td>ATQ 90% + ATQ ⮝ ; un monstre</td>
+        <td>ATQ 90% ; un monstre + ATQ ⮝ ; soi</td>
     </tr>
     <tr>
         <td>18</td>
