@@ -182,7 +182,7 @@ Théodore peut emporter avec lui deux morceaux de Tier 1, un de Tier 2 et un de 
         </tr>
         <tr>
             <td>18</td>
-            <td>Dolce</td>
+            <td>Risoluto</td>
             <td><b>1</b></td>
             <td>Protection ⮝⮝ ; un client</td>
             <td>Inspi</td>
@@ -198,7 +198,7 @@ Théodore peut emporter avec lui deux morceaux de Tier 1, un de Tier 2 et un de 
         </tr>
         <tr>
             <td>20</td>
-            <td>Leggiero</td>
+            <td>Dolce</td>
             <td><b>1</b></td>
             <td>Protection ⮝ ; tous les clients</td>
             <td>Inspi</td>
