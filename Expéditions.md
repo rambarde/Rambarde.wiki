@@ -20,8 +20,6 @@ Le joueur aura connaissance à l'avance de la difficulté relative des différen
 
 Les combats peuvent être entrecoupés d'[évènements aléatoires](https://github.com/rambarde/rambarde/wiki/%C3%89v%C3%A8nements-al%C3%A9atoires).
 
-Rarement, un combat peut être remplacé par un _"[faux combat](https://github.com/rambarde/rambarde/wiki/Faux-combats)"_.
-
 Si le joueur remporte le dernier combat de l'expédition (généralement un boss), celle-ci est réussie. Si tous les clients sont épuisés au cours d'un combat ou d'un évènement aléatoire, l'expédition se solde par un échec.
 
 ## Récompenses
