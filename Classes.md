@@ -299,7 +299,7 @@ Lorsqu'un [client](https://github.com/rambarde/rambarde/wiki/Clients) est géné
     <tr>
         <td>39</td>
         <td>Ferveur Cosmique </td>
-        <td>ATQ ⮝⮝⮝ + <i>Implacable</i> ; un monstre</td>
+        <td>ATQ ⮝⮝⮝ + <i>Implacable</i> ; soi</td>
     </tr>
 </table>
 
