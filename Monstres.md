@@ -167,7 +167,7 @@ Faux monstre : Même modèle que les Gobelins, mais avec un chapeau de capitaine
     <tr>
         <td>49</td>
         <td>Frappe assommante</td>
-        <td>ATQ 50% + <i>Déstabilisé 3</i></td>
+        <td>ATQ 50% + <i>Déstabilisé 3</i> ; un client</td>
     </tr>
     <tr>
         <td>50</td>
