@@ -7,7 +7,6 @@
 - Les [expéditions](https://github.com/rambarde/rambarde/wiki/Exp%C3%A9ditions)
      *  Les [parcours](https://github.com/rambarde/rambarde/wiki/Parcours)
      *  Les [évènements aléatoires](https://github.com/rambarde/rambarde/wiki/%C3%89v%C3%A8nements-al%C3%A9atoires)
-     *  Les [faux combats](https://github.com/rambarde/rambarde/wiki/Faux-combats)
      *  Les [combats](https://github.com/rambarde/rambarde/wiki/Combat)
           *  Les [roues des compétences](https://github.com/rambarde/rambarde/wiki/Roue-des-comp%C3%A9tences)
           *  L'[inspiration](https://github.com/rambarde/rambarde/wiki/Inspiration)
