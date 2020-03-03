@@ -252,7 +252,7 @@ Il existe également des compétences négatives, les [incompétences](https://g
         <td>39</td>
         <td>Astromancien</td>
         <td>Ferveur Cosmique </td>
-        <td>ATQ ⮝⮝⮝ + <i>Implacable</i> ; un monstre</td>
+        <td>ATQ ⮝⮝⮝ + <i>Implacable</i> ; soi</td>
     </tr>
     <tr>
         <td>40</td>
@@ -323,7 +323,7 @@ Il existe également des compétences négatives, les [incompétences](https://g
         <td>49</td>
         <td>Orque Gourdin</td>
         <td>Frappe assommante</td>
-        <td>ATQ 50% + <i>Déstabilisé 3</i></td>
+        <td>ATQ 50% + <i>Déstabilisé 3</i> ; un client</td>
     </tr>
     <tr>
         <td>50</td>
