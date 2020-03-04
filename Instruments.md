@@ -40,7 +40,7 @@ _Voir les règles sur l'[inspiration](https://github.com/rambarde/rambarde/wiki/
             <td>Luth</td>
             <td>Protection</td>
             <td>Les gains d’inspiration sont augmentés de 20%</td>
-            <td>Dolce (18), Moderato (19), Dolcissimo (22), Adagio (24)</td>
+            <td>Risoluto (18), Moderato (19), Dolcissimo (22), Adagio (24)</td>
             <td>Prix</td>
         </tr>
         <tr>
@@ -48,7 +48,7 @@ _Voir les règles sur l'[inspiration](https://github.com/rambarde/rambarde/wiki/
             <td>Oud</td>
             <td>Protection</td>
             <td>Un monstre affecté par un morceau de cet instrument reçoit en plus Traînard 1</td>
-            <td>Leggiero (20), Adagietto (21), Da Capo (23), Sforzando (25)</td>
+            <td>Dolce (20), Adagietto (21), Da Capo (23), Sforzando (25)</td>
             <td>Prix</td>
         </tr>
         <tr>
