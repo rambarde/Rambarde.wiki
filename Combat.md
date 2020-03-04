@@ -60,11 +60,13 @@ Le joueur joue la partition complète générée au cours de la phase précéden
 Le joueur doit appuyer, en rythme, sur les touches correspondant à la mélodie générée. A l’aide de 4 touches sur le clavier, le joueur joue la partition de 4 lignes (jeu de rythme, guitar hero like mais à l’horizontale). <br>
 _Note : C’est la partition qui est en mouvement et non le métronome, qui reste immobile. Le joueur doit appuyer sur les bonnes touches lorsque les notes arrivent dans le métronome (zone de tolérance)._
 
-Chaque fin de morceau est représentée sur la partition par une barre verticale. A la fin de chaque morceau, il y a un feedback en fonction du nombre d’erreurs réalisées pendant le morceau :
-* Aucune erreur : Feedback d’effet “positif” sur la partition (visuel et sonore). Également un court effet de projecteur sur le personnage affecté par ce morceau sur la scène de combat. Également un feeback constant qui restera sur le personnage jusqu’à ce que celui-ci attaque. _Exemple : particules, aura_.
-* 1 erreur ou + : Feedback d’effet “négatif” sur la partition (visuel et sonore). 
+Chaque fin de morceau est représentée sur la partition par une barre verticale. A la fin de chaque morceau, il y a un feedback en fonction du nombre d’erreurs réalisées pendant le morceau : 
+* 1/2 erreurs ou - : Feedback d’effet “positif” sur la partition (visuel et sonore). Également un court effet de projecteur sur le personnage affecté par ce morceau sur la scène de combat. Également un feeback constant qui restera sur le personnage jusqu’à ce que celui-ci attaque. _Exemple : particules, aura_.
+* Plus d'erreurs : Feedback d’effet “négatif” sur la partition (visuel et sonore). 
 
-Seuls les morceaux joués sans erreur verront leur effet se réaliser.
+Si le joueur joue l'intégralité de sa partition (tous les morceaux) sans faire une seule erreur, c'est une réussite critique : Théodore obtient un bonus d'Inspiration pour chaque morceau T1 joué, et un bonus de Transe pour chaque T2 et T3. Feedback "très positif" supplémentaire.
+
+Seuls les morceaux joués avec très peu d'erreurs verront leur effet se réaliser.
 
 [Comment fonctionne la phase jeu de rythme en vidéo (00:17)](https://www.youtube.com/watch?v=FiDq-nC0UtY)
 
