@@ -28,7 +28,7 @@ Peut être concentré en un onglet (c'est préférable), ou sinon un onglet par 
 Comprend : 
 * Le modèle 3D des clients OU leur visage OU leur fiche perso comme dans le [menu clients de La Guilde™](https://github.com/rambarde/rambarde/wiki/La-Guilde%E2%84%A2#%EF%B8%8F-menu-clients)
 * Les noms des clients (1 nom par client)
-* Les [classes](https://github.com/rambarde/rambarde/wiki/Classes) des clients (1 classe par client)
+* Les [classes](https://github.com/rambarde/rambarde/wiki/Classes) des clients (1 classe par client, sous forme d'icône ou de texte)
 * Les [statistiques](https://github.com/rambarde/rambarde/wiki/Statistiques) des clients (END, ATQ, PROT, CRIT, PREC)
 * Les [traits](https://github.com/rambarde/rambarde/wiki/Traits) des clients (1 trait par client)
 * La liste des [compétences](https://github.com/rambarde/rambarde/wiki/Comp%C3%A9tences) de chaque client (4 compétences par client)
