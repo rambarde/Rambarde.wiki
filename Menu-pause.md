@@ -9,8 +9,8 @@ Le menu pause est composé de différents onglets. Le joueur peut naviguer libre
 ## Onglet Théodore
 Comprend : 
 * Le modèle 3D de [Théodore](https://github.com/rambarde/rambarde/wiki/Th%C3%A9odore)
-* La liste des [morceaux innés](https://github.com/rambarde/rambarde/wiki/Morceaux#morceaux-inn%C3%A9s) choisis pour cette expédition 
-* La liste des [instruments](https://github.com/rambarde/rambarde/wiki/Instruments) choisis pour cette expédition et de leurs [morceaux](https://github.com/rambarde/rambarde/wiki/Morceaux)
+* La liste des [morceaux innés](https://github.com/rambarde/rambarde/wiki/Morceaux#morceaux-inn%C3%A9s) choisis pour cette expédition  (4 morceaux)
+* La liste des [instruments](https://github.com/rambarde/rambarde/wiki/Instruments) choisis pour cette expédition et de leurs [morceaux](https://github.com/rambarde/rambarde/wiki/Morceaux) (2 instruments ayant chacun 4 morceaux)
 * L'[argent](https://github.com/rambarde/rambarde/wiki/Or) de Théodore
 
 Survoler un morceau affiche les détails suivants (exactement comme en combat) : 
@@ -23,16 +23,24 @@ _Exemple (attention il manque certains éléments sur l'exemple !) :_
 ![Menu pause résumé Théodore](https://imagizer.imageshack.com/img922/4835/dJaM3r.png)
 
 ## Onglet Clients
-Peut être concentré en un onglet ou bien un onglet par [client](https://github.com/rambarde/rambarde/wiki/Clients).
+Peut être concentré en un onglet (c'est préférable), ou sinon un onglet par [client](https://github.com/rambarde/rambarde/wiki/Clients).
 
 Comprend : 
-* Le modèle 3D des clients ? (ou uniquement leur visage ?)
+* Le modèle 3D des clients OU leur visage OU leur fiche perso comme dans le [menu clients de La Guilde™](https://github.com/rambarde/rambarde/wiki/La-Guilde%E2%84%A2#%EF%B8%8F-menu-clients)
 * Les noms des clients (1 nom par client)
 * Les [classes](https://github.com/rambarde/rambarde/wiki/Classes) des clients (1 classe par client)
 * Les [statistiques](https://github.com/rambarde/rambarde/wiki/Statistiques) des clients (END, ATQ, PROT, CRIT, PREC)
 * Les [traits](https://github.com/rambarde/rambarde/wiki/Traits) des clients (1 trait par client)
-* La liste des [compétences](https://github.com/rambarde/rambarde/wiki/Comp%C3%A9tences) de chaque client
+* La liste des [compétences](https://github.com/rambarde/rambarde/wiki/Comp%C3%A9tences) de chaque client (4 compétences par client)
 * L'équipement assigné à chaque client ([arme](https://github.com/rambarde/rambarde/wiki/Armes) et [armure](https://github.com/rambarde/rambarde/wiki/Armures))
+
+Si l'écran est trop chargé, il est envisageable de faire apparaître les statistiques uniquement si on survole avec la souris le nom de la classe (car à chaque classe est associée des stats fixes).
+
+Quoi qu'il arrive : 
+* Survoler une compétence nous indique son nom et son effet.
+* Survoler le trait nous indique son effet.
+* Survoler l'arme nous indique son effet.
+* Survoler l'armure nous indique son effet.
 
 _Exemple (attention il manque certains éléments sur l'exemple !) :_
 ![Menu pause résumé clients](https://imagizer.imageshack.com/img923/5752/FHMFsr.png)
