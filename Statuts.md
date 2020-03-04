@@ -4,7 +4,7 @@
 
 Un statut est une altération passive infligée à un [client](https://github.com/rambarde/rambarde/wiki/Clients) ou à un [monstre](https://github.com/rambarde/rambarde/wiki/Monstres) lors d'un [combat](https://github.com/rambarde/rambarde/wiki/Combat).
 
-Les différents statuts sont de durée variable (fixe, jusqu'à guérison, jusqu'à la fin de l'[expédition](https://github.com/rambarde/rambarde/wiki/Exp%C3%A9ditions)...). 
+Les différents statuts sont de durée variable (fixe, jusqu'à guérison, jusqu'à la fin de l'[expédition](https://github.com/rambarde/rambarde/wiki/Exp%C3%A9ditions)...). Tous les statuts non permanents tick down à la fin du tour du combattant affecté (à l'exception de _Marqué_, _Grâce_ et _Riposte_).
 
 Les statuts peuvent affecter les [statistiques](https://github.com/rambarde/rambarde/wiki/Statistiques) ou le comportement des monstres et clients.
 
@@ -152,7 +152,7 @@ Les statuts peuvent affecter les [statistiques](https://github.com/rambarde/ramb
             <td>16</td>
 <td><b>Ciblage</b></td>
             <td>Marqué</td>
-            <td>La cible est toujours prise pour cible par le camp adverse. Si plusieurs combattants du même camp sont marqués, seuls ceux-ci peuvent être pris pour cible.</td>
+            <td>La cible est toujours prise pour cible par le camp adverse. Si plusieurs combattants du même camp sont marqués, seuls ceux-ci peuvent être pris pour cible. Le tick down s'effectue à la fin du round, et pas à la fin du tour du combattant affecté.</td>
             <td>❌</td>
             <td>❌</td>
         </tr>
@@ -160,7 +160,7 @@ Les statuts peuvent affecter les [statistiques](https://github.com/rambarde/ramb
             <td>17</td>
 <td><b>Spécial</b></td>
             <td>Grâce</td>
-            <td>La cible revient immédiatement à 25% de son endurance max après être épuisé.</td>
+            <td>La cible revient immédiatement à 25% de son endurance max après être épuisé. Le tick down s'effectue à la fin du round, et pas à la fin du tour du combattant affecté.</td>
             <td>✔️</td>
             <td>❌</td>
         </tr>
@@ -168,7 +168,7 @@ Les statuts peuvent affecter les [statistiques](https://github.com/rambarde/ramb
             <td>18</td>
 <td><b>Spécial</b></td>
             <td>Riposte</td>
-            <td>À chaque fois que le combattant affecté est ciblé par une compétence d'un monstre, il contre-attaque avec la compétence [NOM] [ID].</td>
+            <td>À chaque fois que le combattant affecté est ciblé par une compétence d'un monstre, il contre-attaque avec la compétence [NOM] [ID]. Le tick down s'effectue à la fin du round, et pas à la fin du tour du combattant affecté.</td>
             <td>❌</td>
             <td>❌</td>
         </tr>
@@ -181,6 +181,8 @@ Certains morceaux ou compétences appliquent des bonus ou malus aux statistiques
 Si un combattant reçoit un bonus _(resp. malus)_ dans une statistique pour laquelle il possède déjà un bonus _(resp. malus)_, les deux ne se cumulent pas : il conserve uniquement le plus potent des deux. Par exemple, un client déjà affecté par Attaque ⮝⮝ qui reçoit Attaque ⮝ conserve uniquement Attaque ⮝⮝.
 
 Si un combattant reçoit un malus _(resp. bonus)_ dans une statistique pour laquelle il possède déjà un bonus _(resp. malus)_, la potence de ce malus _(resp. bonus)_ et soustraite à celle de son bonus _(resp. malus)_. Par exemple, un client déjà affecté par Attaque ⮝⮝ qui reçoit Attaque ⮟ conserve uniquement Attaque ⮝. De la même manière, un client déjà affecté par Attaque ⮟⮟ qui reçoit Attaque ⮝⮝ perd simplement tout bonus ou malus.
+
+Les bonus et malus d'ATQ et de CRIT tick down à la fin du tour du combattant affecté. Ceux de PROT tick down à la fin du round.
 
 ## Valeur des bonus et malus
 
