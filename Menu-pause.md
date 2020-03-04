@@ -11,6 +11,8 @@ Comprend :
 * Le modèle 3D de [Théodore](https://github.com/rambarde/rambarde/wiki/Th%C3%A9odore)
 * La liste des [morceaux innés](https://github.com/rambarde/rambarde/wiki/Morceaux#morceaux-inn%C3%A9s) choisis pour cette expédition  (4 morceaux)
 * La liste des [instruments](https://github.com/rambarde/rambarde/wiki/Instruments) choisis pour cette expédition et de leurs [morceaux](https://github.com/rambarde/rambarde/wiki/Morceaux) (2 instruments ayant chacun 4 morceaux)
+* Le [morceau de transe](https://github.com/rambarde/rambarde/wiki/Morceaux#morceaux-de-transe) de Théodore (1 morceau)
+* L'[inspiration](https://github.com/rambarde/rambarde/wiki/Inspiration) et la [transe](https://github.com/rambarde/rambarde/wiki/Inspiration) de Théodore (1 jauge d'inspiration + 1 jauge de transe)
 * L'[argent](https://github.com/rambarde/rambarde/wiki/Or) de Théodore
 
 Survoler un morceau affiche les détails suivants (exactement comme en combat) : 
