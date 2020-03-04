@@ -34,7 +34,7 @@ Comprend :
 * La liste des [compétences](https://github.com/rambarde/rambarde/wiki/Comp%C3%A9tences) de chaque client (4 compétences par client)
 * L'équipement assigné à chaque client ([arme](https://github.com/rambarde/rambarde/wiki/Armes) et [armure](https://github.com/rambarde/rambarde/wiki/Armures))
 
-Si l'écran est trop chargé, il est envisageable de faire apparaître les statistiques uniquement si on survole avec la souris le nom de la classe (car à chaque classe est associée des stats fixes).
+Si l'écran est trop chargé, il est envisageable de faire apparaître les statistiques uniquement si on survole la classe (car à chaque classe est associée des stats fixes).
 
 Quoi qu'il arrive : 
 * Survoler une compétence nous indique son nom et son effet.
