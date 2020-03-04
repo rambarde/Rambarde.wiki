@@ -23,7 +23,7 @@ _Exemple (attention il manque certains éléments sur l'exemple !) :_
 ![Menu pause résumé Théodore](https://imagizer.imageshack.com/img922/4835/dJaM3r.png)
 
 ## Onglet Clients
-Peut être concentré en un onglet (c'est préférable), ou sinon un onglet par [client](https://github.com/rambarde/rambarde/wiki/Clients).
+Peut être concentré en un seul onglet (c'est préférable), ou sinon un onglet par [client](https://github.com/rambarde/rambarde/wiki/Clients).
 
 Comprend : 
 * Le modèle 3D des clients OU leur visage OU leur fiche perso comme dans le [menu clients de La Guilde™](https://github.com/rambarde/rambarde/wiki/La-Guilde%E2%84%A2#%EF%B8%8F-menu-clients)
@@ -33,8 +33,6 @@ Comprend :
 * Les [traits](https://github.com/rambarde/rambarde/wiki/Traits) des clients (1 trait par client)
 * La liste des [compétences](https://github.com/rambarde/rambarde/wiki/Comp%C3%A9tences) de chaque client (4 compétences par client)
 * L'équipement assigné à chaque client ([arme](https://github.com/rambarde/rambarde/wiki/Armes) et [armure](https://github.com/rambarde/rambarde/wiki/Armures))
-
-Si l'écran est trop chargé, il est envisageable de faire apparaître les statistiques uniquement si on survole la classe (car à chaque classe est associée des stats fixes).
 
 Quoi qu'il arrive : 
 * Survoler une compétence nous indique son nom et son effet.
