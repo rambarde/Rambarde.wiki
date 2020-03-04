@@ -4,7 +4,7 @@
 
 Un statut est une altération passive infligée à un [client](https://github.com/rambarde/rambarde/wiki/Clients) ou à un [monstre](https://github.com/rambarde/rambarde/wiki/Monstres) lors d'un [combat](https://github.com/rambarde/rambarde/wiki/Combat).
 
-Les différents statuts sont de durée variable (fixe, jusqu'à guérison, jusqu'à la fin de l'[expédition](https://github.com/rambarde/rambarde/wiki/Exp%C3%A9ditions)...). Tous les statuts non permanents tick down à la fin du tour du combattant affecté (à l'exception de _Marqué_, _Grâce_ et _Riposte_).
+Les différents statuts sont de durée variable (fixe, jusqu'à guérison, jusqu'à la fin de l'[expédition](https://github.com/rambarde/rambarde/wiki/Exp%C3%A9ditions)...). Tous les statuts non permanents tick down à la fin du tour du combattant affecté (à l'exception de _Marqué_, _Grâce_, _Invisible_ et _Riposte_).
 
 Les statuts peuvent affecter les [statistiques](https://github.com/rambarde/rambarde/wiki/Statistiques) ou le comportement des monstres et clients.
 
@@ -144,7 +144,7 @@ Les statuts peuvent affecter les [statistiques](https://github.com/rambarde/ramb
             <td>15</td>
 <td><b>Ciblage</b></td>
             <td>Invisible</td>
-            <td>Le combattant affecté ne peut pas être ciblé par les compétences des monstres.</td>
+            <td>Le combattant affecté ne peut pas être ciblé par les compétences des monstres. Le tick down s'effectue à la fin du round, et pas à la fin du tour du combattant affecté.</td>
             <td>❌</td>
             <td>✔️</td>
         </tr>
