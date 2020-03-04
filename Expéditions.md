@@ -18,7 +18,7 @@ Le joueur aura connaissance à l'avance de la difficulté relative des différen
 
 ![Mockup choix de chemins en expédition](https://imagizer.imageshack.com/img921/7160/1RHfxq.jpg)
 
-Les combats peuvent être entrecoupés d'[évènements aléatoires](https://github.com/rambarde/rambarde/wiki/%C3%89v%C3%A8nements-al%C3%A9atoires).
+Les combats peuvent être entrecoupés d'[évènements aléatoires](https://github.com/rambarde/rambarde/wiki/%C3%89v%C3%A8nements-al%C3%A9atoires). Il y a des [dialogues](https://github.com/rambarde/rambarde/wiki/Dialogues) pendant les expéditions.
 
 Si le joueur remporte le dernier combat de l'expédition (généralement un boss), celle-ci est réussie. Si tous les clients sont épuisés au cours d'un combat ou d'un évènement aléatoire, l'expédition se solde par un échec. Au cours d'une expédition, les clients ne reviennent pas “à la vie” entre deux combats une fois épuisés.
 
