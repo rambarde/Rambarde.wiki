@@ -5,6 +5,9 @@ Une incompétence est une case sur la [roue des compétences](https://github.com
 
 Les [monstres](https://github.com/rambarde/rambarde/wiki/Monstres) n'ont pas d'incompétence.
 
+Idée visuelle : 
+![Schéma incompétence](http://imageshack.com/a/img924/6831/tlrBDJ.png)
+
 ## Incompétences communes
 
 Tous les clients, quelle que soit leur classe, peuvent utiliser une de ces incompétences.
