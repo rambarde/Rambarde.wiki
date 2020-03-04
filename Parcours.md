@@ -10,10 +10,11 @@ Les parcours peuvent être déverrouillés et améliorés à la [Guilde™](http
 
 ## Parcours et expéditions
 
-* La forêt est le seul environnement **absolument essentiel** au jeu. On travaille dessus en priorité.
+* Le Haut Bois : Environnement débloqué dès le début du jeu. C'est une forêt dans laquelle La Guilde™ organise des expéditions depuis longtemps. Il y a beaucoup de faux éléments de décors et les combats sont essentiellement contre des faux monstres. (couleurs chaudes jaune/vert)
+* Le Tombour : Environnement déblocable après avoir rempli [certaines conditions](https://github.com/rambarde/rambarde/wiki/Scénario#walkthrough). C'est une crypte fraîchement découverte par La Guilde™, qui y organise ses premières expéditions. Il n'y a aucun faux élément de décor et les combats sont essentiellement contre des vrais monstres. (couleurs froides gris/bleu)
 
-Idées supplémentaires :
-* Plage à l’aube avec le jour qui se lève (couleurs chaudes)
-* Zone de neige puis ruines glaciales (couleurs froides)
+Idées supplémentaires (qui ne seront pas dans la vertical slice) :
+* Plage à l’aube avec le jour qui se lève (couleurs chaudes orangées)
+* Zone de neige puis ruines glaciales (couleurs froides bleutées)
 
 
