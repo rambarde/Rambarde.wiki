@@ -26,10 +26,8 @@
 
 **[Classe](https://github.com/rambarde/rambarde/wiki/Classes) :** Archétype définissant l'ensemble des compétences d'un client
 
-**[Race](https://github.com/rambarde/rambarde/wiki/Races) :** Archétype définissant l'ensemble des compétences des monstres
-
 **[Expédition](https://github.com/rambarde/rambarde/wiki/Exp%C3%A9ditions) :** Aventure menée par les clients décidée par le joueur
 
 **[Parcours](https://github.com/rambarde/rambarde/wiki/Parcours):** Décor/Archétype de décor pour les expéditions
 
-**[Statuts](https://github.com/rambarde/rambarde/wiki/Statuts):** Altération passive infligée à un client ou un monstre en combat
+**[Statut](https://github.com/rambarde/rambarde/wiki/Statuts):** Altération passive infligée à un client ou un monstre en combat
