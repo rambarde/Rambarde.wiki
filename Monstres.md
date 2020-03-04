@@ -5,7 +5,7 @@ Les monstres sont les ennemis que doivent affronter les [clients](https://github
 
 À chaque monstre sont associées ses [statistiques](https://github.com/rambarde/rambarde/wiki/Statistiques) de base, ainsi que le pool de [compétences](https://github.com/rambarde/rambarde/wiki/Comp%C3%A9tences) qui lui seront disponibles. Quelques compétences sont choisies parmi ce pool et agencées pour composer la [roue de compétences](https://github.com/rambarde/rambarde/wiki/Roue-des-comp%C3%A9tences) du monstre.
 
-# Monstres de la forêt
+# Monstres du Haut Bois
 
 ## Gobelin
 
@@ -419,7 +419,7 @@ Faux monstre : Prop de rocher avec des faux yeux googly eyes. Les attaques sont 
 Faux monstre : Quelqu'un dans une prop d’arbre en carton.
 
 
-# Monstres de la crypte
+# Monstres du Tombour
 
 ## Fantôme
 
@@ -588,7 +588,7 @@ Commence le combat avec <i>Grâce P</i>. Inflige <i>Maudit 1</i> à sa cible lor
 Vrai monstre : Boule de lumière pure.
 
 
-## Zombie / Squelette
+## Squelette
 
 ### Statistiques de base
 
@@ -635,10 +635,10 @@ Vrai monstre : Boule de lumière pure.
 
 ### Idées visuelles
 
-Vrai monstre (zombie) : Modèle d’un humain avec une peau verdâtre et une animation de zombie.
+Vrai monstre (squelette) : Modèle d’un squelette réanisé, avec des os blancs.
 
 
-## Zombie / Squelette énervé
+## Squelette énervé
 
 ### Statistiques de base
 
@@ -689,10 +689,10 @@ Chaque fois qu’il inflige des dégâts à un client, il se calme et reçoit AT
 
 ### Idées visuelles
 
-Vrai monstre (zombie) : Même modèle que le Zombie, mais avec des couleurs jaunes et rouges et un visage énervé.
+Vrai monstre (squelette) : Même modèle que le Squelette, mais avec des couleurs jaunes et rouges et un visage énervé.
 
 
-## Zombie / Squelette enrhumé
+## Squelette enrhumé
 
 ### Statistiques de base
 
@@ -724,4 +724,4 @@ Vrai monstre (zombie) : Même modèle que le Zombie, mais avec des couleurs jaun
 
 ### Idées visuelles
 
-Vrai monstre (zombie) : Même modèle que le Zombie, mais avec une teinte plus pâle et une grosse goutte au nez.
+Vrai monstre (squelette) : Même modèle que le Squelette, mais avec une teinte plus pâle et une grosse goutte au nez.
