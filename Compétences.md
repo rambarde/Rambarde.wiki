@@ -222,7 +222,7 @@ Il existe également des compétences négatives, les [incompétences](https://g
         <td>34</td>
         <td>Astromancien</td>
         <td>Frappe de Lumière </td>
-        <td>ATQ 70% ; soi + PROT ⮝ ; tous les clients</td>
+        <td>ATQ 70% ; un monstre + PROT ⮝ ; tous les clients</td>
     </tr>
     <tr>
         <td>35</td>
