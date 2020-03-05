@@ -93,21 +93,21 @@ Chaque client possède deux incompétences possibles supplémentaires selon sa c
         <td>Paladin</td>
         <td>Dégonflé </td>
         <td>“Vous pouvez le frapper lui plutôt ?” </td>
-        <td>PROT ⮟⮟⮟ ; soi-même + <i>Marqué 2</i> ; un allié</td>
+        <td>PROT ⮟⮟⮟ ; soi-même + <i>Marqué 2</i> ; un autre client</td>
     </tr>
     <tr>
         <td>10</td>
         <td>Capitaine</td>
         <td>Discours de maître </td>
         <td>“Mes amis, c’est aujourd’hui que nous entrons dans l’Histoire !”</td>
-        <td>ATQ ⮝⮝ + PROT ⮝⮝ + CRIT ⮝⮝ ; tous les alliés</td>
+        <td>ATQ ⮝⮝ + PROT ⮝⮝ + CRIT ⮝⮝ ; tous les clients</td>
     </tr>
     <tr>
         <td>11</td>
         <td>Capitaine</td>
         <td>Discours pas super </td>
         <td>“Ok c’est mal barré mais ça va aller hein” </td>
-        <td>PROT ⮟⮟ ; tous les alliés</td>
+        <td>PROT ⮟⮟ ; tous les clients</td>
     </tr>
     <tr>
         <td>12</td>
@@ -121,7 +121,7 @@ Chaque client possède deux incompétences possibles supplémentaires selon sa c
         <td>Duelliste</td>
         <td>Excès de confiance </td>
         <td>“Eh regardez, les yeux fermés !”</td>
-        <td>ATQ 100% ; un allié</td>
+        <td>ATQ 100% ; un autre client</td>
     </tr>
     <tr>
         <td>14</td>
