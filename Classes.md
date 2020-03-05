@@ -274,7 +274,7 @@ Lorsqu'un [client](https://github.com/rambarde/rambarde/wiki/Clients) est géné
     <tr>
         <td>34</td>
         <td>Frappe de Lumière </td>
-        <td>ATQ 70% ; soi + PROT ⮝ ; tous les clients</td>
+        <td>ATQ 70% ; un monstre + PROT ⮝ ; tous les clients</td>
     </tr>
     <tr>
         <td>35</td>
