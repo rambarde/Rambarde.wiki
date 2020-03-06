@@ -52,7 +52,7 @@ Théodore peut emporter avec lui deux morceaux de Tier 1, un de Tier 2 et un de 
             <td>3</td>
             <td>Contrattempo</td>
             <td><b>1</b></td>
-            <td>Change la cible parmi celles valides pour la prochaine compétence ; une cible</td>
+            <td>Choisissez la cible parmi celles valides pour la prochaine compétence ; une cible</td>
             <td>--------</td>
             <td>Inspi</td>
             <td>Transe</td>
