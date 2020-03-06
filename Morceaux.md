@@ -213,7 +213,7 @@ Théodore peut emporter avec lui deux morceaux de Tier 1, un de Tier 2 et un de 
             <td>19</td>
             <td>Moderato</td>
             <td><b>1</b></td>
-            <td>Attaque ⮟⮟, Protection ⮝⮝⮝ ; un client</td>
+            <td>Attaque ⮟⮟, Protection ⮝⮝⮝ ; une cible</td>
             <td>--------</td>
             <td>Inspi</td>
             <td>Transe</td>
