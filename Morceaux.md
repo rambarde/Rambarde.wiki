@@ -340,6 +340,7 @@ Théodore peut emporter avec lui deux morceaux de Tier 1, un de Tier 2 et un de 
 ## Morceaux de Transe
 
 Lorsque la jauge de Transe de Théodore est pleine, le morceau de Transe devient disponible et peut être placé dans la partition lors de la [phase composition](https://github.com/rambarde/rambarde/wiki/Combat#phase-composition). Le morceau de Transe disponible au cours de chaque [expédition](https://github.com/rambarde/rambarde/wiki/Exp%C3%A9ditions) dépend de la combinaison des types des deux instruments transportés par Théodore.
+Les morceaux de Transe ne sont pas des mélodies jouées par le joueur. Lorsqu'elles sont utilisées, leurs effets s'activent automatiquement.
 
 <table>
     <tbody>
@@ -348,48 +349,41 @@ Lorsque la jauge de Transe de Théodore est pleine, le morceau de Transe devient
             <td><b>Nom</b></td>
             <td><b>Combinaison</b></td>
             <td><b>Effet</b></td>
-            <td><b>Mélodie</b></td>
         </tr>
         <tr>
             <td>33</td>
             <td>Coda</td>
             <td>Attaque - Attaque</td>
             <td><i>Implacable, Précipitation 1</i> ; tous les clients</td>
-            <td>--------</td>
         </tr>
         <tr>
             <td>34</td>
             <td>Con Bravura</td>
             <td>Attaque - Protection </td>
             <td><i>Riposte 2</i> ; tous les clients</td>
-            <td>--------</td>
         </tr>
         <tr>
             <td>35</td>
             <td>Prestissimo</td>
             <td>Attaque - Soin</td>
             <td><i>Discipliné 1, Exalté 1</i> ; tous les clients</td>
-            <td>--------</td>
         </tr>
         <tr>
             <td>36</td>
             <td>Pianissimo</td>
             <td>Protection - Protection</td>
             <td><i>Invisible 1</i> ; tous les clients</td>
-            <td>--------</td>
         </tr>
         <tr>
             <td>37</td>
             <td>Maestoso Da Capo</td>
             <td>Protection - Soin</td>
             <td><i>Grâce 5</i> ; tous les clients</td>
-            <td>--------</td>
         </tr>
         <tr>
             <td>38</td>
             <td>Pacato</td>
             <td>Soin - Soin</td>
             <td>Guérit tous les statuts négatifs ; tous les clients</td>
-            <td>--------</td>
         </tr>
 </table>
