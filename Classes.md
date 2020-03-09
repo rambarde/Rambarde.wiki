@@ -284,7 +284,7 @@ Lorsqu'un [client](https://github.com/rambarde/rambarde/wiki/Clients) est géné
     <tr>
         <td>36</td>
         <td>Absolution Stellaire</td>
-        <td>Soin 40% + Soigne <i>Poison, Confus, Maudit, Déstabilisé</i> ; un monstre</td>
+        <td>Soin 40% + Soigne <i>Poison, Confus, Maudit, Déstabilisé</i> ; un client</td>
     </tr>
     <tr>
         <td>37</td>
