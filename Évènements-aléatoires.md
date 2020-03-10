@@ -187,3 +187,59 @@ Maladroitement, l’un d’entre eux tente de porter sa main à la sacoche de l�
 </table>
 
 ***
+
+
+**Les poltrons face au tronc**
+
+Vous progressez sur un étroit sentier dans les bois, mais un arbre tombé au milieu du chemin vous empêche de passer. <br>
+Vous voyez tous les membres de votre groupe perdre leurs moyens et aucune idée ne leur vient à l’esprit pour franchir ce banal obstacle.
+
+
+<table>
+<tbody>
+         <tr>
+            <td><b>Choix 1</b></td>
+            <td><b>Choix 2</b></td>
+        </tr>
+        <tr>
+            <td>Conseiller à votre équipe de réduire l’arbre en cendres.
+
+> _Un client est de la classe Elémentaliste._</td>
+            <td>
+Conseiller à votre équipe de contourner l’obstacle en passant par les fourrés.
+</td>
+        </tr>
+        <tr>
+            <td>
+
+> _Si réussite_
+
+Un des membres de votre groupe est Elémentaliste. <br>
+Sans vraiment maîtriser ses gestes, il crée une boule de feu et la propulse en direction de l’arbre, qui explose instantanément en mille morceaux. Radical, mais efficace.
+
+**L'Élémentaliste reçoit _Implacable_.**
+</td>
+            <td>
+
+L’équipe tente de progresser tant bien que mal à l’extérieur du chemin. <br>
+Tout le monde se marche dessus, des cris s’élevant lorsqu’une ronce effleure une jambe, qu’une brindille griffe un bout de peau ou qu’une branche frappe un visage.
+
+
+**Tous les membres de l’équipe perdent 10% de leur END.**
+</td></tr>
+        <tr>
+            <td>
+
+> _Si échec_
+
+
+Aucun membre de votre groupe n’est Elémentaliste. <br>
+Les coups portés à l’arbre sont très peu efficaces. L’opération prend une heure et tout le monde finit dans un état de fatigue non négligeable. 
+
+**Tous les membres de l’équipe perdent 10% de leur END et reçoivent _Traînard 1_.**
+</td>
+            <td>-</td>
+        </tr>
+</table>
+
+***
