@@ -80,13 +80,14 @@ Ce n’est qu’après quelques secondes que vous entendez un bourdonnement sour
             <td>Jouer un morceau pour calmer les abeilles.
 
 > _Théodore est Inspiré ou Passionné._</td>
-            <td>S’interposer entre votre équipe et les abeilles.</td>
+            <td>
+S’interposer entre votre équipe et les abeilles.
+</td>
         </tr>
         <tr>
             <td>
 
 > _Si réussite_
-
 
 Vous êtes inspiré. <br>
 Les abeilles se calment instantanément à l’écoute de votre douce musique. <br>
@@ -112,6 +113,76 @@ Votre musique ne fait qu’aggraver l’état déjà inquiétant des abeilles, q
 **Tous les membres de l’équipe perdent 10% de leur END et reçoivent _Poison 2_.**
 </td>
             <td>-</td>
+        </tr>
+</table>
+
+***
+
+**La douleur de l’homme en pleurs**
+
+Vous entendez des cris de douleur au loin. Vous accourez dans la direction des hurlements. Vous voyez un homme allongé sur le sol, tenant sa jambe contre lui et pleurant à chaudes larmes. <br>
+“J’ai mal ! Au secours ! Aaaaah !” <br>
+Vous remarquez que le regard des membres de votre groupe se porte sur la bourse du blessé.
+
+
+<table>
+<tbody>
+         <tr>
+            <td><b>Choix 1</b></td>
+            <td><b>Choix 2</b></td>
+        </tr>
+        <tr>
+            <td>Encourager votre équipe à soigner l’homme.
+
+> _Un client est de la classe Paladin ou Astromancien._</td>
+            <td>Laisser votre équipe voler l’homme.
+
+> _Un client est de la classe Roublard._
+</td>
+        </tr>
+        <tr>
+            <td>
+
+> _Si réussite_
+
+Un des membres de votre groupe est capable de soigner l’homme. <br>
+Il se penche sur le blessé et ferme les yeux. La douleur quitte le visage de l’homme, qui se relève et vous remercie chaudement. Vous reprenez votre route, sentant les effets du soin se propager à toute l’équipe.
+
+**Tous les membres de l’équipe reçoivent _Régénération 3_.**
+
+</td>
+            <td>
+
+> _Si réussite_
+
+Un des membres de votre groupe est Roublard. <br>
+Il se penche au dessus de la bourse de l’homme pendant que les autres font diversion. <br>
+Il réussit à subtiliser la sacoche et se relève en sifflotant. <br>
+Vous quittez l’homme, toujours en pleurs, particulièrement satisfaits de la tournure des événements. 
+
+**Un membre de l’équipe paiera X d’or en plus à la fin de l’expédition.**
+
+</td></tr>
+        <tr>
+            <td>
+
+> _Si échec_
+
+Aucun membre de votre groupe n’est capable de soigner l’homme. <br>
+L’un d’entre eux se penche tout de même sur lui pour essayer de soigner la blessure, mais ne fait qu’empirer la situation. L’homme se tord de douleur et vous décidez de l’abandonner à son sort. <br>
+Les regards de jugement pèsent lourd sur la personne s’étant ridiculisée.
+
+**Un membre de l’équipe reçoit  _Inapte 1_.**
+</td>
+            <td>
+
+> _Si échec_
+
+Aucun membre de votre groupe n’est Roublard. <br> 
+Maladroitement, l’un d’entre eux tente de porter sa main à la sacoche de l’homme. Celui-ci s’en rend compte et commence à se débattre, donnant des coups de poing et de pied à tout va. Votre troupe est obligée de s’éloigner de lui, après avoir encaissé quelques chocs.
+
+**Tous les membres de l’équipe perdent 10% de leur END.**
+</td>
         </tr>
 </table>
 
