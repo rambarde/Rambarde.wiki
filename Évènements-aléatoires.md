@@ -24,7 +24,7 @@ L’un des membres de votre troupe porte une main tremblante à sa bourse, alors
             <td><b>Choix 2</b></td>
         </tr>
         <tr>
-            <td>Laisser le groupe attaquer les voleurs.
+            <td>Laisser votre groupe attaquer les voleurs.
 
 > _Un client possède au moins X d’ATQ._</td>
             <td>Laisser les voleurs dérober vos biens.</td>
