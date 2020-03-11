@@ -86,7 +86,7 @@ Chaque client possède deux incompétences possibles supplémentaires selon sa c
         <td>Paladin</td>
         <td>Gonflé à bloc</td>
         <td>“Vous ne passerez pas !” </td>
-        <td>Soin 100% + PROT ⮝⮝⮝ ; soi-même</td>
+        <td>Soin 30 + PROT ⮝⮝⮝ ; soi-même</td>
     </tr>
     <tr>
         <td>9</td>
