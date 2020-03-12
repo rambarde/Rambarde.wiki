@@ -12,6 +12,7 @@ Une boîte de dialogue apparaît, décrivant un évènement divers lié à l'exp
 >_Attention, ce qui est écrit de cette manière ne doit pas être visible par le joueur._
 
 ### Haut Bois
+
 **Les brigands malveillants**
 
 Un groupe de trois voleurs vous encercle. Vous ne les reconnaissez pas, ils ne semblent pas faire partie de l’expédition. S’agirait-il de réels brigands ? Pas le temps d’en savoir plus, ils menacent le groupe sous votre surveillance.<br>
