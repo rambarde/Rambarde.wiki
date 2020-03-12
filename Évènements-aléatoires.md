@@ -243,3 +243,78 @@ Les coups portés à l’arbre sont très peu efficaces. L’opération prend un
 </table>
 
 ***
+
+**Le repos des héros**
+
+Cela fait quelques temps que votre expédition a commencé et la fatigue commence à se faire sentir. Au détour d’un chemin, le groupe découvre une petite clairière balayée par les doux rayons du soleil. <br>
+Quelqu'un exprime sa volonté de faire une pause pour récupérer un peu d’énergie. Il est rapidement rejoint par le reste de l’équipe. Tous se tournent vers vous pour votre approbation.
+
+
+
+<table>
+<tbody>
+         <tr>
+            <td><b>Choix 1</b></td>
+            <td><b>Choix 2</b></td>
+        </tr>
+        <tr>
+            <td>Faire une pause.</td>
+            <td>Insister pour continuer.</td>
+        </tr>
+        <tr>
+            <td>
+
+Le groupe passe plusieurs minutes à se reposer et retrouve ses forces au prix d’un petit retard et d’une certaine léthargie. <br>
+Finalement, tout le monde se remet gaiement en route.
+
+**Tous les membres de l’équipe récupèrent 10% de leur END et reçoivent _Traînard 2_.**
+</td>
+            <td>
+
+Malgré leurs protestations, les membres de votre troupe vous écoutent et vous poursuivez votre chemin. <br>
+Leur santé physique en prend un coup, mais la frustration les rend plus combatifs.
+
+**Tous les membres de l’équipe perdent 10% de leur END et reçoivent _Riposte 1_.**
+</td></tr>
+</table>
+
+***
+
+**Le marchand ambulant**
+
+Le tintement d’une cloche se fait entendre à seulement quelques mètres de vous, suivi de la voix d’un être humain. <br>
+“Approchez approchez ! Venez profiter de réductions spéciales à durée très limitée !” <br>
+Cette voix, vous la connaissez, c’est celle du bon vieux Ruel, comédien engagé par la Guilde™ pour jouer un rôle de marchand durant les expéditions. Il vend toutes sortes de babioles inutiles aux clients les plus crédules. <br>
+Vous êtes étonné de voir votre équipe se ruer sur lui pour le détrousser.
+
+
+
+
+<table>
+<tbody>
+         <tr>
+            <td><b>Choix 1</b></td>
+            <td><b>Choix 2</b></td>
+        </tr>
+        <tr>
+            <td>Protéger Ruel. Se prendre des coups, ce n’est pas dans son contrat !</td>
+            <td>Donner un pot-de-vin à Ruel. On peut faire une exception au contrat aujourd’hui !</td>
+        </tr>
+        <tr>
+            <td>
+
+Vous vous interposez et empêchez vos brutes de maltraiter votre comédien. Vous leur expliquez qu’ils n’ont pas tous les droits dans une expédition à la Guilde™. <br>
+L’un des membres du groupe est déçu. Un autre, très envieux des biens du marchand, se résigne à faire ses emplettes.
+
+**Un membre de l’équipe reçoit _Imprévisible 3_ et vous obtenez X d’or.**
+</td>
+            <td>
+
+Vos brutes sont fières d’avoir obtenu un grand butin. Vous les regardez, dépité, se partageant la maigre sacoche de votre comédien. <br>
+Ruel mettra un peu de temps à s’en remettre.
+
+**Tous les membres de l’équipe reçoivent _Exalté 1_ et vous perdez X d’or.**
+</td></tr>
+</table>
+
+***
