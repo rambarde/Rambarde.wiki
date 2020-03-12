@@ -5,7 +5,13 @@ Un évènement aléatoire **peut** se produire au cours d'une [expédition](http
 
 Une boîte de dialogue apparaît, décrivant un évènement divers lié à l'expédition (mais pas un combat). Au cours d'évènements aléatoires, le joueur doit faire un choix (oui / non par exemple) qui a des conséquences sur l'expédition ou sur les [clients](https://github.com/rambarde/rambarde/wiki/Clients). Jusqu'à deux évènements aléatoires peuvent se produire entre deux combats.
 
-![Mockup événement aléatoire](https://imagizer.imageshack.com/img923/2532/R5mzFG.jpg)
+![Mockup événement aléatoire](http://imageshack.com/a/img922/6282/nhIJPs.jpg)
+
+### Choix avec test : 
+![Mockup événement aléatoire avec test]( http://imageshack.com/a/img923/2204/BJ9sZs.jpg)
+
+### Choix sans test : 
+![Mockup événement aléatoire sans test](http://imageshack.com/a/img924/2833/AvNnwZ.jpg)
 
 ## Liste des évènements aléatoires
 
