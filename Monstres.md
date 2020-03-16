@@ -433,7 +433,7 @@ Faux monstre : Quelqu'un dans une prop d’arbre en carton.
 
 ### Règles spéciales
 
-Commence le combat avec <i>Assourdi P</i> et <i>Condamné 3</i>.
+Commence le combat avec <i>Condamné 3</i>.
 
 ### Compétences
 
