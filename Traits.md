@@ -47,13 +47,13 @@ Un trait représente un effet passif qui peut être positif ou négatif. Un clie
         <td>5</td>
         <td>Bruyant</td>
 <td>“COMMENT ÇA JE FAIS TROP DE BRUIT ?!”</td>
-        <td>Au début de chaque combat, reçoit <i>Marqué 2</i>.</td>
+        <td>Au début de chaque combat, reçoit <i>Marqué 1</i>.</td>
     </tr>
  <tr>
         <td>6</td>
         <td>Impatient</td>
 <td>“Dégagez de mon chemin, j’ai pas que ça à faire.”</td>
-        <td>Au début de chaque combat, a 50% de subir <i>Implacable</i>.</td>
+        <td>Au début de chaque combat, a 50% de recevoir <i>Implacable 1</i>.</td>
     </tr>
  <tr>
         <td>7</td>
@@ -77,13 +77,13 @@ Un trait représente un effet passif qui peut être positif ou négatif. Un clie
         <td>10</td>
         <td>Balance</td>
 <td>“Si tu me touches, je vais le dire.”</td>
-        <td>À chaque fois qu'un ennemi le blesse, a 20% de chance de le <i>Marquer 2</i>.</td>
+        <td>À chaque fois que ce client est blessé par un monstre, ce dernier a 20% de chance de recevoir <i>Marqué 2</i>.</td>
     </tr>
   <tr>
         <td>11</td>
         <td>Pleurnicheur</td>
 <td>“Allez-y sans moi, je ne suis qu’un fardeau pour le groupe.”</td>
-        <td>A une PROT très faible (5%) mais chaque fois qu’il est blessé, ses alliés ont 20% de chances de recevoir ATQ ⮝⮝</td>
+        <td>A une PROT (hors armure) de -10% mais chaque fois qu’il est blessé, ses alliés ont 20% de chances de recevoir ATQ ⮝⮝</td>
     </tr>
     <tr>
         <td>12</td>
