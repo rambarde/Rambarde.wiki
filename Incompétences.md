@@ -10,7 +10,7 @@ Idée visuelle :
 
 ## Incompétences communes
 
-Tous les clients, quelle que soit leur classe, peuvent utiliser une de ces incompétences.
+Tous les clients, quelle que soit leur classe, peuvent utiliser une de ces incompétences. Toutes les incompétences sont utilisées avec PREC 100% et CRIT 0%, indépendamment des bonus / malus et statuts des clients.
 
 <table>
     <tr>
@@ -41,13 +41,13 @@ Tous les clients, quelle que soit leur classe, peuvent utiliser une de ces incom
         <td>3</td>
         <td>Erreur bête </td>
         <td>“Fichtre !” </td>
-        <td>ATQ 100% ; soi-même</td>
+        <td>ATQ 150% ; soi-même</td>
     </tr>
     <tr>
         <td>4</td>
         <td>Ligaments croisés </td>
         <td>*Bruits de douleur*</td>
-        <td>ATQ 25% + <i>Traînard 2</i> ; soi-même</td>
+        <td>ATQ 50% + ATQ ⮟⮟ + PROT ⮟⮟ ; soi-même</td>
     </tr>
     <tr>
         <td>5</td>
@@ -65,7 +65,7 @@ Tous les clients, quelle que soit leur classe, peuvent utiliser une de ces incom
         <td>7</td>
         <td>Acouphène </td>
         <td>“Quoi ? J’entends plus rien !” </td>
-        <td><i>Assourdi 5</i> ; soi-même</td>
+        <td><i>Assourdi 3</i> ; soi-même</td>
     </tr>
 </table>
 
@@ -86,7 +86,7 @@ Chaque client possède deux incompétences possibles supplémentaires selon sa c
         <td>Paladin</td>
         <td>Gonflé à bloc</td>
         <td>“Vous ne passerez pas !” </td>
-        <td>Soin 30 + PROT ⮝⮝⮝ ; soi-même</td>
+        <td>Soin 20 + PROT ⮝⮝⮝ ; soi-même</td>
     </tr>
     <tr>
         <td>9</td>
@@ -100,7 +100,7 @@ Chaque client possède deux incompétences possibles supplémentaires selon sa c
         <td>Capitaine</td>
         <td>Discours de maître </td>
         <td>“Mes amis, c’est aujourd’hui que nous entrons dans l’Histoire !”</td>
-        <td>ATQ ⮝⮝ + PROT ⮝⮝ + CRIT ⮝⮝ ; tous les clients</td>
+        <td>ATQ ⮝⮝ + PROT ⮝⮝ ; tous les clients</td>
     </tr>
     <tr>
         <td>11</td>
@@ -114,21 +114,21 @@ Chaque client possède deux incompétences possibles supplémentaires selon sa c
         <td>Duelliste</td>
         <td>Prise de confiance </td>
         <td>“Laissez-moi faire.”</td>
-        <td> ATQ ⮝⮝⮝ + PROT ⮝⮝⮝ + CRIT ⮝⮝⮝ ; soi-même</td>
+        <td> ATQ ⮝⮝⮝ + CRIT ⮝⮝⮝ ; soi-même</td>
     </tr>
     <tr>
         <td>13</td>
         <td>Duelliste</td>
         <td>Excès de confiance </td>
         <td>“Eh regardez, les yeux fermés !”</td>
-        <td>ATQ 100% ; un autre client</td>
+        <td>ATQ 150% ; un autre client</td>
     </tr>
     <tr>
         <td>14</td>
         <td>Roublard</td>
         <td>Assassin enthousiaste</td>
         <td>“Celui-là, je me le fais !”</td>
-        <td>ATQ 200% ; un ennemi</td>
+        <td>ATQ 180% ; un ennemi</td>
     </tr>
     <tr>
         <td>15</td>
@@ -142,14 +142,14 @@ Chaque client possède deux incompétences possibles supplémentaires selon sa c
         <td>Astromancien</td>
         <td>Astres alignés </td>
         <td>“Ah ben ça tombe bien” </td>
-        <td>Soin 50% ; tous les clients</td>
+        <td>Soin 15 ; tous les clients</td>
     </tr>
     <tr>
         <td>17</td>
         <td>Astromancien</td>
         <td>Ciel voilé </td>
         <td>“C’est pas moi c’est les cartes”</td>
-        <td>Guérit <i>Régénération, Implacable, Précipitation, Exalté, Discipliné, Invisible, Grâce</i> ; tous les clients</td>
+        <td>Soigne tous les statuts positifs (<i>Régénération, Implacable, Précipitation, Exalté, Discipliné, Invisible, Grâce</i>) ; tous les clients</td>
     </tr>
     <tr>
         <td>18</td>
@@ -163,6 +163,6 @@ Chaque client possède deux incompétences possibles supplémentaires selon sa c
         <td>Élémentaliste</td>
         <td>Explosion précoce</td>
         <td>“Oups” </td>
-        <td>ATQ 50% ; tous les clients</td>
+        <td>ATQ 80% ; tous les clients</td>
     </tr>
 </table>
