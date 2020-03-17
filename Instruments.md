@@ -21,7 +21,7 @@ _Voir les règles sur l'[inspiration](https://github.com/rambarde/rambarde/wiki/
         </tr>
         <tr>
             <td>0</td>
-            <td>Tambour de foire</td>
+            <td>Tambour de foire (Early)</td>
             <td>Attaque</td>
             <td>Soin 10% sur chaque cible (client) d’un morceau de cet instrument</td>
             <td>Forte (9), Diminuendo (13), Fortissimo (14), Dissonanza (17)</td>
@@ -29,7 +29,7 @@ _Voir les règles sur l'[inspiration](https://github.com/rambarde/rambarde/wiki/
         </tr>
         <tr>
             <td>1</td>
-            <td>Tambour militaire</td>
+            <td>Tambour militaire (Late)</td>
             <td>Attaque</td>
             <td>La jauge de Transe se remplit 25% plus vite</td>
             <td>Allegro (10), Crescendo (12), Decrescendo (15), Fortississimo (16)</td>
@@ -37,7 +37,7 @@ _Voir les règles sur l'[inspiration](https://github.com/rambarde/rambarde/wiki/
         </tr>
         <tr>
             <td>2</td>
-            <td>Luth</td>
+            <td>Luth (Early)</td>
             <td>Protection</td>
             <td>Les gains d’inspiration sont augmentés de 20%</td>
             <td>Risoluto (18), Moderato (19), Dolcissimo (22), Adagio (24)</td>
@@ -45,7 +45,7 @@ _Voir les règles sur l'[inspiration](https://github.com/rambarde/rambarde/wiki/
         </tr>
         <tr>
             <td>3</td>
-            <td>Oud</td>
+            <td>Oud (Late)</td>
             <td>Protection</td>
             <td>Un monstre affecté par un morceau de cet instrument reçoit en plus Traînard 1</td>
             <td>Dolce (20), Adagietto (21), Da Capo (23), Sforzando (25)</td>
@@ -53,7 +53,7 @@ _Voir les règles sur l'[inspiration](https://github.com/rambarde/rambarde/wiki/
         </tr>
         <tr>
             <td>4</td>
-            <td>Flûte symphonique</td>
+            <td>Flûte symphonique (Late)</td>
             <td>Soin</td>
             <td>Lorsqu'un malus (tout niveau) est réduit à 0 sur un client, celui-ci obtient un bonus ⮝ pour la même caractéristique</td>
             <td>Staccato (27), Leggiero (31), Pausa di minima (28), Leggierissimo (32)</td>
@@ -61,7 +61,7 @@ _Voir les règles sur l'[inspiration](https://github.com/rambarde/rambarde/wiki/
         </tr>
         <tr>
             <td>5</td>
-            <td>Flûte champêtre</td>
+            <td>Flûte champêtre (Early)</td>
             <td>Soin</td>
             <td>Un client soigné avec un morceau de cet instrument est aussi guéri du <i>poison</i></td>
             <td>Pausa di croma (26), Fuocoso (11), Staccatissimo (29), Pausa di breve (30)</td>
