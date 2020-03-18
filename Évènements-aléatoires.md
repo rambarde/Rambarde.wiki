@@ -800,3 +800,133 @@ Une énorme boule incandescente s’échappe de l’allume-feu, blessant tous le
 ***
 
 ### Tombour
+
+**La douleur de l’homme en pleurs**
+
+Vous entendez des cris de douleur au loin. Vous accourez dans la direction des hurlements. Vous voyez un homme allongé sur le sol, tenant sa jambe contre lui et pleurant à chaudes larmes. <br>
+“J’ai mal ! Au secours ! Aaaaah !” <br>
+Vous remarquez que le regard des membres de votre groupe se porte sur la bourse du blessé.
+
+
+<table>
+<tbody>
+         <tr>
+            <td><b>Choix 1</b></td>
+            <td><b>Choix 2</b></td>
+        </tr>
+        <tr>
+            <td>Encourager votre équipe à soigner l’homme.
+
+> _Un client est de la classe Paladin ou Astromancien._</td>
+            <td>Laisser votre équipe voler l’homme.
+
+> _Un client est de la classe Roublard._
+</td>
+        </tr>
+        <tr>
+            <td>
+
+> _Si réussite_
+
+Un des membres de votre groupe est capable de soigner l’homme. <br>
+Il se penche sur le blessé et ferme les yeux. La douleur quitte le visage de l’homme, qui se relève et vous remercie chaudement. Vous reprenez votre route, sentant les effets du soin se propager à toute l’équipe.
+
+**Tous les membres de l’équipe reçoivent _Régénération 3_.**
+
+</td>
+            <td>
+
+> _Si réussite_
+
+Un des membres de votre groupe est Roublard. <br>
+Il se penche au dessus de la bourse de l’homme pendant que les autres font diversion. <br>
+Il réussit à subtiliser la sacoche et se relève en sifflotant. <br>
+Vous quittez l’homme, toujours en pleurs, particulièrement satisfaits de la tournure des événements. 
+
+**Un membre de l’équipe paiera X d’or en plus à la fin de l’expédition.**
+
+</td></tr>
+        <tr>
+            <td>
+
+> _Si échec_
+
+Aucun membre de votre groupe n’est capable de soigner l’homme. <br>
+L’un d’entre eux se penche tout de même sur lui pour essayer de soigner la blessure, mais ne fait qu’empirer la situation. L’homme se tord de douleur et vous décidez de l’abandonner à son sort. <br>
+Les regards de jugement pèsent lourd sur la personne s’étant ridiculisée.
+
+**Un membre de l’équipe reçoit  _Inapte 1_.**
+</td>
+            <td>
+
+> _Si échec_
+
+Aucun membre de votre groupe n’est Roublard. <br> 
+Maladroitement, l’un d’entre eux tente de porter sa main à la sacoche de l’homme. Celui-ci s’en rend compte et commence à se débattre, donnant des coups de poing et de pied à tout va. Votre troupe est obligée de s’éloigner de lui, après avoir encaissé quelques chocs.
+
+**Tous les membres de l’équipe perdent 10% de leur END.**
+</td>
+        </tr>
+</table>
+
+***
+
+**Enfer en fer**
+
+Dans un coin d’une pièce isolée se tient un grand sarcophage de fer, dont l’intérieur est hérissé de pointes en métal ensanglantées. L’un des membres de votre groupe, trop curieux, s'approche de l’instrument de torture puis marque une pause avant de se tourner vers vous, le regard intense. <br>
+“Il m’appelle… Je dois m’offrir à lui…” <br>
+Apparemment sous le charme d’un quelconque esprit, l’individu se glisse à l’intérieur de la vierge de fer.
+
+
+
+<table>
+<tbody>
+         <tr>
+            <td><b>Choix 1</b></td>
+            <td><b>Choix 2</b></td>
+        </tr>
+        <tr>
+            <td>Jouer d’un instrument afin de ramener l’irresponsable à la raison.
+
+> _Théodore possède une flûte._</td>
+            <td>
+Laisser faire l’irresponsable. Si ça lui fait plaisir...
+</td>
+        </tr>
+        <tr>
+            <td>
+
+> _Si réussite_
+
+Vous possédez une flûte. <br>
+Les pouvoirs guérisseurs de celle-ci vous permettent d'entonner une mélodie apaisante, exorcisant l’esprit malveillant. <br>
+Le membre de votre troupe inconscient réalise le besoin d’être vigilant lors d’une aventure aussi périlleuse.
+
+**Un membre de l’équipe reçoit _Discipliné_ pour le prochain combat.**
+</td>
+            <td>
+
+L’âme envoûtée pénètre à l’intérieur du sarcophage et referme lentement la trappe. <br>
+Aussitôt que le douleur se fait ressentir, vous la voyez s’extirper avant que les blessures ne deviennent trop sérieuses. <br>
+La douleur est vive, mais rien de très grave.
+
+**Un membre de l’équipe perd 20% de son END.**
+</td></tr>
+        <tr>
+            <td>
+
+> _Si échec_
+
+
+Vous ne possédez pas de flûte. <br>
+Vos chants guérisseurs semblent inefficaces face à la force de l’enchantement. Ils semblent même le renforcer. <br>
+L’âme envoûtée s’enferme à l’intérieur de l’instrument de torture et pousse immédiatement un cri strident, avant de s’en échapper, paniquée. <br>
+Les blessures sont peu profondes mais le traumatisme est bien réel. Vous conduisez immédiatement la compagnie le plus loin possible de ce sarcophage maudit.
+
+**Un membre de l’équipe perd 10% de son END et reçoit _Maudit_ pour le reste de l’expédition.**
+</td>
+            <td>-</td>
+        </tr>
+</table>
+
+***
