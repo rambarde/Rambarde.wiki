@@ -3,11 +3,6 @@
 
 La partition représente le nombre de [morceaux](https://github.com/rambarde/rambarde/wiki/Morceaux) que [Théodore](https://github.com/rambarde/rambarde/wiki/Th%C3%A9odore) va pouvoir jouer ce tour-ci. 
 
-La taille de la partition est limitée. Elle varie à chaque tour selon le nombre de slots consommés au tour précédent. On part de base sur une partition à 5 slots.
+La taille de la partition est limitée. Elle varie selon l'état d'[inspiration](https://github.com/rambarde/rambarde/wiki/Inspiration) de Théodore : 3 slots lorsqu'il est Normal, 4 lorsqu'il est Inspiré, et 5 lorsqu'il est Passionné.
 
-* Si aucun slot n’a été consommé au cours d’un tour (le joueur passe son tour), la partition au tour suivant aura 10 slots.
-* 1 slot consommé dans un tour → la partition au tour suivant aura 9 slots
-* 2 slots consommés dans un tour → la partition au tour suivant aura 8 slots
-* 3 slots consommés dans un tour → la partition au tour suivant aura 7 slots
-* 4 slots consommés dans un tour → la partition au tour suivant aura 6 slots
-* 5 ou + slots consommés dans un tour → la partition au tour suivant aura 5 slots
+Tous les morceaux de Tier 1 occupent un slot, tandis que ceux de Tier 2 et 3 occupent deux slots.
