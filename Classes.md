@@ -8,8 +8,8 @@ Lorsqu'un [client](https://github.com/rambarde/rambarde/wiki/Clients) est géné
 
 ### Statistiques de base
 
-* Endurance 65
-* Attaque 15
+* Endurance 90
+* Attaque 18
 * Protection 20%
 * Précision 90%
 * Critique 5%
@@ -18,49 +18,49 @@ Lorsqu'un [client](https://github.com/rambarde/rambarde/wiki/Clients) est géné
 
 <table>
     <tr>
-        <td><b>ID</b></td>
+        <td><b>Tier</b></td>
         <td><b>Nom</b></td>
         <td><b>Effet</b></td>
     </tr>
     <tr>
-        <td>0</td>
+        <td>1</td>
         <td>Coup d’épée </td>
         <td>ATQ 100% ; un monstre</td>
     </tr>
     <tr>
         <td>1</td>
-        <td>Frappe Fortifiante </td>
-        <td>ATQ 90% ; un monstre + PROT ⮝ ; soi</td>
+        <td>Coup de bouclier</td>
+        <td>ATQ 20% + <i>Étourdi 1</i> ; un monstre</td>
     </tr>
     <tr>
-        <td>2</td>
-        <td>Frappe Sacrée </td>
+        <td>1</td>
+        <td>Frappe fortifiante</td>
         <td>ATQ 60% ; un monstre + Soin 40% ; soi</td>
     </tr>
     <tr>
-        <td>3</td>
-        <td>Coup de Bouclier </td>
-        <td>ATQ 80% + <i>Déstabilisé 2</i> ; un monstre</td>
+        <td>1</td>
+        <td>Guérison</td>
+        <td>Soin 5 + Soigne <i>Poison, Confus, Déstabilisé</i> ; un client</td>
     </tr>
     <tr>
-        <td>4</td>
-        <td>Provocation Mystique</td>
+        <td>2</td>
+        <td>Provocation pieuse</td>
         <td>PROT ⮝⮝ + <i>Marqué 2</i> ; soi</td>
     </tr>
     <tr>
-        <td>5</td>
-        <td>Rempart Sacré </td>
-        <td>PROT ⮝⮝⮝ ; un autre client</td>
+        <td>2</td>
+        <td>Rempart sacré</td>
+        <td>PROT ⮝⮝ ; un autre client</td>
     </tr>
     <tr>
-        <td>6</td>
-        <td>Guérison Revigorante</td>
-        <td>Soin 40% + PROT ⮝⮝ ; un client</td>
+        <td>3</td>
+        <td>Frappe sacrée</td>
+        <td>ATQ 120% ; un monstre + Soin 10 ; soi</td>
     </tr>
     <tr>
-        <td>7</td>
-        <td>Bénédiction </td>
-        <td>Soin 20% + Soigne <i>Poison, Confus, Maudit, Déstabilisé</i> ; un client</td>
+        <td>3</td>
+        <td>Bénédiction</td>
+        <td>Soin 15 + ATQ ⮝ + PROT ⮝ ; un client</td>
     </tr>
 </table>
 
@@ -68,59 +68,59 @@ Lorsqu'un [client](https://github.com/rambarde/rambarde/wiki/Clients) est géné
 
 ### Statistiques de base
 
-* Endurance 70
-* Attaque 20
+* Endurance 95
+* Attaque 17
 * Protection 15%
 * Précision 90%
-* Critique 5%
+* Critique 10%
 
 ### Compétences
 
 <table>
     <tr>
-        <td><b>ID</b></td>
+        <td><b>Tier</b></td>
         <td><b>Nom</b></td>
         <td><b>Effet</b></td>
     </tr>
     <tr>
-        <td>8</td>
-        <td>Attaque Entraînée </td>
+        <td>1</td>
+        <td>Coup juste</td>
         <td>ATQ 100% ; un monstre</td>
     </tr>
     <tr>
-        <td>9</td>
-        <td>Assaut prudent </td>
-        <td>ATQ 80% ; un monstre + <i>Riposte 3</i> ; soi</td>
+        <td>1</td>
+        <td>Enchaînement</td>
+        <td>ATQ 40% ; tous les monstres</td>
     </tr>
     <tr>
-        <td>10</td>
-        <td>Attaque Inspirante </td>
-        <td>ATQ 65% ; un monstre + CRIT ⮝⮝ ; tous les clients</td>
+        <td>1</td>
+        <td>Attaque inspirante</td>
+        <td>ATQ 50% ; un monstre + CRIT ⮝ ; tous les clients</td>
     </tr>
     <tr>
-        <td>11</td>
-        <td>Déluge de lames </td>
-        <td>ATQ 70% ; tous les monstres</td>
+        <td>1</td>
+        <td>Mur de lames</td>
+        <td><i>Riposte 1</i> ; tous les clients</td>
     </tr>
     <tr>
-        <td>12</td>
-        <td>Chargez!</td>
-        <td><i>Précipitation 1</i> ; soi + ATQ ⮝⮝ ; tous les clients</td>
+        <td>2</td>
+        <td>Assaut prudent</td>
+        <td>ATQ 50% ; un monstre + <i>Riposte 3</i> ; soi</td>
     </tr>
     <tr>
-        <td>13</td>
-        <td>Bouclier Levés!</td>
-        <td>PROT ⮝⮝ ; tous les clients</td>
-    </tr>
-    <tr>
-        <td>14</td>
-        <td>Posture Provocante </td>
+        <td>2</td>
+        <td>Posture provocante</td>
         <td><i>Riposte 2</i> + <i>Marqué 2</i> ; soi</td>
     </tr>
     <tr>
-        <td>15</td>
-        <td>Mur de lames </td>
-        <td><i>Riposte 2</i> ; tous les clients</td>
+        <td>3</td>
+        <td>Bouclier levés !</td>
+        <td>PROT ⮝⮝ ; tous les clients</td>
+    </tr>
+    <tr>
+        <td>3</td>
+        <td>Chargez !</td>
+        <td><i>Précipitation 1</i> ; soi + ATQ ⮝⮝ ; tous les clients</td>
     </tr>
 </table>
 
@@ -129,59 +129,59 @@ Lorsqu'un [client](https://github.com/rambarde/rambarde/wiki/Clients) est géné
 
 ### Statistiques de base
 
-* Endurance 40
-* Attaque 30
+* Endurance 70
+* Attaque 22
 * Protection 10%
 * Précision 90%
-* Critique 15%
+* Critique 10%
 
 ### Compétences
 
 <table>
     <tr>
-        <td><b>ID</b></td>
+        <td><b>Tier</b></td>
         <td><b>Nom</b></td>
         <td><b>Effet</b></td>
     </tr>
     <tr>
-        <td>16</td>
-        <td>Estoc </td>
+        <td>1</td>
+        <td>Estoc</td>
         <td>ATQ 100% ; un monstre</td>
     </tr>
     <tr>
-        <td>17</td>
-        <td>Touché!</td>
-        <td>ATQ 90% ; un monstre + ATQ ⮝ ; soi</td>
+        <td>1</td>
+        <td>Frappe feintée</td>
+        <td>ATQ 80% + PROT ⮟ ; un monstre</td>
     </tr>
     <tr>
-        <td>18</td>
-        <td>Frappe Destructrice </td>
-        <td>ATQ 90% + PROT ⮟ ; un monstre</td>
+        <td>1</td>
+        <td>Assaut perturbant</td>
+        <td>ATQ 50% + <i>Déstabilisé 2</i> ; un monstre</td>
     </tr>
     <tr>
-        <td>19</td>
-        <td>Rituel d’avant-match </td>
-        <td>ATQ ⮝⮝⮝ + <i>Exalté 1</i> ; soi</td>
+        <td>1</td>
+        <td>Touché !</td>
+        <td>ATQ 80% ; un monstre + ATQ ⮝ ; soi</td>
     </tr>
     <tr>
-        <td>20</td>
-        <td>Vengeance </td>
-        <td>ATQ 90% + Bonus en fonction de son END actuelle ; un monstre</td>
+        <td>2</td>
+        <td>Posture du duelliste</td>
+        <td><i>Implacable 1</i> + <i>Précipitation 1</i> ; soi</td>
     </tr>
     <tr>
-        <td>21</td>
-        <td>Assaut perturbant </td>
-        <td>ATQ 80% + <i>Étourdi 1</i> ; un monstre</td>
+        <td>2</td>
+        <td>Rituel martial</td>
+        <td><i>Exalté 1</i> + ATQ ⮝ ; soi</td>
     </tr>
     <tr>
-        <td>22</td>
-        <td>Lame Téméraire </td>
-        <td>ATQ 150% ; un monstre + PROT ⮟⮟ ; soi</td>
+        <td>3</td>
+        <td>Lame téméraire</td>
+        <td>ATQ 150% ; un monstre</td>
     </tr>
     <tr>
-        <td>23</td>
-        <td>Posture du duelliste </td>
-        <td><i>Implacable 1</i> + <i>Précipitation 2</i> + ATQ ⮝⮝ ; soi</td>
+        <td>3</td>
+        <td>Vengeance</td>
+        <td>ATQ 50+X% ; un monstre (X = %END perdue * 2)</td>
     </tr>
 </table>
 
@@ -189,9 +189,9 @@ Lorsqu'un [client](https://github.com/rambarde/rambarde/wiki/Clients) est géné
 
 ### Statistiques de base
 
-* Endurance 35
-* Attaque 25
-* Protection 10%
+* Endurance 65
+* Attaque 24
+* Protection 5%
 * Précision 90%
 * Critique 15%
 
@@ -199,49 +199,49 @@ Lorsqu'un [client](https://github.com/rambarde/rambarde/wiki/Clients) est géné
 
 <table>
     <tr>
-        <td><b>ID</b></td>
+        <td><b>Tier</b></td>
         <td><b>Nom</b></td>
         <td><b>Effet</b></td>
     </tr>
     <tr>
-        <td>24</td>
-        <td>Poignarder </td>
+        <td>1</td>
+        <td>Poignarder</td>
         <td>ATQ 100% ; un monstre</td>
     </tr>
     <tr>
-        <td>25</td>
-        <td>Pique Toxique </td>
+        <td>1</td>
+        <td>Coup du Roublard</td>
+        <td>ATQ 20% + <i>Étourdi 1</i> ; un monstre</td>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>Pique toxique</td>
         <td>ATQ 70% + <i>Poison 3</i> ; un monstre</td>
     </tr>
     <tr>
-        <td>26</td>
-        <td>Pluie de couteaux </td>
-        <td>ATQ 20% * 6 ; un monstre ; ciblage aléatoire</td>
+        <td>1</td>
+        <td>Chausse-trappe</td>
+        <td>PROT ⮟ ; tous les monstres</td>
     </tr>
     <tr>
-        <td>27</td>
-        <td>Coup du Roublard </td>
-        <td>ATQ 80% + <i>Étourdi 1</i> ; un monstre</td>
+        <td>2</td>
+        <td>Lame de l’ombre</td>
+        <td>ATQ 80% ; un monstre + <i>Invisible 1</i> ; soi</td>
     </tr>
     <tr>
-        <td>28</td>
-        <td>Lame de l’Ombre </td>
-        <td>ATQ 90% ; un monstre + <i>Invisible 1</i> ; soi</td>
-    </tr>
-    <tr>
-        <td>29</td>
-        <td>Pickpocket </td>
-        <td>PROT ⮟⮟ + ATQ ⮟⮟ ; un monstre + PROT ⮝⮝ + ATQ⮝⮝ ; soi</td>
-    </tr>
-    <tr>
-        <td>30</td>
-        <td>Chausse-Trappe </td>
-        <td>PROT ⮟⮟ ; tous les monstres</td>
-    </tr>
-    <tr>
-        <td>31</td>
-        <td>Bombe Fumigène</td>
+        <td>2</td>
+        <td>Bombe fumigène</td>
         <td><i>Invisible 1</i> ; soi + <i>Déstabilisé 1</i> ; tous les monstres</td>
+    </tr>
+    <tr>
+        <td>3</td>
+        <td>Frappe précise</td>
+        <td>ATQ 120% + ATQ ⮟ + PROT ⮟ ; un monstre</td>
+    </tr>
+    <tr>
+        <td>3</td>
+        <td>Pluie de couteaux</td>
+        <td>ATQ 60% ; tous les monstres</td>
     </tr>
 </table>
 
@@ -250,7 +250,7 @@ Lorsqu'un [client](https://github.com/rambarde/rambarde/wiki/Clients) est géné
 
 ### Statistiques de base
 
-* Endurance 40
+* Endurance 60
 * Attaque 20
 * Protection 5%
 * Précision 90%
@@ -260,49 +260,49 @@ Lorsqu'un [client](https://github.com/rambarde/rambarde/wiki/Clients) est géné
 
 <table>
     <tr>
-        <td><b>ID</b></td>
+        <td><b>Tier</b></td>
         <td><b>Nom</b></td>
         <td><b>Effet</b></td>
     </tr>
     <tr>
-        <td>32</td>
-        <td>Comète des arcanes </td>
+        <td>1</td>
+        <td>Comète</td>
         <td>ATQ 100% ; un monstre</td>
     </tr>
     <tr>
-        <td>33</td>
-        <td>Étoile Divine</td>
-        <td>ATQ 60% ; un monstre + Soin 20% ; tous les clients</td>
+        <td>1</td>
+        <td>Pulsar</td>
+        <td>ATQ 20% + Retire les bonus de statistiques ; un monstre</td>
     </tr>
     <tr>
-        <td>34</td>
-        <td>Frappe de Lumière </td>
-        <td>ATQ 70% ; un monstre + PROT ⮝ ; tous les clients</td>
+        <td>1</td>
+        <td>Constellation</td>
+        <td>Soin 15 ; un client</td>
     </tr>
     <tr>
-        <td>35</td>
-        <td>Rayon Pulsar </td>
-        <td>ATQ 70% + Enlève Bonus Stats ; un monstre</td>
+        <td>1</td>
+        <td>Bonne étoile</td>
+        <td>Soin 7 ; tous les clients</td>
     </tr>
     <tr>
-        <td>36</td>
-        <td>Absolution Stellaire</td>
-        <td>Soin 40% + Soigne <i>Poison, Confus, Maudit, Déstabilisé</i> ; un client</td>
+        <td>2</td>
+        <td>Ferveur cosmique</td>
+        <td>ATQ ⮝ + <i>Implacable 1</i> ; un client</td>
     </tr>
     <tr>
-        <td>37</td>
-        <td>Astre Régénérant </td>
-        <td><i>Régénération 2</i> ; tous les clients</td>
+        <td>2</td>
+        <td>Voile stellaire</td>
+        <td>ATQ ⮝ + PROT ⮝ + CRIT ⮝ ; tous les clients</td>
     </tr>
     <tr>
-        <td>38</td>
-        <td>Voile Stellaire </td>
-        <td>ATQ ⮝⮝ + PROT ⮝⮝ ; tous les clients</td>
+        <td>3</td>
+        <td>Lueur de l'Astre</td>
+        <td><i>Régénération 3</i> ; tous les clients</td>
     </tr>
     <tr>
-        <td>39</td>
-        <td>Ferveur Cosmique </td>
-        <td>ATQ ⮝⮝⮝ + <i>Implacable</i> ; soi</td>
+        <td>3</td>
+        <td>Faveur de l'éclipse</td>
+        <td>Soin 20 + Soigne <i>Poison, Confus, Déstabilisé</i> ; un client</td>
     </tr>
 </table>
 
@@ -311,7 +311,7 @@ Lorsqu'un [client](https://github.com/rambarde/rambarde/wiki/Clients) est géné
 ### Statistiques de base
 
 * Endurance 50
-* Attaque 30
+* Attaque 25
 * Protection 5%
 * Précision 90%
 * Critique 10%
@@ -320,48 +320,48 @@ Lorsqu'un [client](https://github.com/rambarde/rambarde/wiki/Clients) est géné
 
 <table>
     <tr>
-        <td><b>ID</b></td>
+        <td><b>Tier</b></td>
         <td><b>Nom</b></td>
         <td><b>Effet</b></td>
     </tr>
     <tr>
-        <td>40</td>
+        <td>1</td>
         <td>Éclair</td>
         <td>ATQ 100% ; un monstre</td>
     </tr>
     <tr>
-        <td>41</td>
-        <td>Focalisation </td>
-        <td><i>Implacable</i> + ATQ ⮝⮝ ; soi</td>
+        <td>1</td>
+        <td>Vague scélérate</td>
+        <td>ATQ 30% ; tous les ennemis</td>
     </tr>
     <tr>
-        <td>42</td>
-        <td>Boule de feu </td>
+        <td>1</td>
+        <td>Frappe tellurique</td>
+        <td>ATQ 80% + ATQ ⮟ ; un monstre</td>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>Infection</td>
         <td>ATQ 80% + <i>Poison 2</i> ; un monstre</td>
     </tr>
     <tr>
-        <td>43</td>
-        <td>Tsunami </td>
-        <td>ATQ 70% ; tous les ennemis</td>
+        <td>2</td>
+        <td>Permafrost</td>
+        <td>ATQ 50% + <i>Étourdi 1</i> ; un monstre</td>
     </tr>
     <tr>
-        <td>44</td>
-        <td>Frappe Tellurique </td>
-        <td>ATQ 90% + PROT ⮟ ; un monstre</td>
+        <td>2</td>
+        <td>Focalisation</td>
+        <td><i>Implacable 1</i> ; soi</td>
     </tr>
     <tr>
-        <td>45</td>
-        <td>Aigle de Givre </td>
-        <td>ATQ 80% + <i>Étourdi 1</i> ; un monstre</td>
+        <td>3</td>
+        <td>Surcharge élémentaire</td>
+        <td>ATQ 200% ; un monstre + ATQ ⮟⮟⮟ ; soi</td>
     </tr>
     <tr>
-        <td>46</td>
-        <td>Surcharge Élémentaire Ultime </td>
-        <td>ATQ 150% ; un monstre + ATQ ⮟⮟⮟ ; soi</td>
-    </tr>
-    <tr>
-        <td>47</td>
-        <td>Court-Circuit </td>
-        <td>ATQ 120% ; un monstre + PROT ⮟ ; soi</td>
+        <td>3</td>
+        <td>Explosion ardente</td>
+        <td>ATQ 80% ; tous les monstres + PROT ⮟⮟ ; soi</td>
     </tr>
 </table>
