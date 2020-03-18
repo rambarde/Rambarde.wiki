@@ -143,7 +143,7 @@ Théodore peut emporter avec lui deux morceaux de Tier 1, un de Tier 2 et un de 
         <tr>
             <td>Allegro</td>
             <td><b>1</b></td>
-            <td>Critique ⮝⮝ ; un client</td>
+            <td>Critique ⮝⮝⮝ ; un client</td>
             <td>--------</td>
             <td>Inspi</td>
             <td>Transe</td>
@@ -151,7 +151,7 @@ Théodore peut emporter avec lui deux morceaux de Tier 1, un de Tier 2 et un de 
         <tr>
             <td>Crescendo</td>
             <td><b>1</b></td>
-            <td>Attaque ⮝ ; tous les clients</td>
+            <td>Attaque ⮝, Critique ⮝⮝ ; tous les clients</td>
             <td>--------</td>
             <td>Inspi</td>
             <td>Transe</td>
