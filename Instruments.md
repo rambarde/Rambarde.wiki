@@ -9,62 +9,302 @@ _Voir les règles sur l'[inspiration](https://github.com/rambarde/rambarde/wiki/
 
 ## Liste des instruments
 
+### Tambour de foire
+
+➞ Instrument d'attaque de début de jeu
+
+**Passif :** Tant que le Tambour de foire est l'instrument actif, un client affecté par un de vos morceaux reçoit en plus Soin 5.
+
 <table>
     <tbody>
          <tr>
-            <td><b>ID</b></td>
             <td><b>Nom</b></td>
-            <td><b>Type</b></td>
-            <td><b>Passif</b></td>
-            <td><b>Morceaux</b></td>
-            <td><b>Prix</b></td>
+            <td><b>Tier</b></td>
+            <td><b>Effet</b></td>
+            <td><b>Mélodie</b></td>
+            <td><b>Inspi</b></td>
+            <td><b>Transe</b></td>
         </tr>
         <tr>
-            <td>0</td>
-            <td>Tambour de foire (Early)</td>
-            <td>Attaque</td>
-            <td>Soin 10% sur chaque cible (client) d’un morceau de cet instrument</td>
-            <td>Forte (9), Diminuendo (13), Fortissimo (14), Dissonanza (17)</td>
-            <td>Prix</td>
+            <td>Forte</td>
+            <td><b>1</b></td>
+            <td>Attaque ⮝⮝ ; un client</td>
+            <td>--------</td>
+            <td>Inspi</td>
+            <td>Transe</td>
         </tr>
         <tr>
-            <td>1</td>
-            <td>Tambour militaire (Late)</td>
-            <td>Attaque</td>
-            <td>La jauge de Transe se remplit 25% plus vite</td>
-            <td>Allegro (10), Crescendo (12), Decrescendo (15), Fortississimo (16)</td>
-            <td>Prix</td>
+            <td>Diminuendo</td>
+            <td><b>1</b></td>
+            <td>Protection ⮟⮟ ; un monstre</td>
+            <td>--------</td>
+            <td>Inspi</td>
+            <td>Transe</td>
         </tr>
         <tr>
-            <td>2</td>
-            <td>Luth (Early)</td>
-            <td>Protection</td>
-            <td>Les gains d’inspiration sont augmentés de 20%</td>
-            <td>Risoluto (18), Moderato (19), Dolcissimo (22), Adagio (24)</td>
-            <td>Prix</td>
+            <td>Fortissimo</td>
+            <td><b>2</b></td>
+            <td>Attaque ⮝⮝⮝, Critique ⮝⮝ ; un client</td>
+            <td>--------</td>
+            <td>Inspi</td>
+            <td>Transe</td>
         </tr>
         <tr>
-            <td>3</td>
-            <td>Oud (Late)</td>
-            <td>Protection</td>
-            <td>Un monstre affecté par un morceau de cet instrument reçoit en plus Traînard 1</td>
-            <td>Dolce (20), Adagietto (21), Da Capo (23), Sforzando (25)</td>
-            <td>Prix</td>
+            <td>Dissonanza</td>
+            <td><b>3</b></td>
+            <td>Protection ⮟⮟⮟ ; tous les monstres</td>
+            <td>--------</td>
+            <td>Inspi</td>
+            <td>Transe</td>
+        </tr>
+</table>
+
+### Tambour militaire
+
+➞ Instrument d'attaque de fin de jeu
+
+**Passif :** Tant que le Tambour militaire est l'instrument actif, tous les gains de Transe sont augmentés de 25%.
+
+<table>
+    <tbody>
+         <tr>
+            <td><b>Nom</b></td>
+            <td><b>Tier</b></td>
+            <td><b>Effet</b></td>
+            <td><b>Mélodie</b></td>
+            <td><b>Inspi</b></td>
+            <td><b>Transe</b></td>
         </tr>
         <tr>
-            <td>4</td>
-            <td>Flûte symphonique (Late)</td>
-            <td>Soin</td>
-            <td>Lorsqu'un malus (tout niveau) est réduit à 0 sur un client, celui-ci obtient un bonus ⮝ pour la même caractéristique</td>
-            <td>Staccato (27), Leggiero (31), Pausa di minima (28), Leggierissimo (32)</td>
-            <td>Prix</td>
+            <td>Allegro</td>
+            <td><b>1</b></td>
+            <td>Critique ⮝⮝⮝ ; un client</td>
+            <td>--------</td>
+            <td>Inspi</td>
+            <td>Transe</td>
         </tr>
         <tr>
-            <td>5</td>
-            <td>Flûte champêtre (Early)</td>
-            <td>Soin</td>
-            <td>Un client soigné avec un morceau de cet instrument est aussi guéri du <i>poison</i></td>
-            <td>Pausa di croma (26), Fuocoso (11), Staccatissimo (29), Pausa di breve (30)</td>
-            <td>Prix</td>
+            <td>Crescendo</td>
+            <td><b>1</b></td>
+            <td>Attaque ⮝, Critique ⮝⮝ ; tous les clients</td>
+            <td>--------</td>
+            <td>Inspi</td>
+            <td>Transe</td>
+        </tr>
+        <tr>
+            <td>Decrescendo</td>
+            <td><b>2</b></td>
+            <td>Protection ⮟⮟ ; tous les monstres</td>
+            <td>--------</td>
+            <td>Inspi</td>
+            <td>Transe</td>
+        </tr>
+        <tr>
+            <td>Fortississimo</td>
+            <td><b>3</b></td>
+            <td>Attaque ⮝⮝⮝ ; tous les clients</td>
+            <td>--------</td>
+            <td>Inspi</td>
+            <td>Transe</td>
+        </tr>
+</table>
+
+### Luth
+
+➞ Instrument de défense de début de jeu
+
+**Passif :** Tant que le Luth est l'instrument actif, tous les gains d'Inspiration sont augmentés de 25%.
+
+<table>
+    <tbody>
+         <tr>
+            <td><b>Nom</b></td>
+            <td><b>Tier</b></td>
+            <td><b>Effet</b></td>
+            <td><b>Mélodie</b></td>
+            <td><b>Inspi</b></td>
+            <td><b>Transe</b></td>
+        </tr>
+        <tr>
+            <td>Risoluto</td>
+            <td><b>1</b></td>
+            <td>Protection ⮝⮝ ; un client</td>
+            <td>--------</td>
+            <td>Inspi</td>
+            <td>Transe</td>
+        </tr>
+        <tr>
+            <td>Moderato</td>
+            <td><b>1</b></td>
+            <td>Attaque ⮟⮟, Protection ⮝⮝⮝ ; une cible</td>
+            <td>--------</td>
+            <td>Inspi</td>
+            <td>Transe</td>
+        </tr>
+        <tr>
+            <td>Dolcissimo</td>
+            <td><b>2</b></td>
+            <td>Protection ⮝⮝ ; tous les clients</td>
+            <td>--------</td>
+            <td>Inspi</td>
+            <td>Transe</td>
+        </tr>
+        <tr>
+            <td>Sforzando</td>
+            <td><b>3</b></td>
+            <td><i>Déstabilisé 3</i> ; tous les monstres</td>
+            <td>--------</td>
+            <td>Inspi</td>
+            <td>Transe</td>
+        </tr>
+</table>
+
+### Oud
+
+➞ Instrument de défense de fin de jeu
+
+**Passif :** Tant que l'Oud est l'instrument actif, un monstre affecté par un de vos morceaux reçoit en plus <i>Déstabilisé 1</i>.
+
+<table>
+    <tbody>
+         <tr>
+            <td><b>Nom</b></td>
+            <td><b>Tier</b></td>
+            <td><b>Effet</b></td>
+            <td><b>Mélodie</b></td>
+            <td><b>Inspi</b></td>
+            <td><b>Transe</b></td>
+        </tr>
+        <tr>
+            <td>Dolce</td>
+            <td><b>1</b></td>
+            <td>Protection ⮝ ; tous les clients</td>
+            <td>--------</td>
+            <td>Inspi</td>
+            <td>Transe</td>
+        </tr>
+        <tr>
+            <td>Adagietto</td>
+            <td><b>1</b></td>
+            <td>Attaque ⮟⮟ ; un monstre</td>
+            <td>--------</td>
+            <td>Inspi</td>
+            <td>Transe</td>
+        </tr>
+        <tr>
+            <td>Da Capo</td>
+            <td><b>2</b></td>
+            <td><i>Grâce 1, Discipliné 2</i> ; un client</td>
+            <td>--------</td>
+            <td>Inspi</td>
+            <td>Transe</td>
+        </tr>
+        <tr>
+            <td>Adagio</td>
+            <td><b>3</b></td>
+            <td>Attaque ⮟⮟ ; tous les monstres</td>
+            <td>--------</td>
+            <td>Inspi</td>
+            <td>Transe</td>
+        </tr>
+</table>
+
+### Flûte champêtre
+
+➞ Instrument de soin de début de jeu
+
+**Passif :** Un client affecté par un morceau de soin de la Flûte champêtre est aussi guéri du <i>Poison</i>.
+
+<table>
+    <tbody>
+         <tr>
+            <td><b>Nom</b></td>
+            <td><b>Tier</b></td>
+            <td><b>Effet</b></td>
+            <td><b>Mélodie</b></td>
+            <td><b>Inspi</b></td>
+            <td><b>Transe</b></td>
+        </tr>
+        <tr>
+            <td>Fuocoso</td>
+            <td><b>1</b></td>
+            <td>Attaque ⮝, Critique ⮝⮝ ; un client</td>
+            <td>--------</td>
+            <td>Inspi</td>
+            <td>Transe</td>
+        </tr>
+        <tr>
+            <td>Pausa di croma</td>
+            <td><b>1</b></td>
+            <td>Soin 15 ; un client</td>
+            <td>--------</td>
+            <td>Inspi</td>
+            <td>Transe</td>
+        </tr>
+        <tr>
+            <td>Staccatissimo</td>
+            <td><b>2</b></td>
+            <td><i>Régénération 5</i> ; tous les clients</td>
+            <td>--------</td>
+            <td>Inspi</td>
+            <td>Transe</td>
+        </tr>
+        <tr>
+            <td>Pausa di breve</td>
+            <td><b>3</b></td>
+            <td>Soin 30 ; un client</td>
+            <td>--------</td>
+            <td>Inspi</td>
+            <td>Transe</td>
+        </tr>
+</table>
+
+### Flûte symphonique
+
+➞ Instrument de soin de fin de jeu
+
+**Passif :** Un client à son END maximale affecté par un morceau de soin de la Flûte symphonique reçoit aussi ATQ ⮝ + PROT ⮝.
+
+<table>
+    <tbody>
+         <tr>
+            <td><b>Nom</b></td>
+            <td><b>Tier</b></td>
+            <td><b>Effet</b></td>
+            <td><b>Mélodie</b></td>
+            <td><b>Inspi</b></td>
+            <td><b>Transe</b></td>
+        </tr>
+        <tr>
+            <td>Staccato</td>
+            <td><b>1</b></td>
+            <td><i>Régénération 5</i> ; un client</td>
+            <td>--------</td>
+            <td>Inspi</td>
+            <td>Transe</td>
+        </tr>
+        <tr>
+            <td>Leggiero</td>
+            <td><b>1</b></td>
+            <td>Soin 5, Soigne <i>Poison, Confus, Déstabilisé</i> ; un client</td>
+            <td>--------</td>
+            <td>Inspi</td>
+            <td>Transe</td>
+        </tr>
+        <tr>
+            <td>Pausa di minima</td>
+            <td><b>2</b></td>
+            <td>Soin 15 ; tous les clients</td>
+            <td>--------</td>
+            <td>Inspi</td>
+            <td>Transe</td>
+        </tr>
+        <tr>
+            <td>Leggierissimo</td>
+            <td><b>3</b></td>
+            <td>Soin 10, <i>Soigne Poison, Confus, Déstabilisé</i> ; tous les clients</td>
+            <td>--------</td>
+            <td>Inspi</td>
+            <td>Transe</td>
         </tr>
 </table>
