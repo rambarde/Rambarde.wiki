@@ -323,3 +323,476 @@ Ruel mettra un peu de temps à s’en remettre.
 </table>
 
 ***
+
+**Une devinette qui prend la tête**
+
+Un homme déguisé en lutin sort des fourrés et vous bloque le passage. Vous reconnaissez Patrice, le concierge-éclaireur de la Guilde™, sous le costume. Ce n’est pas à lui de jouer ce rôle. Peut-être remplace-t-il un collègue en pause ? <br>
+“Vous ne pourrez passer que si vous répondez à ma charade !” proclame-t-il. <br>
+“Mon premier est une lettre de l’alphabet. <br>
+Mon second est ce qu’il reste d’un feu de bois. <br>
+Mon tout est entré dans la légende.” <br>
+Devant l’air ahuri de votre troupe, vous décidez de leur souffler la réponse.
+
+
+
+
+
+<table>
+<tbody>
+         <tr>
+            <td><b>Choix 1</b></td>
+            <td><b>Choix 2</b></td>
+        </tr>
+        <tr>
+            <td>
+“La réponse est <b>Cassandre</b>.”
+</td>
+            <td>
+“La réponse est… <b>Patrice</b>.”
+</td>
+        </tr>
+        <tr>
+            <td>
+
+Un membre de votre équipe donne la réponse. Le lutin tire sa révérence, vous laisse passer et retourne se cacher dans son buisson en grommelant. <br>
+La personne ayant donné la réponse semble très satisfaite. <br>
+Vous reprenez votre route.
+
+**Un membre de l’équipe reçoit _Discipliné_ pour le prochain combat.**
+</td>
+            <td>
+
+Un membre de votre équipe donne la réponse et le lutin vous jette un regard amusé. Vous ricanez silencieusement. <br>
+Vous faites un signe de la main à votre collègue pour qu’il vous laisse passer. <br>
+Patrice s’écarte, non sans un sourire. Votre groupe se demande quand même s’il s’agissait de la bonne réponse.
+
+**Tous les membres de l’équipe reçoivent _Confus 2_ et votre jauge d’Inspiration augmente d’un niveau.**
+</td></tr>
+</table>
+
+***
+
+**Le repère de la sorcière**
+
+Vous découvrez un feu de camp à l’allure bien étrange en longeant une zone humide. <br>
+Ce n’est qu’après l’avoir inspecté que les membres de votre groupe se rendent compte qu’il s’agit du repère d’une sorcière. Elle est absente, mais a laissé de nombreux chaudrons remplis d’étranges breuvages sur le feu. <br>
+Vous savez qu’il y a une potion de soin dans le lot qui pourrait être utile aux personnes blessées, mais goûter toutes les concoctions pour la trouver est risqué.
+
+
+
+<table>
+<tbody>
+         <tr>
+            <td><b>Choix 1</b></td>
+            <td><b>Choix 2</b></td>
+        </tr>
+        <tr>
+            <td>Proposer à votre équipe de goûter les potions.
+
+> _La somme des END de vos clients est inférieure à X._</td>
+            <td>
+Proposer à votre équipe de saccager le repère.
+</td>
+        </tr>
+        <tr>
+            <td>
+
+> _Si réussite_
+
+Il reste peu d’endurance aux membres de votre groupe. <br>
+Ceux-ci, soucieux de leur santé, décident d’être prudents quant au choix des potions qu’ils ingèrent. Ils finissent par trouver la potion de soin et la boivent goulûment.
+
+**Tous les membres de l’équipe reçoivent _Régénération 4_.**
+</td>
+            <td>
+
+Votre petit cortège prend un malin plaisir à endommage le repère, tous les membres persuadés d’effectuer un acte héroïque. Saboter le plan d’une sorcière démoniaque, quelle audace ! <br>
+Vous ne leur dites pas que le budget de la Guilde™ n’est pas suffisant pour engager unratisse telle actrice. 
+
+**Tous les membres de l’équipe reçoivent _Exalté 1_.**
+</td></tr>
+        <tr>
+            <td>
+
+> _Si échec_
+
+
+Il reste beaucoup d’endurance aux membres de votre groupe. <br>
+Ils sont très confiants quant à leur capacité à supporter l’effet des potions. Trop confiants. Après l’ingestion de la septième potion, leur ventre commence à faire des bruits étranges. Ce n’était sans doute pas une bonne idée.
+
+**Tous les membres de l’équipe reçoivent _Poison 3_.**
+</td>
+            <td>-</td>
+        </tr>
+</table>
+
+***
+
+**Patrice ratisse**
+
+Vous apercevez au bout du chemin une forme humanoïde avec un objet long dans les mains. <br>
+Vous reconnaissez Patrice, le concierge-éclaireur de la Guilde™, ratissant des feuilles en plein milieu du chemin de terre. <br>
+Les membres de votre groupe risquent de se demander ce qu’il fait là et de sortir de leur immersion s'ils le voient. Vous devez trouver une solution et vous imaginez qu’un bruit sourd ferait réagir votre collègue.
+
+
+<table>
+<tbody>
+         <tr>
+            <td><b>Choix 1</b></td>
+            <td><b>Choix 2</b></td>
+        </tr>
+        <tr>
+            <td>Faire comprendre à Patrice qu’il doit vite se cacher en jouant d’un instrument.
+
+> _Théodore possède un tambour._</td>
+            <td>
+Faire faire un détour à votre équipe.
+</td>
+        </tr>
+        <tr>
+            <td>
+
+> _Si réussite_
+
+Vous possédez un tambour. <br>
+A la grande surprise de votre troupe, vous commencez à taper dessus frénétiquement. Patrice a l’air de vous avoir entendu. Il se jette dans le tas de feuilles qu’il venait de ratisser. <br>
+Votre cortège passe à côté sans rien suspecter. Vous êtes satisfait de votre capacité d’adaptation.
+
+**Votre jauge d’Inspiration augmente d’un niveau.**
+</td>
+            <td>
+
+De peur que votre troupe ne découvre la supercherie, vous poussez tout le monde à prendre un chemin dérobé dans les bois. Cela provoque des protestations, mais le calme finit par revenir. <br>
+Votre petite escapade champêtre vous aura coûté du temps et de l’énergie. Vous retiendrez ça sur la paye de Patrice.
+
+**Tous les membres de l’équipe reçoivent _Déstabilisé 2_ et vous obtenez X d’or.**
+</td></tr>
+        <tr>
+            <td>
+
+> _Si échec_
+
+
+Vous ne possédez pas de tambour.
+Cela ne vous empêche pas de jouer frénétiquement d’un autre instrument. Patrice n’a pas l’air de vous avoir entendu et votre troupe reste perplexe face à votre solo improvisé.
+Vous arrivez au niveau de Patrice et personne ne fait attention à lui. Il semblerait que vous vous soyez ridiculisé pour rien.
+
+**Votre jauge d’Inspiration descend d’un niveau.**
+
+</td>
+            <td>-</td>
+        </tr>
+</table>
+
+***
+
+**La porte ouverte aux Peaux-Vertes**
+
+Vous rencontrez un homme déguisé en gobelin. Il semble être seul. Tout le monde se met en posture de combat. <br>
+“Non, arrêtez ! Je ne suis pas votre ennemi !” dit le Peau-Verte. <br>
+“Je me suis fait rejeter de ma tribu pour des raisons politiques que je ne détaillerai pas ici. Toujours est-il que je peux vous prêter main forte pour assouvir mon désir de vengeance !” <br>
+Cela ne satisfait pas votre troupe, toujours décidée à affronter le gobelin.
+
+
+
+<table>
+<tbody>
+         <tr>
+            <td><b>Choix 1</b></td>
+            <td><b>Choix 2</b></td>
+        </tr>
+        <tr>
+            <td>“Vous devriez peut-être écouter ce qu’il a à dire, la stratégie est le nerf de la guerre.”
+
+> _Un client est de la classe Capitaine ou Paladin._</td>
+            <td>“Vous savez quoi ? Provoquez-le en duel. Que le meilleur gagne.”
+
+> _Un client est de la classe Duelliste._
+</td>
+        </tr>
+        <tr>
+            <td>
+
+> _Si réussite_
+
+Un des membres de votre groupe est Stratège. <br>
+Il écoute attentivement le plan du gobelin, organise l’embuscade du campement des Peaux-Vertes et perfectionne le placement des troupes et le choix des points d’entrée. Le plan est infaillible. 
+
+**Au prochain combat contre des Gobelins, ceux-ci recevront tous _Condamné 3_.**
+
+</td>
+            <td>
+
+> _Si réussite_
+
+Un des membres de votre groupe est Duelliste. <br>
+Il agit vite et assène au gobelin un violent coup sur la tête. Il s’effondre immédiatement. <br>
+Toute votre troupe célèbre cette victoire et reprend la marche. Vous êtes un peu inquiet concernant l’acteur gobelin gisant au sol. Il ne semble pas simuler et ne bouge pas d’un pouce. Heureusement que Patrice passe derrière vous pour nettoyer tout ça. 
+
+**Aucun effet.**
+
+</td></tr>
+        <tr>
+            <td>
+
+> _Si échec_
+
+Aucun membre de votre groupe n’est Stratège. <br>
+Tout le monde écoute attentivement le plan du gobelin, mais personne n’y comprend rien. Les conseils du gobelin sont si flous que chacun les interprète à sa manière, ce qui sème l’incompréhension dans le groupe.
+
+**Au prochain combat contre des Gobelins, tous les membres de l’équipe  recevront _Imprévisible 1_.**
+</td>
+            <td>
+
+> _Si échec_
+
+Aucun membre de votre groupe n’est Duelliste. <br>
+Votre équipe choisit son champion, qui se rue sur le gobelin. Celui-ci, paniqué, a le temps de sortir une lame de sa poche et de le toucher. En quelques secondes, le gobelin est néanmoins vaincu. 
+
+**Un membre de l’équipe perd 10% de son END.**
+</td>
+        </tr>
+</table>
+
+***
+
+**Le son dans le buisson**
+
+Un bruit suspect attire votre attention sur votre droite. Il vient d’un petit buisson en bordure du chemin. Ce n’était pas prévu dans l’expédition. <br>
+Votre groupe semble très intrigué. Tout le monde se penche déjà par dessus l’arbuste. Vous n’avez aucune idée de ce qu’il pourrait se trouver là-dessous, mais sur un coup de chance...
+
+
+
+<table>
+<tbody>
+         <tr>
+            <td><b>Choix 1</b></td>
+            <td><b>Choix 2</b></td>
+        </tr>
+        <tr>
+            <td>Laisser votre équipe fouiller le buisson.
+
+> _Aléatoire, 1 chance sur 3 pour chaque événement._</td>
+            <td>
+Empêcher votre équipe de fouiller le buisson et tourner les talons.
+</td>
+        </tr>
+        <tr>
+            <td>
+Quelqu’un écarte les feuilles du buisson et tombe sur… <br>
+Rien de particulier. <br>
+C’était sans doute le vent. La déception est palpable dans votre troupe, mais vous reprenez la route, oubliant immédiatement cet événement.
+
+**Aucun effet.**
+</td>
+            <td>
+Vous tirez le bras d’un membre de votre troupe et ordonnez aux autres de vous suivre. Vous n’êtes pas serein quant à ce qui se cache derrière ce buisson et vous ne voulez pas prendre de risque. <br>
+Tout le monde semble légèrement déçu, mais vous reprenez aussitôt la route.
+
+**Aucun effet.**
+</td></tr>
+        <tr>
+            <td>
+Quelqu’un écarte les feuilles du buisson et tombe sur… <br>
+Un sanglier sauvage. <br>
+Celui-ci se rue alors sur les membres de votre groupe, qui commencent à courir dans tous les sens. Il vous effleure et vous perdez aussi votre sang froid. <br>
+Il abandonne sa course au bout d’un moment, vous laissant tous éreintés.
+
+**Votre jauge d’Inspiration descend d’un niveau et tous les membres du groupe reçoivent _Traînard 1_.**
+
+</td>
+            <td>-</td>
+        </tr>
+<tr>
+            <td>
+Quelqu’un écarte les feuilles du buisson et tombe sur… <br>
+Des oiseaux. <br>
+Ceux-ci prennent leur envol en chantant, offrant à tout votre groupe un spectacle fort agréable. <br>
+Vous vous sentez apaisé et votre troupe est égayée.
+
+**Votre jauge d’Inspiration augmente d’un niveau et tous les membres de l’équipe reçoivent _Discipliné 1_.**
+
+</td>
+            <td>-</td>
+        </tr>
+</table>
+
+***
+
+**Les défauts du faux**
+
+Vous pénétrez dans la clairière la mieux décorée du Haut Bois et contemplez avec fierté l’extase de votre troupe. Le paysage dégage une atmosphère aussi magnifique qu’apaisante. Vous êtes convaincu qu’une fois passé par là, tout le monde voudra vous donner un pourboire. <br>
+C’est sans compter sur la maladresse de l’un des membres de votre groupe qui s’accoude à un arbuste. Celui-ci s’écroule contre un faux arbre, qui a son tour vacille et percute d’autres éléments. L’effet domino détruit entièrement l’endroit. Tout s’écroule dans un vacarme assourdissant.
+
+
+<table>
+<tbody>
+         <tr>
+            <td><b>Choix 1</b></td>
+            <td><b>Choix 2</b></td>
+        </tr>
+        <tr>
+            <td>“Bravo ! Vous avez esquivé ce piège ingénieux de justesse.”</td>
+            <td>
+“Vraiment ? J’ajouterai l’étendue des dégâts à votre facture.”
+
+> _La somme de vos Roublards + Duellistes est inférieure à 2._
+</td>
+        </tr>
+        <tr>
+            <td> Impressionné par le budget investi dans la création des environnements des expéditions et la qualité de la mise en scène, l’un des membres de votre équipe est définitivement prêt à mettre la main à la poche pour ce moment mémorable. Les malentendus sont parfois profitables.
+
+**Un membre de l’équipe paiera X d’or en plus à la fin de l’expédition.**
+</td>
+            <td>
+
+> _Si réussite_
+
+Les Téméraires ne constituent pas une majorité dans votre groupe. <br>
+Vous réprimandez activement votre troupe. Tout le monde vous promet de participer financièrement ou manuellement à la reconstruction du décor. L’ambiance dans le groupe en pâtit. 
+
+**Tous les membres de l’équipe reçoivent _Déstabilisé 2_ et un membre paiera X d’or en plus à la fin de l’expédition.**
+</td></tr>
+        <tr>
+            <td>-</td>
+            <td>
+
+> _Si échec_
+
+Les Téméraires constituent une majorité dans votre groupe. <br>
+Vous réprimandez activement les membres de votre troupe, mais certains répliquent en haussant le ton et vous accusent d’avoir volontairement créé un décor fragile pour les facturer. Le client est roi après tout, non ?
+
+**Votre jauge d’Inspiration descend d’un niveau.**
+</td>
+        </tr>
+</table>
+
+***
+
+**Le cortège de pièges**
+
+Votre groupe l’ignore, mais vous êtes entrés dans le Champ de pièges. <br>
+Vous progressez dans les herbes hautes à l’aveugle. Vous connaissez parfaitement l’emplacement des pièges, que vous vous gardez de révéler. Il ne faudrait pas gâcher la surprise et seulement un piège sur dix est vrai - ordre de Kass -, qu’est-ce qui pourrait mal se passer ? <br>
+Vous voyez l’un des membres de votre troupe poser le pied à un endroit qui pourrait le blesser. Vous êtes tout de même garant de sa sécurité. Que faites-vous ?
+
+
+<table>
+<tbody>
+         <tr>
+            <td><b>Choix 1</b></td>
+            <td><b>Choix 2</b></td>
+        </tr>
+        <tr>
+            <td>Jouer une mélodie de protection.
+
+> _Théodore possède un luth._</td>
+            <td>Plaquer au sol la personne imprudente.
+
+> _La somme des END de vos clients est inférieure à X._
+</td>
+        </tr>
+        <tr>
+            <td>
+
+> _Si réussite_
+
+Vous possédez un luth. <br>
+Les pouvoirs protecteurs de celui-ci envoûtent l’individu, qui marche immanquablement sur le piège à ours. Les dents rebondissent sur sa jambe protégée et ne font aucun dégât. <br>
+Ce qui est sûr, c’est que la prochaine fois, il fera plus attention.
+
+**Un membre de l’équipe reçoit _Discipliné_ pour le prochain combat.**
+
+</td>
+            <td>
+
+> _Si réussite_
+
+L’individu en question était faible et vacille facilement sous votre poids. <br>
+Sa chute est inévitable, mais elle est amortie par les herbes hautes. Vous avez empêché une pauvre âme de tomber dans le piège.
+
+**Aucun effet.**
+
+</td></tr>
+        <tr>
+            <td>
+
+> _Si échec_
+
+Vous ne possédez pas de luth. <br>
+L’individu marche immanquablement sur le piège à ours. Autant ne pas vous décrire l’étendue des dégâts.
+
+**Un membre de l’équipe perd 30% de son END.**
+</td>
+            <td>
+
+> _Si échec_
+
+L’individu en question n’était pas faible et ne vacille pas sous votre poids. <br>
+Cela a cependant suffit à déséquilibrer la pauvre âme, qui marche sur le bord du piège à ours. Celui-ci se déclenche dans le vide. Plus de peur que de mal !
+
+**Un membre de l’équipe obtient _Étourdi 1_.**
+</td>
+        </tr>
+</table>
+
+***
+
+**Risques fongiques**
+
+### [cf ce document, page 16. Il faudrait que le texte soit en mouvement.](https://docs.google.com/document/d/1Nvxol6SDUeRdrP_x_guADZvfGr7VTj7Piu9D3yq8Who/edit)
+
+***
+
+**Rougeoiement sous le firmament**
+
+Le soleil se couche déjà. Il est l’heure de se reposer. <br>
+Les membres de votre petit groupe établissent leur campement et veulent allumer un feu. Il leur manque cependant le matériel nécessaire à l’allumage, à leur plus grand malheur.
+
+
+<table>
+<tbody>
+         <tr>
+            <td><b>Choix 1</b></td>
+            <td><b>Choix 2</b></td>
+        </tr>
+        <tr>
+            <td>Donner un allume-feu à votre équipe.
+
+> _Il n’y a pas d'Élémentaliste dans l’équipe._</td>
+            <td>
+Allumer vous-même le feu.
+</td>
+        </tr>
+        <tr>
+            <td>
+
+> _Si réussite_
+
+Aucun membre de votre groupe n’est Élémentaliste. <br>
+L’allume-feu est utilisé normalement. Tout le monde passe une bonne soirée en dégustant de la viande cuite à la broche. Le ventre plein, vous dormez tous sur vos deux oreilles.
+
+**Tous les membres de l’équipe récupèrent 20% de leur END.**
+</td>
+            <td>
+
+Tout le monde passe une bonne soirée en dégustant de la viande cuite à la broche. Le ventre plein, vous dormez tous sur vos deux oreilles.
+
+**Tous les membres de l’équipe récupèrent 10% de leur END.**
+</td></tr>
+        <tr>
+            <td>
+
+> _Si échec_
+
+
+Un membre de votre groupe est Élémentaliste. <br>
+Il saisit l’allume-feu et l’utilise pour amplifier ses capacités. Evidemment, la situation dérape. <br>
+Une énorme boule incandescente s’échappe de l’allume-feu, blessant tous les membres de l’équipe. Bonne nuit tout le monde !
+
+**Tous les membres de l’équipe perdent 10% de leur END.**
+</td>
+            <td>-</td>
+        </tr>
+</table>
+
+***
