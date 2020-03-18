@@ -5,6 +5,8 @@ Les morceaux sont les aptitudes que [Théodore](https://github.com/rambarde/ramb
 
 Le joueur a à sa disposition des morceaux innés, disponibles en permanence (effets simples, généralistes), et des morceaux dépendant de l'[instrument](https://github.com/rambarde/rambarde/wiki/Instruments) équipé (effets spécialisés, puissants).
 
+Lorsqu'ils sont placés sur la [partition](https://github.com/rambarde/rambarde/wiki/Partition), les morceaux de Tier 1 occupent un slot, tandis que ceux de Tier 2 et 3 occupent deux slots.
+
 
 ## Morceaux innés
 
