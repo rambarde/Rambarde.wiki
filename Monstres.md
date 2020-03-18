@@ -503,7 +503,6 @@ Commence le combat avec <i>Condamné 3</i>.
         <td><i>Assourdi 1</i> ; tous le monde</td>
     </tr>
     <tr>
-        <td>97</td>
         <td>Héhé </td>
         <td><i>Grâce 3</i> ; un autre monstre</td>
     </tr>
