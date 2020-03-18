@@ -13,7 +13,6 @@ Théodore peut emporter avec lui deux morceaux de Tier 1, un de Tier 2 et un de 
 <table>
     <tbody>
          <tr>
-            <td><b>ID</b></td>
             <td><b>Nom</b></td>
             <td><b>Tier</b></td>
             <td><b>Effet</b></td>
@@ -22,7 +21,6 @@ Théodore peut emporter avec lui deux morceaux de Tier 1, un de Tier 2 et un de 
             <td><b>Transe</b></td>
         </tr>
         <tr>
-            <td>0</td>
             <td>Jam</td>
             <td><b>1</b></td>
             <td>Réarrange les compétence de la roue dans un ordre aléatoire ; une cible</td>
@@ -31,7 +29,6 @@ Théodore peut emporter avec lui deux morceaux de Tier 1, un de Tier 2 et un de 
             <td>Transe</td>
         </tr>
         <tr>
-            <td>1</td>
             <td>Ostinato Saturato</td>
             <td><b>1</b></td>
             <td>Recule d’un cran la roue, <i>Assourdi 2</i> ; une cible</td>
@@ -40,7 +37,6 @@ Théodore peut emporter avec lui deux morceaux de Tier 1, un de Tier 2 et un de 
             <td>Transe</td>
         </tr>
         <tr>
-            <td>2</td>
             <td>Presto</td>
             <td><b>1</b></td>
             <td>Avance d'un cran la roue ; une cible</td>
@@ -49,7 +45,6 @@ Théodore peut emporter avec lui deux morceaux de Tier 1, un de Tier 2 et un de 
             <td>Transe</td>
         </tr>
         <tr>
-            <td>3</td>
             <td>Contrattempo</td>
             <td><b>1</b></td>
             <td>Choisissez la cible parmi celles valides pour la prochaine compétence ; une cible</td>
@@ -58,7 +53,6 @@ Théodore peut emporter avec lui deux morceaux de Tier 1, un de Tier 2 et un de 
             <td>Transe</td>
         </tr>
         <tr>
-            <td>4</td>
             <td>Ostinato Armonioso</td>
             <td><b>2</b></td>
             <td>Recule d’un cran la roue ; une cible</td>
@@ -67,7 +61,6 @@ Théodore peut emporter avec lui deux morceaux de Tier 1, un de Tier 2 et un de 
             <td>Transe</td>
         </tr>
         <tr>
-            <td>5</td>
             <td>Rondellus</td>
             <td><b>2</b></td>
             <td>Réarrange les compétence de la roue dans un ordre aléatoire ; tout le monde</td>
@@ -76,7 +69,6 @@ Théodore peut emporter avec lui deux morceaux de Tier 1, un de Tier 2 et un de 
             <td>Transe</td>
         </tr>
         <tr>
-            <td>6</td>
             <td>Accelerando</td>
             <td><b>2</b></td>
             <td>Avance d’un cran la roue ; tout le monde</td>
@@ -85,7 +77,6 @@ Théodore peut emporter avec lui deux morceaux de Tier 1, un de Tier 2 et un de 
             <td>Transe</td>
         </tr>
          <tr>
-            <td>7</td>
             <td>Scherzo</td>
             <td><b>3</b></td>
             <td>Se cible soi-même pour la prochaine compétence ; une cible</td>
@@ -94,7 +85,6 @@ Théodore peut emporter avec lui deux morceaux de Tier 1, un de Tier 2 et un de 
             <td>Transe</td>
         </tr>
          <tr>
-            <td>8</td>
             <td>Kyrielle</td>
             <td><b>3</b></td>
             <td>Les roues n’avancent pas à la fin du tour ; tout le monde</td>
@@ -111,7 +101,6 @@ Théodore peut emporter avec lui deux morceaux de Tier 1, un de Tier 2 et un de 
 <table>
     <tbody>
          <tr>
-            <td><b>ID</b></td>
             <td><b>Nom</b></td>
             <td><b>Tier</b></td>
             <td><b>Effet</b></td>
@@ -120,7 +109,6 @@ Théodore peut emporter avec lui deux morceaux de Tier 1, un de Tier 2 et un de 
             <td><b>Transe</b></td>
         </tr>
         <tr>
-            <td>9</td>
             <td>Forte</td>
             <td><b>1</b></td>
             <td>Attaque ⮝⮝ ; un client</td>
@@ -129,7 +117,30 @@ Théodore peut emporter avec lui deux morceaux de Tier 1, un de Tier 2 et un de 
             <td>Transe</td>
         </tr>
         <tr>
-            <td>10</td>
+            <td>Diminuendo</td>
+            <td><b>1</b></td>
+            <td>Protection ⮟⮟ ; un monstre</td>
+            <td>--------</td>
+            <td>Inspi</td>
+            <td>Transe</td>
+        </tr>
+        <tr>
+            <td>Fortissimo</td>
+            <td><b>2</b></td>
+            <td>Attaque ⮝⮝⮝, Critique ⮝⮝ ; un client</td>
+            <td>--------</td>
+            <td>Inspi</td>
+            <td>Transe</td>
+        </tr>
+        <tr>
+            <td>Dissonanza</td>
+            <td><b>3</b></td>
+            <td>Protection ⮟⮟⮟ ; tous les monstres</td>
+            <td>--------</td>
+            <td>Inspi</td>
+            <td>Transe</td>
+        </tr>
+        <tr>
             <td>Allegro</td>
             <td><b>1</b></td>
             <td>Critique ⮝⮝ ; un client</td>
@@ -138,16 +149,6 @@ Théodore peut emporter avec lui deux morceaux de Tier 1, un de Tier 2 et un de 
             <td>Transe</td>
         </tr>
         <tr>
-            <td>11</td>
-            <td>Fuocoso</td>
-            <td><b>1</b></td>
-            <td>Attaque ⮝, Critique ⮝ ; un client</td>
-            <td>--------</td>
-            <td>Inspi</td>
-            <td>Transe</td>
-        </tr>
-        <tr>
-            <td>12</td>
             <td>Crescendo</td>
             <td><b>1</b></td>
             <td>Attaque ⮝ ; tous les clients</td>
@@ -156,52 +157,22 @@ Théodore peut emporter avec lui deux morceaux de Tier 1, un de Tier 2 et un de 
             <td>Transe</td>
         </tr>
         <tr>
-            <td>13</td>
-            <td>Diminuendo</td>
-            <td><b>1</b></td>
-            <td>Protection ⮟ ; un monstre</td>
-            <td>--------</td>
-            <td>Inspi</td>
-            <td>Transe</td>
-        </tr>
-        <tr>
-            <td>14</td>
-            <td>Fortissimo</td>
-            <td><b>2</b></td>
-            <td>Attaque ⮝⮝, Critique ⮝⮝ ; un client</td>
-            <td>--------</td>
-            <td>Inspi</td>
-            <td>Transe</td>
-        </tr>
-        <tr>
-            <td>15</td>
             <td>Decrescendo</td>
             <td><b>2</b></td>
-            <td>Protection ⮟ ; tous les monstres</td>
+            <td>Protection ⮟⮟ ; tous les monstres</td>
             <td>--------</td>
             <td>Inspi</td>
             <td>Transe</td>
         </tr>
         <tr>
-            <td>16</td>
             <td>Fortississimo</td>
             <td><b>3</b></td>
-            <td>Attaque ⮝⮝ ; tous les clients</td>
+            <td>Attaque ⮝⮝⮝ ; tous les clients</td>
             <td>--------</td>
             <td>Inspi</td>
             <td>Transe</td>
         </tr>
         <tr>
-            <td>17</td>
-            <td>Dissonanza</td>
-            <td><b>3</b></td>
-            <td>Protection ⮟⮟⮟ ; un monstre</td>
-            <td>--------</td>
-            <td>Inspi</td>
-            <td>Transe</td>
-        </tr>
-        <tr>
-            <td>18</td>
             <td>Risoluto</td>
             <td><b>1</b></td>
             <td>Protection ⮝⮝ ; un client</td>
@@ -210,7 +181,6 @@ Théodore peut emporter avec lui deux morceaux de Tier 1, un de Tier 2 et un de 
             <td>Transe</td>
         </tr>
         <tr>
-            <td>19</td>
             <td>Moderato</td>
             <td><b>1</b></td>
             <td>Attaque ⮟⮟, Protection ⮝⮝⮝ ; une cible</td>
@@ -219,25 +189,6 @@ Théodore peut emporter avec lui deux morceaux de Tier 1, un de Tier 2 et un de 
             <td>Transe</td>
         </tr>
         <tr>
-            <td>20</td>
-            <td>Dolce</td>
-            <td><b>1</b></td>
-            <td>Protection ⮝ ; tous les clients</td>
-            <td>--------</td>
-            <td>Inspi</td>
-            <td>Transe</td>
-        </tr>
-        <tr>
-            <td>21</td>
-            <td>Adagietto</td>
-            <td><b>1</b></td>
-            <td>Attaque ⮟ ; un monstre</td>
-            <td>--------</td>
-            <td>Inspi</td>
-            <td>Transe</td>
-        </tr>
-        <tr>
-            <td>22</td>
             <td>Dolcissimo</td>
             <td><b>2</b></td>
             <td>Protection ⮝⮝ ; tous les clients</td>
@@ -246,7 +197,30 @@ Théodore peut emporter avec lui deux morceaux de Tier 1, un de Tier 2 et un de 
             <td>Transe</td>
         </tr>
         <tr>
-            <td>23</td>
+            <td>Sforzando</td>
+            <td><b>3</b></td>
+            <td><i>Déstabilisé 3</i> ; tous les monstres</td>
+            <td>--------</td>
+            <td>Inspi</td>
+            <td>Transe</td>
+        </tr>
+        <tr>
+            <td>Dolce</td>
+            <td><b>1</b></td>
+            <td>Protection ⮝ ; tous les clients</td>
+            <td>--------</td>
+            <td>Inspi</td>
+            <td>Transe</td>
+        </tr>
+        <tr>
+            <td>Adagietto</td>
+            <td><b>1</b></td>
+            <td>Attaque ⮟⮟ ; un monstre</td>
+            <td>--------</td>
+            <td>Inspi</td>
+            <td>Transe</td>
+        </tr>
+        <tr>
             <td>Da Capo</td>
             <td><b>2</b></td>
             <td><i>Grâce 1, Discipliné 2</i> ; un client</td>
@@ -255,7 +229,6 @@ Théodore peut emporter avec lui deux morceaux de Tier 1, un de Tier 2 et un de 
             <td>Transe</td>
         </tr>
         <tr>
-            <td>24</td>
             <td>Adagio</td>
             <td><b>3</b></td>
             <td>Attaque ⮟⮟ ; tous les monstres</td>
@@ -264,73 +237,65 @@ Théodore peut emporter avec lui deux morceaux de Tier 1, un de Tier 2 et un de 
             <td>Transe</td>
         </tr>
         <tr>
-            <td>25</td>
-            <td>Sforzando</td>
-            <td><b>3</b></td>
-            <td><i>Déstabilisé 2</i> ; tous les monstres</td>
+            <td>Fuocoso</td>
+            <td><b>1</b></td>
+            <td>Attaque ⮝, Critique ⮝⮝ ; un client</td>
             <td>--------</td>
             <td>Inspi</td>
             <td>Transe</td>
         </tr>
         <tr>
-            <td>26</td>
             <td>Pausa di croma</td>
             <td><b>1</b></td>
-            <td>Soin 30% ; un client</td>
+            <td>Soin 15 ; un client</td>
             <td>--------</td>
             <td>Inspi</td>
             <td>Transe</td>
         </tr>
         <tr>
-            <td>27</td>
-            <td>Staccato</td>
-            <td><b>1</b></td>
-            <td><i>Régénération 3</i> ; un client</td>
-            <td>--------</td>
-            <td>Inspi</td>
-            <td>Transe</td>
-        </tr>
-        <tr>
-            <td>28</td>
-            <td>Pausa di minima</td>
-            <td><b>2</b></td>
-            <td>Soin 25% ; tous les clients</td>
-            <td>--------</td>
-            <td>Inspi</td>
-            <td>Transe</td>
-        </tr>
-        <tr>
-            <td>29</td>
             <td>Staccatissimo</td>
             <td><b>2</b></td>
+            <td><i>Régénération 5</i> ; tous les clients</td>
+            <td>--------</td>
+            <td>Inspi</td>
+            <td>Transe</td>
+        </tr>
+        <tr>
+            <td>Pausa di breve</td>
+            <td><b>3</b></td>
+            <td>Soin 30 ; un client</td>
+            <td>--------</td>
+            <td>Inspi</td>
+            <td>Transe</td>
+        </tr>
+        <tr>
+            <td>Staccato</td>
+            <td><b>1</b></td>
             <td><i>Régénération 5</i> ; un client</td>
             <td>--------</td>
             <td>Inspi</td>
             <td>Transe</td>
         </tr>
         <tr>
-            <td>30</td>
-            <td>Pausa di breve</td>
-            <td><b>3</b></td>
-            <td>Soin 80% ; un client</td>
-            <td>--------</td>
-            <td>Inspi</td>
-            <td>Transe</td>
-        </tr>
-        <tr>
-            <td>31</td>
             <td>Leggiero</td>
             <td><b>1</b></td>
-            <td>Annule un niveau de changement de Statistiques ; un client</td>
+            <td>Soin 5, Soigne <i>Poison, Confus, Déstabilisé</i> ; un client</td>
             <td>--------</td>
             <td>Inspi</td>
             <td>Transe</td>
         </tr>
         <tr>
-            <td>32</td>
+            <td>Pausa di minima</td>
+            <td><b>2</b></td>
+            <td>Soin 15 ; tous les clients</td>
+            <td>--------</td>
+            <td>Inspi</td>
+            <td>Transe</td>
+        </tr>
+        <tr>
             <td>Leggierissimo</td>
             <td><b>3</b></td>
-            <td>Annule tous les changements de stats ; un client</td>
+            <td>Soin 10, <i>Soigne Poison, Confus, Déstabilisé</i> ; tous les clients</td>
             <td>--------</td>
             <td>Inspi</td>
             <td>Transe</td>
@@ -345,45 +310,38 @@ Les morceaux de Transe ne sont pas des mélodies jouées par le joueur. Lorsqu'e
 <table>
     <tbody>
          <tr>
-            <td><b>ID</b></td>
             <td><b>Nom</b></td>
             <td><b>Combinaison</b></td>
             <td><b>Effet</b></td>
         </tr>
         <tr>
-            <td>33</td>
             <td>Coda</td>
             <td>Attaque - Attaque</td>
-            <td><i>Implacable, Précipitation 1</i> ; tous les clients</td>
+            <td>ATQ ⮝⮝⮝ + <i>Implacable 1, Précipitation 1, Discipliné 1</i> ; tous les clients</td>
         </tr>
         <tr>
-            <td>34</td>
             <td>Con Bravura</td>
             <td>Attaque - Protection </td>
-            <td><i>Riposte 2</i> ; tous les clients</td>
+            <td>ATQ ⮝⮝ + PROT ⮝⮝ + <i>Riposte 2</i> ; tous les clients</td>
         </tr>
         <tr>
-            <td>35</td>
             <td>Prestissimo</td>
             <td>Attaque - Soin</td>
-            <td><i>Discipliné 1, Exalté 1</i> ; tous les clients</td>
+            <td>Soin 20, <i>Discipliné 1, Exalté 1</i> ; tous les clients</td>
         </tr>
         <tr>
-            <td>36</td>
             <td>Pianissimo</td>
             <td>Protection - Protection</td>
-            <td><i>Invisible 1</i> ; tous les clients</td>
+            <td><i>Invisible 2</i> ; tous les clients</td>
         </tr>
         <tr>
-            <td>37</td>
             <td>Maestoso Da Capo</td>
             <td>Protection - Soin</td>
-            <td><i>Grâce 5</i> ; tous les clients</td>
+            <td><i>Grâce P</i> ; tous les clients</td>
         </tr>
         <tr>
-            <td>38</td>
             <td>Pacato</td>
             <td>Soin - Soin</td>
-            <td>Guérit tous les statuts négatifs ; tous les clients</td>
+            <td><i>Régénération 5</i>, Soigne tous les états négatifs (<i>Poison, Déstabilisé, Étourdi, Confus, Inapte, Maudit</i>) ; tous les clients</td>
         </tr>
 </table>
