@@ -1,7 +1,7 @@
 [Home](https://github.com/rambarde/rambarde/wiki) > [Personnages](https://github.com/rambarde/rambarde/wiki#personnages) > [Clients](https://github.com/rambarde/rambarde/wiki/Clients) > [Classes](https://github.com/rambarde/rambarde/wiki/Classes)
 ## Définition
 
-Lorsqu'un [client](https://github.com/rambarde/rambarde/wiki/Clients) est généré, une classe lui est attribuée. Cette classe détermine ses [statistiques](https://github.com/rambarde/rambarde/wiki/Statistiques) de base, ainsi que le pool de 8 [compétences](https://github.com/rambarde/rambarde/wiki/Comp%C3%A9tences) qui lui seront disponibles. 4 compétences sont choisies parmi ce pool et agencées pour composer la [roue de compétences](https://github.com/rambarde/rambarde/wiki/Roue-des-comp%C3%A9tences) du client.
+Lorsqu'un [client](https://github.com/rambarde/rambarde/wiki/Clients) est généré, une classe lui est attribuée. Cette classe détermine ses [statistiques](https://github.com/rambarde/rambarde/wiki/Statistiques) de base, ainsi que le pool de 8 [compétences](https://github.com/rambarde/rambarde/wiki/Comp%C3%A9tences) qui lui seront disponibles. Lors de leur génération, les clients se voient attribuer deux compétences de Tier 1, une de Tier 2 et une de Tier 3 (parmi celles de leur classe évidemment). Ce "Tier" n'est pas visible par le joueur. Les compétences choisies sont agencées dans un ordre aléatoire pour composer la [roue de compétences](https://github.com/rambarde/rambarde/wiki/Roue-des-comp%C3%A9tences) du client.
 
 # Les Stratèges
 ## Paladin
