@@ -10,9 +10,9 @@ Avec ce système, le joueur doit choisir à [la Guilde™](https://github.com/ra
 
 Théodore peut être dans trois états différents au cours d'un combat :  
 
-* Normal : Accès aux morceaux de Tier 1
-* Inspiré : Accès aux morceaux de Tier 1 et 2
-* Passionné : Accès aux morceaux de Tier 1, 2 et 3
+* Normal : Accès aux morceaux de Tier 1, partition de 3 slots
+* Inspiré : Accès aux morceaux de Tier 1 et 2, partition de 4 slots
+* Passionné : Accès aux morceaux de Tier 1, 2 et 3, partition de 5 slots
 
 Durant la [phase composition](https://github.com/rambarde/rambarde/wiki/Combat#phase-composition), si Théodore est _Inspiré_, le joueur peut choisir autant de morceaux Tier 2 qu'il le souhaite, indépendamment de leur coût cumulé en inspiration (même raisonnement pour les Tier 2 et 3 lorsque Théodore est _Passionné_).
 
