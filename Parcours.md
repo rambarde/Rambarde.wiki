@@ -23,6 +23,8 @@ Chaque expédition possible a un texte aléatoire parmi ceux-ci :
 
 ### Le Haut Bois
 
+***
+
 Des monstres ont encore saccagé les champs du village voisin. 
 Les villageois comptent sur vous pour aller les débusquer dans la forêt et leur donner une bonne leçon.
 
@@ -67,6 +69,8 @@ Le capitaine de la garde doit repousser les armées d’un seigneur de guerre. I
 
 ### Le Tombour
 
+***
+
 Des bruits étranges ont été entendus aux alentours de la crypte. Seuls les aventuriers les plus courageux oseront y enquêter.
 
 ***
@@ -105,4 +109,5 @@ Un ancien tombeau encore intact a récemment été découvert. Il pourrait renfe
 
 Une ancienne armée revenue d’entre le morts a du mal à comprendre que la guerre est terminée depuis longtemps. Elle s’en prend aux villageois. Offrez-leur une dernière bataille.
 
+***
 
