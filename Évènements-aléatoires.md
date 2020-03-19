@@ -930,3 +930,183 @@ Les blessures sont peu profondes mais le traumatisme est bien réel. Vous condui
 </table>
 
 ***
+
+**La statue du Mal déchu**
+
+Vous traversez un petit sanctuaire au milieu duquel se trouve une étrange statue difficilement identifiable. <br>
+Dès que votre torche l’illumine, vous réalisez avec effroi que cette statue représente Gora, le Grand Mal, votre ennemi juré. <br>
+Certains membres de votre compagnie, inconscients, semblent enthousiastes à l’idée de lui accorder une prière. Vous ignorez quel genre de bénédiction pourrait leur être accordée...
+
+
+
+<table>
+<tbody>
+         <tr>
+            <td><b>Choix 1</b></td>
+            <td><b>Choix 2</b></td>
+        </tr>
+        <tr>
+            <td>Laisser votre équipe prier la statue.
+
+> _Il n’y a **PAS** de Paladin dans l’équipe._</td>
+            <td>
+Dissuader votre équipe de prier la statue.
+</td>
+        </tr>
+        <tr>
+            <td>
+
+> _Si réussite_
+
+Aucun membre de votre groupe n’est Paladin. <br>
+Toute l’équipe se lance dans une longue prière au pied de la statue. <br>
+Après un long silence, vous voyez la compagnie se relever, brillant d’une légère lueur rouge. Cette étrange divinité leur a bel et bien accordé sa bénédiction, les renforçant… mais à quel prix ?
+
+**Tous les membres de l’équipe reçoivent ATQ ⮝⮝⮝ et PROT ⮟⮟⮟.**
+</td>
+            <td>
+
+Vous expliquez aux membres ignorants de votre équipe que cette statue représente le plus terrible et cruel des monstres, ce qui les convainc immédiatement de passer leur chemin.
+
+**Aucun effet.**
+</td></tr>
+        <tr>
+            <td>
+
+> _Si échec_
+
+
+Un des membres de votre groupe est Paladin. <br>
+“Quelle honte ! Quel genre d’hérétiques accordent leur foi si facilement à une divinité inconnue ?” s’exclame l’individu outré par ses compagnons. <br>
+Décidé à perturber leur prière, il se met à frapper son épée sur son bouclier de manière répétée. Le vacarme qui en résulte résonne dans tout l’édifice, empêchant les autres membres de l’équipe de prier en paix et alertant les occupants de la crypte.
+
+**Au prochain combat, tous les monstres recevront _Précipitation 1_ et _Exalté 1_.**
+</td>
+            <td>-</td>
+        </tr>
+</table>
+
+***
+> ### Attention consignes particulières pour l'événement suivant, merci de notifier Lilian ou Alexis quand vous travaillez dessus.
+**Les cierges du concierge**
+
+Vous surprenez _Patrice_ en train d'allumer des bougies partout dans la pièce. Il tient sous son _bras_ un jeune homme qui hurle et se débat de toutes ses forces. <br>
+Il le couche sur le sol, sort une dague de sa poche et lui chuchote à l’oreille : “Ressste tranquille… Tout va bien ssse passser…”. <br>
+Vous connaissez bien Patrice, il ne ferait pas de mal à une mouche. Est-ce un événement de l’expédition dont vous n’avez pas été prévenu ? Les personnes à votre charge commencent à s'inquiéter.
+
+
+
+
+<table>
+<tbody>
+         <tr>
+            <td><b>Choix 1</b></td>
+            <td><b>Choix 2</b></td>
+        </tr>
+        <tr>
+            <td>Demander à votre équipe d’interrompre le rituel. C’est clairement une mise en scène !
+
+> _Un client est de la classe Roublard ou Duelliste._</td>
+            <td>
+Laisser _Patrice_ continuer. Il sait ce qu’il fait, après tout !
+</td>
+        </tr>
+        <tr>
+            <td>
+
+> _Si réussite_
+
+Votre troupe se rue sur _Patrice_, qui, prit par surprise, lâche sa victime et sa dague. Il vous jette un regard à vous glacer le sang, puis s’enfonce dans les ombres. La victime se relève, visiblement traumatisée. <br>
+Quels acteurs ! <br>
+L’un des membres de votre équipe semble très intéressé par la dague tombée sur le sol, bien que celle-ci dégage une aura malveillante. 
+
+**Un membre Téméraire remplace son arme par la Dague de Sacrifice.**
+</td>
+            <td>
+
+Vous décidez de laisser _Patrice_ tranquille. Vous lui faites confiance, il voulait sans doute simplement effrayer votre petit groupe. <br>
+Vous progressez dans le couloir, jusqu’à ce que _Patrice_ soit hors de votre champ de vision. <br>
+Vous entendez au loin un hurlement strident, suivi d’un silence glaçant. Une Âme en peine apparaît devant vous. Ce n’est pas lié à la scène à laquelle vous venez d’assister, pensez-vous.
+
+**Déclenche un combat contre une Âme en peine.**
+</td></tr>
+        <tr>
+            <td>
+
+> _Si échec_
+
+
+Votre troupe se rue sur _Patrice_, qui, prit par surprise, lâche sa victime et sa dague. Il vous jette un regard à vous glacer le sang, puis s’enfonce dans les ombres. La victime se relève, visiblement traumatisée.  <br>
+Quels acteurs ! <br>
+La dague reste sur le sol, menaçante, personne ne daignant la récupérer.
+
+**Aucun effet.**
+</td>
+            <td>-</td>
+        </tr>
+</table>
+
+***
+
+**Le magot du tombeau**
+
+Un bruit suspect attire votre attention sur votre droite. Il vient d’un petit buisson en bordure du chemin. Ce n’était pas prévu dans l’expédition. <br>
+Votre groupe semble très intrigué. Tout le monde se penche déjà par dessus l’arbuste. Vous n’avez aucune idée de ce qu’il pourrait se trouver là-dessous, mais sur un coup de chance...
+
+
+
+<table>
+<tbody>
+         <tr>
+            <td><b>Choix 1</b></td>
+            <td><b>Choix 2</b></td>
+        </tr>
+        <tr>
+            <td>Laisser votre équipe fouiller le buisson.
+
+> _Aléatoire, 1 chance sur 3 pour chaque événement._</td>
+            <td>
+Empêcher votre équipe de fouiller le buisson et tourner les talons.
+</td>
+        </tr>
+        <tr>
+            <td>
+Quelqu’un écarte les feuilles du buisson et tombe sur… <br>
+Rien de particulier. <br>
+C’était sans doute le vent. La déception est palpable dans votre troupe, mais vous reprenez la route, oubliant immédiatement cet événement.
+
+**Aucun effet.**
+</td>
+            <td>
+Vous tirez le bras d’un membre de votre troupe et ordonnez aux autres de vous suivre. Vous n’êtes pas serein quant à ce qui se cache derrière ce buisson et vous ne voulez pas prendre de risque. <br>
+Tout le monde semble légèrement déçu, mais vous reprenez aussitôt la route.
+
+**Aucun effet.**
+</td></tr>
+        <tr>
+            <td>
+Quelqu’un écarte les feuilles du buisson et tombe sur… <br>
+Un sanglier sauvage. <br>
+Celui-ci se rue alors sur les membres de votre groupe, qui commencent à courir dans tous les sens. Il vous effleure et vous perdez aussi votre sang froid. <br>
+Il abandonne sa course au bout d’un moment, vous laissant tous éreintés.
+
+**Votre jauge d’Inspiration descend d’un niveau et tous les membres du groupe reçoivent _Traînard 1_.**
+
+</td>
+            <td>-</td>
+        </tr>
+<tr>
+            <td>
+Quelqu’un écarte les feuilles du buisson et tombe sur… <br>
+Des oiseaux. <br>
+Ceux-ci prennent leur envol en chantant, offrant à tout votre groupe un spectacle fort agréable. <br>
+Vous vous sentez apaisé et votre troupe est égayée.
+
+**Votre jauge d’Inspiration augmente d’un niveau et tous les membres de l’équipe reçoivent _Discipliné 1_.**
+
+</td>
+            <td>-</td>
+        </tr>
+</table>
+
+***
