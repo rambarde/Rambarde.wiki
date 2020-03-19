@@ -758,7 +758,7 @@ Les membres de votre petit groupe établissent leur campement et veulent allumer
         <tr>
             <td>Donner un allume-feu à votre équipe.
 
-> _Il n’y a pas d'Élémentaliste dans l’équipe._</td>
+> _Il n’y a **PAS** d'Élémentaliste dans l’équipe._</td>
             <td>
 Allumer vous-même le feu.
 </td>
