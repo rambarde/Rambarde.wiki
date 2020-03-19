@@ -8,7 +8,7 @@ Les parcours sont les lieux où sont organisées les [expéditions](https://gith
 
 Les parcours peuvent être déverrouillés et améliorés à la [Guilde™](https://github.com/rambarde/rambarde/wiki/La-Guilde%E2%84%A2).
 
-## Parcours et expéditions
+## Parcours
 
 * **Le Haut Bois** : Environnement débloqué dès le début du jeu. C'est une forêt dans laquelle La Guilde™ organise des expéditions depuis longtemps. Il y a beaucoup de faux éléments de décors et les combats sont essentiellement contre des faux monstres. (couleurs chaudes jaune/vert)
 * **Le Tombour** : Environnement déblocable après avoir rempli [certaines conditions](https://github.com/rambarde/rambarde/wiki/Scénario#walkthrough). C'est une crypte fraîchement découverte par La Guilde™, qui y organise ses premières expéditions. Il n'y a aucun faux élément de décor et les combats sont essentiellement contre des vrais monstres. (couleurs froides gris/bleu)
@@ -16,5 +16,55 @@ Les parcours peuvent être déverrouillés et améliorés à la [Guilde™](http
 Idées supplémentaires (qui ne seront pas dans la vertical slice) :
 * Plage à l’aube avec le jour qui se lève (couleurs chaudes orangées)
 * Zone de neige puis ruines glaciales (couleurs froides bleutées)
+
+##  Textes d'expéditions (présents dans le [menu expéditions de La Guilde™](https://github.com/rambarde/rambarde/wiki/La-Guilde%E2%84%A2#%EF%B8%8F-menu-exp%C3%A9ditions)
+
+Chaque expédition possible a un texte aléatoire parmi ceux-ci : 
+
+### Le Haut Bois
+
+Des monstres ont encore saccagé les champs du village voisin. 
+Les villageois comptent sur vous pour aller les débusquer dans la forêt et leur donner une bonne leçon.
+
+Une magie impie a réveillé les forces de la nature et elles cherchent maintenant à se venger sur la ville. Neutralisez les créatures de la forêt le plus vite possible !
+
+Des créatures se sont installées dans la forêt et pillent les caravanes de passage.
+Les marchands comptent sur vous pour éliminer la menace et restaurer les routes commerciales.
+
+Une armée de Peaux-Vertes se prépare à piller la ville ! Il faut frapper les premiers avant qu’ils ne s’en prennent à des innocents.
+
+Des bandits sèment la terreur un peu partout dans la région. Les villages alentours appellent à l’aide et vous seuls êtes en mesure de leur porter assistance.
+
+Le roi redoute que des créatures maléfiques cachées dans les bois ne préparent une invasion. Il appelle tous les aventuriers à s’en occuper avant qu’il ne soit trop tard.
+
+Des patrouilles royales ne sont pas revenues et cela inquiète le haut-commandement. Partez à leur recherche pour découvrir ce qu’il leur est arrivé. 
+
+La confrérie des herboristes a besoin d’ingrédients rares que l’on ne trouve que dans les recoins les plus dangereux de la forêt. Vous seuls êtes capable de faire face à ces dangers et ramener ce qu’il leur faut.
+
+Une prime à été placée sur la tête des monstres qui occupent le bois voisin. Fortune et gloire sont promises à quiconque remplira cette mission !
+
+Le capitaine de la garde doit repousser les armées d’un seigneur de guerre. Il déclare qu’il n’y arrivera jamais sans votre aide.
+
+### Le Tombour
+
+Des bruits étranges ont été entendus aux alentours de la crypte. Seuls les aventuriers les plus courageux oseront y enquêter.
+
+Des pillards ont réveillé une ancienne malédiction qui a réveillé les morts. Il vous faut les renvoyer dans leur tombe.
+
+Le vieux tombeau est envahi de mort-vivants depuis peu. Le roi vous demande de lui rendre sa tranquillité d’antan. 
+
+On raconte que le vieux mausolée renferme d’incroyables trésors. Les morts en bloquent l’accès mais cela ne va pas vous arrêter, n’est-ce pas ?
+
+Une bande d’occultistes amateurs a lancé un sortilège de nécromancie par mégarde. Vous devez renvoyer les morts dans leur tombe avant qu’ils ne soient trop nombreux.
+
+Les villageois sont effrayés par de terribles bruits en provenance des vieilles cryptes. Ils ont impérativement besoin de héros pour voir ce qu’il s’y passe et régler le problème.
+
+Un alignement planétaire imprévu aurait provoqué la résurrection des morts d’un tombeau local. Personne n’est certain de la vérité, menez l’enquête ! 
+
+Les légendes parlent d’un ancien tombeau hanté par ses occupants depuis des siècles. Il serait temps d’en vérifier la véracité.
+
+Un ancien tombeau encore intact a récemment été découvert. Il pourrait renfermer d’innombrables trésors.
+
+Une ancienne armée revenue d’entre le morts a du mal à comprendre que la guerre est terminée depuis longtemps. Elle s’en prend aux villageois. Offrez-leur une dernière bataille.
 
 
