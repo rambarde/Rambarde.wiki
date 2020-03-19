@@ -1236,8 +1236,61 @@ Ce bâton restera intact un jour de plus.
 
 **Problème de golem**
 
-Vous pénétrez dans la clairière la mieux décorée du Haut Bois et contemplez avec fierté l’extase de votre troupe. Le paysage dégage une atmosphère aussi magnifique qu’apaisante. Vous êtes convaincu qu’une fois passé par là, tout le monde voudra vous donner un pourboire. <br>
-C’est sans compter sur la maladresse de l’un des membres de votre groupe qui s’accoude à un arbuste. Celui-ci s’écroule contre un faux arbre, qui a son tour vacille et percute d’autres éléments. L’effet domino détruit entièrement l’endroit. Tout s’écroule dans un vacarme assourdissant.
+Vous apercevez au loin une forme mouvante. <br>
+Il s’agit d’un golem, une vieille création militaire en métal rouillé à qui l’on a confié la surveillance de ce tombeau oublié depuis bien longtemps. Il est très ancien. Il est surprenant que la gemme magique qui l’alimente fonctionne encore. <br>
+Il devrait se montrer pacifique mais vous ne savez pas si ce sera le cas de votre groupe.
+
+<table>
+<tbody>
+         <tr>
+            <td><b>Choix 1</b></td>
+            <td><b>Choix 2</b></td>
+        </tr>
+        <tr>
+            <td>Suggérer à votre équipe d’aller à la rencontre du golem.</td>
+            <td>
+Suggérer à votre équipe d’attaquer le golem par surprise.
+
+> _Le CRIT total de l’équipe est supérieur à X._
+</td>
+        </tr>
+        <tr>
+            <td> Le golem détecte et salue respectueusement votre groupe. <br>
+Durant la conversation qui s’en suit, un des membres, radieux, pose de nombreuses questions techniques à la machine. Quand vous reprenez la route, vous savez que cet enthousiasme se traduira par un petit bonus sur votre paie.
+
+**Un membre de l’équipe paiera X d’or en plus à la fin de l’expédition.**
+</td>
+            <td>
+
+> _Si réussite_
+
+L’assaut de votre groupe est une réussite critique. <br>
+Il est rapide et précis. Avant que la machine n’ait le temps de répliquer, un coup remarquablement précis brise la gemme magique en son centre. Le golem s'écroule, inerte. Votre groupe en profite pour fixer certaines parties métalliques à leur armure avant de partir. 
+
+**Tous les membres de l’équipe reçoivent PROT ⮝⮝.**
+</td></tr>
+        <tr>
+            <td>-</td>
+            <td>
+
+> _Si échec_
+
+L’assaut de votre groupe n’est pas une réussite critique. <br>
+Votre troupe est trop désorganisée et peine à endommager la solide armure du golem. Le combat est long mais la machine finit par céder. Vous reprenez la route mais les blessures et la fatigue se font sentir.
+
+**Tous les membre de l’équipe perdent 10% d’END.**
+</td>
+        </tr>
+</table>
+
+***
+
+**Les rats scélérats**
+
+Les cryptes ne sont pas réputées pour leur hygiène irréprochable, vous le savez. Cependant, vous ne vous attendiez pas à voir débarquer une énorme nuée de rat sales et affamés. <br>
+Vous arrivez à mettre le groupe en sûreté sur une grande tombe. Les rats finiront bien par s’en aller. Seulement, vous préféreriez éviter de rester ici toute la journée.
+
+
 
 
 <table>
@@ -1247,39 +1300,98 @@ C’est sans compter sur la maladresse de l’un des membres de votre groupe qui
             <td><b>Choix 2</b></td>
         </tr>
         <tr>
-            <td>“Bravo ! Vous avez esquivé ce piège ingénieux de justesse.”</td>
-            <td>
-“Vraiment ? J’ajouterai l’étendue des dégâts à votre facture.”
+            <td>Jouer un air de musique pour effrayer les rats.
 
-> _La somme de vos Roublards + Duellistes est inférieure à 2._
+> _Théodore possède un tambour._</td>
+            <td>
+Avancer avec votre équipe à travers la nuée.
 </td>
         </tr>
         <tr>
-            <td> Impressionné par le budget investi dans la création des environnements des expéditions et la qualité de la mise en scène, l’un des membres de votre équipe est définitivement prêt à mettre la main à la poche pour ce moment mémorable. Les malentendus sont parfois profitables.
-
-**Un membre de l’équipe paiera X d’or en plus à la fin de l’expédition.**
-</td>
             <td>
 
 > _Si réussite_
 
-Les Téméraires ne constituent pas une majorité dans votre groupe. <br>
-Vous réprimandez activement votre troupe. Tout le monde vous promet de participer financièrement ou manuellement à la reconstruction du décor. L’ambiance dans le groupe en pâtit. 
+Vous possédez un tambour. <br>
+Vous jouez un rythme et cela fait partir les rongeurs. Votre groupe est impressionné par votre exploit. Vous reprenez votre route de plus belle. 
 
-**Tous les membres de l’équipe reçoivent _Déstabilisé 2_ et un membre paiera X d’or en plus à la fin de l’expédition.**
+**Tous les membres de l’équipe reçoivent CRIT ⮝⮝⮝.**
+</td>
+            <td>
+
+Votre groupe et vous-même traversez à contre-coeur la marée de rongeurs. Même en se dépêchant, il est impossible d’éviter les dizaines de morsures qui meurtrissent vos jambes. <br>
+Vous parvenez à vous éloigner des rats mais vos blessures, bien que légères, ne sont définitivement pas saines. 
+
+**Tous les membres de l’équipe reçoivent _Poison 3_.**
 </td></tr>
         <tr>
-            <td>-</td>
             <td>
 
 > _Si échec_
 
-Les Téméraires constituent une majorité dans votre groupe. <br>
-Vous réprimandez activement les membres de votre troupe, mais certains répliquent en haussant le ton et vous accusent d’avoir volontairement créé un décor fragile pour les facturer. Le client est roi après tout, non ?
 
-**Votre jauge d’Inspiration descend d’un niveau.**
+Vous ne possédez pas de tambour. <br>
+Vous jouez un morceau de tout votre coeur mais les rats ne sont pas un très bon public. <br>
+Vous et votre équipe n’avez d’autre choix que d’attendre. Les rongeurs finissent par partir mais certains membres du groupe se sont assoupis et ont du mal à se réveiller.
+
+**Tous les membres de l’équipe reçoivent _Inapte 1_.**
 </td>
+            <td>-</td>
         </tr>
 </table>
 
 ***
+
+**Le désastre des astres**
+
+La caverne que vous traversez est richement décorée d’antiques peintures murales rudimentaires semblant représenter des étoiles, planètes et autres galaxies. <br>
+Il se pourrait qu’elles aient un sens secret mais les tas d’ossements qui jonchent les murs ne vous disent rien qui vaille. Votre groupe est incertain de la marche à suivre.
+
+
+
+
+<table>
+<tbody>
+         <tr>
+            <td><b>Choix 1</b></td>
+            <td><b>Choix 2</b></td>
+        </tr>
+        <tr>
+            <td>Conseiller à votre équipe d’essayer de décrypter les peintures.
+
+> _Il n’y a **PAS** d’Astromancien dans l’équipe._</td>
+            <td>
+Conseiller à votre équipe d’ignorer les peintures.
+</td>
+        </tr>
+        <tr>
+            <td>
+
+> _Si réussite_
+
+Aucun membre de votre groupe n’est Astromancien. <br>
+Tous abandonnent rapidement l’examen devant leur incapacité à résoudre le mystère des peintures. En tout cas, les qualités artistiques de l’oeuvre ont un peu remonté le moral de la troupe.
+
+**Tous les membres de l’équipe reçoivent CRIT ⮝⮝.**
+</td>
+            <td>
+
+Vous en avez vu assez pour savoir que ce n’est pas une bonne idée de traîner ici. Votre compagnie reprend sa route à votre ordre et vous déguerpissez aussi vite que possible.
+
+**Aucun effet.**
+</td></tr>
+        <tr>
+            <td>
+
+> _Si échec_
+
+
+Un des membres de votre groupe est Astromancien. <br>
+Alors que les autres membres abandonnent un à un devant leur incapacité à résoudre le mystère des peintures, il s’entête à chercher une solution. <br>
+Malheureusement, le secret qu'il découvre et les connaissances qu'il en tire le dérangent profondément.
+
+**Un membre Astromancien reçoit ATQ ⮟, CRIT ⮟ et PROT ⮟⮟.**
+</td>
+            <td>-</td>
+        </tr>
+</table>
