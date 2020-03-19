@@ -15,7 +15,7 @@ Une boîte de dialogue apparaît, décrivant un évènement divers lié à l'exp
 
 >_Attention, ce qui est écrit de cette manière ne doit pas être visible par le joueur._
 
-## Haut Bois
+## Le Haut Bois
 
 **Les brigands malveillants**
 
@@ -799,7 +799,7 @@ Une énorme boule incandescente s’échappe de l’allume-feu, blessant tous le
 
 ***
 
-## Tombour
+## Le Tombour
 
 **La douleur de l’homme en pleurs**
 
