@@ -1050,8 +1050,8 @@ La dague reste sur le sol, menaçante, personne ne daignant la récupérer.
 
 **Le magot du tombeau**
 
-Un bruit suspect attire votre attention sur votre droite. Il vient d’un petit buisson en bordure du chemin. Ce n’était pas prévu dans l’expédition. <br>
-Votre groupe semble très intrigué. Tout le monde se penche déjà par dessus l’arbuste. Vous n’avez aucune idée de ce qu’il pourrait se trouver là-dessous, mais sur un coup de chance...
+Vous arrivez face à un tombeau richement décoré. Deux membres de  votre troupe se ruent sur celui-ci pendant que le troisième reste en retrait, inquiet par le caractère risqué de l’entreprise. <br>
+Vous n’avez aucune idée de ce que pourrait contenir ce cercueil. Il pourrait renfermer de l’or, de l’équipement ou un piège mortel.
 
 
 
@@ -1062,50 +1062,223 @@ Votre groupe semble très intrigué. Tout le monde se penche déjà par dessus l
             <td><b>Choix 2</b></td>
         </tr>
         <tr>
-            <td>Laisser votre équipe fouiller le buisson.
+            <td>Laisser votre équipe ouvrir le tombeau.
 
 > _Aléatoire, 1 chance sur 3 pour chaque événement._</td>
             <td>
-Empêcher votre équipe de fouiller le buisson et tourner les talons.
+Reprendre immédiatement votre route.
 </td>
         </tr>
         <tr>
             <td>
-Quelqu’un écarte les feuilles du buisson et tombe sur… <br>
+Quelqu’un pousse le couvercle du tombeau et découvre… <br>
 Rien de particulier. <br>
-C’était sans doute le vent. La déception est palpable dans votre troupe, mais vous reprenez la route, oubliant immédiatement cet événement.
+Le groupe est déçu de ne rien avoir trouvé.
 
 **Aucun effet.**
 </td>
             <td>
-Vous tirez le bras d’un membre de votre troupe et ordonnez aux autres de vous suivre. Vous n’êtes pas serein quant à ce qui se cache derrière ce buisson et vous ne voulez pas prendre de risque. <br>
-Tout le monde semble légèrement déçu, mais vous reprenez aussitôt la route.
+Vous préférez partir afin d’éviter une mauvaise surprise. <br>
+Une partie de votre groupe est déçue de ne pas pouvoir ouvrir un possible coffre au trésor, mais mieux vaut cela qu’une malédiction millénaire.
 
 **Aucun effet.**
 </td></tr>
         <tr>
             <td>
-Quelqu’un écarte les feuilles du buisson et tombe sur… <br>
-Un sanglier sauvage. <br>
-Celui-ci se rue alors sur les membres de votre groupe, qui commencent à courir dans tous les sens. Il vous effleure et vous perdez aussi votre sang froid. <br>
-Il abandonne sa course au bout d’un moment, vous laissant tous éreintés.
+Quelqu’un pousse le couvercle du tombeau et découvre… <br>
+De l’or ! <br>
+Le groupe rafle les trésors, mais quelques pièces sont oubliées dans la précipitation. Vous vérifiez que personne ne vous regarde, et vous attrapez les deniers.
 
-**Votre jauge d’Inspiration descend d’un niveau et tous les membres du groupe reçoivent _Traînard 1_.**
-
+**Vous obtenez X pièces d’or.**
 </td>
             <td>-</td>
         </tr>
 <tr>
             <td>
-Quelqu’un écarte les feuilles du buisson et tombe sur… <br>
-Des oiseaux. <br>
-Ceux-ci prennent leur envol en chantant, offrant à tout votre groupe un spectacle fort agréable. <br>
-Vous vous sentez apaisé et votre troupe est égayée.
+Quelqu’un pousse le couvercle du tombeau et découvre… <br>
+Un squelette ! <br>
+Celui-ci n’a pas l’air très content d’être dérangé durant sa sieste… Il s’attaque immédiatement au groupe.
 
-**Votre jauge d’Inspiration augmente d’un niveau et tous les membres de l’équipe reçoivent _Discipliné 1_.**
+**Déclenche un combat contre un Squelette énervé.**
 
 </td>
             <td>-</td>
+        </tr>
+</table>
+
+***
+
+**Le mausolée désolé**
+
+Vous remarquez un petit mausolée pauvre en décorations délabré au loin. Le groupe évoque l’idée de le piller, tous s’imaginant être face au repaire d’un quelconque vampire. <br>
+Cela vous rappelle le bon vieux temps où vous parcouriez le monde avec vos compagnons d’aventure. Vous vous souvenez alors que ce genre de lieu est souvent piégé pour repousser les pillards. <br>
+Quelqu’un de suffisamment alerte pourrait peut-être progresser dans cet humble tombeau. Ou vaut-il mieux suivre le trajet prévu ? 
+
+
+
+
+<table>
+<tbody>
+         <tr>
+            <td><b>Choix 1</b></td>
+            <td><b>Choix 2</b></td>
+        </tr>
+        <tr>
+            <td>Laisser votre équipe piller le mausolée.
+
+> _L’un des clients est un Roublard._</td>
+            <td>
+Dire à votre équipe que le mausolée ne fait pas partie du parcours.
+</td>
+        </tr>
+        <tr>
+            <td>
+
+> _Si réussite_
+
+Un des membres de votre groupe est Roublard. <br>
+Les pièges du mausolée sont complètement inefficaces face à la volonté et l’avarice de l’individu qui les évite tous sans souci et revient avec une poignée de pièces. Malgré le maigre butin, la troupe repart le sourire aux lèvres.
+
+**Le membre Roublard de l’équipe reçoit ATQ ⮝⮝ et paiera X d’or en plus à la fin de l’expédition.**
+</td>
+            <td>
+
+L’enthousiasme seul ne suffit pas et tout le monde n’a pas l’oeil pour détecter les pièges. Préférant éviter un accident, vous avouez la vérité à votre troupe et reprenez la route, la déception marquée sur leur visage.
+
+**Aucun effet.**
+</td></tr>
+        <tr>
+            <td>
+
+> _Si échec_
+
+
+Aucun membre de votre groupe n’est Roublard. <br>
+Malgré toute sa bonne volonté, le courageux individu qui a pénétré dans le caveau tombe dans l’un des rares pièges. Il revient blessé et les mains vides.
+
+**Un membre de l’équipe perd 20% d’END.**
+</td>
+            <td>-</td>
+        </tr>
+</table>
+
+***
+
+**L'artefact intact**
+
+La salle dans laquelle vous vous engouffrez est spacieuse et très joliment décorée. En son centre se trouve un piédestal sur lequel repose un grand bâton de mage. Il semble fait d’or et est orné de pierres précieuses. <br>
+Le trésor est tentant, mais vous vous demandez si vous êtes prêt à risquer le déclenchement d’un piège pour un artefact de ce type. La compagnie se rapproche lentement du piédestal.
+
+
+<table>
+<tbody>
+         <tr>
+            <td><b>Choix 1</b></td>
+            <td><b>Choix 2</b></td>
+        </tr>
+        <tr>
+            <td>Laisser votre équipe examiner le bâton.
+
+> _Un client est Elementaliste ou 
+Astromancien._</td>
+            <td>Empêcher votre équipe de s’approcher du bâton.
+
+> _La somme de vos Roublards est inférieure à 2._
+</td>
+        </tr>
+        <tr>
+            <td>
+
+> _Si réussite_
+
+Un des membres de votre groupe est Mage. <br>
+Celui-ci se rapproche lentement de l’autel et esquive de justesse un piège arcanique. <br>
+Sa main se rapproche du trésor quand un grand flash lumineux survient. Lorsque le calme revient, vous voyez votre Mage brandir le bâton fièrement. 
+
+**Un membre Mage remplace son arme par le Bâton de l'Archimage.**
+
+</td>
+            <td>
+
+> _Si réussite_
+
+Les membres Roublards ne constituent pas une majorité dans votre groupe. <br> 
+Vous ordonnez à votre troupe d’ignorer l’autel et de continuer l’expédition. Tout le monde vous écoute. Vous sortez de la salle et vous préparez pour la suite.
+
+**Aucun effet.**
+
+</td></tr>
+        <tr>
+            <td>
+
+> _Si échec_
+
+Aucun membre de votre groupe n’est Mage. <br>
+L’un d’entre eux se rapproche cependant de l’autel et déclenche un piège arcanique. Il rebrousse chemin, complètement déboussolé. <br>
+Ce bâton restera intact un jour de plus.
+
+**Un membre de l’équipe perd 10% de son END et reçoit _Etourdi 2_.**
+</td>
+            <td>
+
+> _Si échec_
+
+Les membres Roublards constituent une majorité dans votre groupe. <br>
+Vous ordonnez à votre troupe d’ignorer l’autel et de continuer l’expédition, mais cela ne plaît pas aux membres les plus avides du groupe qui se lancent ensemble sur l’autel. Vous n’avez pas le temps de les retenir qu’un piège arcanique se déclenche et les blesse. <br>
+Ce bâton restera intact un jour de plus.
+
+**Tous les membres Roublards de l’équipe perdent 10% de leur END.**
+</td>
+        </tr>
+</table>
+
+***
+
+**Problème de golem**
+
+Vous pénétrez dans la clairière la mieux décorée du Haut Bois et contemplez avec fierté l’extase de votre troupe. Le paysage dégage une atmosphère aussi magnifique qu’apaisante. Vous êtes convaincu qu’une fois passé par là, tout le monde voudra vous donner un pourboire. <br>
+C’est sans compter sur la maladresse de l’un des membres de votre groupe qui s’accoude à un arbuste. Celui-ci s’écroule contre un faux arbre, qui a son tour vacille et percute d’autres éléments. L’effet domino détruit entièrement l’endroit. Tout s’écroule dans un vacarme assourdissant.
+
+
+<table>
+<tbody>
+         <tr>
+            <td><b>Choix 1</b></td>
+            <td><b>Choix 2</b></td>
+        </tr>
+        <tr>
+            <td>“Bravo ! Vous avez esquivé ce piège ingénieux de justesse.”</td>
+            <td>
+“Vraiment ? J’ajouterai l’étendue des dégâts à votre facture.”
+
+> _La somme de vos Roublards + Duellistes est inférieure à 2._
+</td>
+        </tr>
+        <tr>
+            <td> Impressionné par le budget investi dans la création des environnements des expéditions et la qualité de la mise en scène, l’un des membres de votre équipe est définitivement prêt à mettre la main à la poche pour ce moment mémorable. Les malentendus sont parfois profitables.
+
+**Un membre de l’équipe paiera X d’or en plus à la fin de l’expédition.**
+</td>
+            <td>
+
+> _Si réussite_
+
+Les Téméraires ne constituent pas une majorité dans votre groupe. <br>
+Vous réprimandez activement votre troupe. Tout le monde vous promet de participer financièrement ou manuellement à la reconstruction du décor. L’ambiance dans le groupe en pâtit. 
+
+**Tous les membres de l’équipe reçoivent _Déstabilisé 2_ et un membre paiera X d’or en plus à la fin de l’expédition.**
+</td></tr>
+        <tr>
+            <td>-</td>
+            <td>
+
+> _Si échec_
+
+Les Téméraires constituent une majorité dans votre groupe. <br>
+Vous réprimandez activement les membres de votre troupe, mais certains répliquent en haussant le ton et vous accusent d’avoir volontairement créé un décor fragile pour les facturer. Le client est roi après tout, non ?
+
+**Votre jauge d’Inspiration descend d’un niveau.**
+</td>
         </tr>
 </table>
 
