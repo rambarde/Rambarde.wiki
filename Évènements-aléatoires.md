@@ -987,7 +987,7 @@ Décidé à perturber leur prière, il se met à frapper son épée sur son bouc
 </table>
 
 ***
-> ### Attention consignes particulières pour l'événement suivant, merci de notifier Lilian ou Alexis quand vous travaillez dessus.
+> ### Attention consignes particulières pour l'événement suivant : toutes les occurrences du mot "Patrice qui sont en italique doivent avoir [l'effet suivant](https://youtu.be/t090X5L5BV8)
 **Les cierges du concierge**
 
 Vous surprenez _Patrice_ en train d'allumer des bougies partout dans la pièce. Il tient sous son _bras_ un jeune homme qui hurle et se débat de toutes ses forces. <br>
