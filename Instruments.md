@@ -13,7 +13,7 @@ _Voir les règles sur l'[inspiration](https://github.com/rambarde/rambarde/wiki/
 
 ➞ Instrument d'attaque de début de jeu
 
-**Passif :** Tant que le Tambour de foire est l'instrument actif, un client affecté par un de vos morceaux reçoit en plus Soin 5.
+**Passif :** Tant que le Tambour de foire est l'instrument actif, un client affecté par un de vos morceaux reçoit en plus Soin 3.
 
 <table>
     <tbody>
