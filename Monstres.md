@@ -603,3 +603,55 @@ Commence le combat avec <i>Grâce P</i>. Inflige <i>Maudit 1</i> à sa cible lor
 ### Idées visuelles
 
 Vrai monstre : Boule de lumière pure.
+
+
+## Le Brasier
+
+### Statistiques de base
+
+* Endurance 80
+* Attaque 40
+* Protection 0%
+* Précision 90%
+* Critique 15%
+
+### Compétences
+
+<table>
+    <tr>
+        <td><b>Nom</b></td>
+        <td><b>Effet</b></td>
+    </tr>
+    <tr>
+        <td>Drain de l'âme</td>
+        <td>ATQ 100% ; un client + Soin d’autant de dégâts ; soi</td>
+    </tr>
+    <tr>
+        <td>Moisson des âmes</td>
+        <td>ATQ 40% ; tous les clients + Soin d’autant de dégâts ; soi</td>
+    </tr>
+    <tr>
+        <td>Lumière au bout du tunnel</td>
+        <td><i>Inapte 1</i> ; tous les clients</td>
+    </tr>
+    <tr>
+        <td>Lumière absolue</td>
+        <td>ATQ 40% + <i>Étourdi 1</i> ; tous les clients</td>
+    </tr>
+    <tr>
+        <td>Aspiration de vitalité</td>
+        <td>PROT ⮝⮝⮝ ; soi + PROT ⮟ ; tous les clients</td>
+    </tr>
+    <tr>
+        <td>Radiance</td>
+        <td>ATQ 50% + PROT ⮟⮟ ; tous les clients</td>
+    </tr>
+    <tr>
+        <td>Éclat</td>
+        <td>Appel d'un Feu Follet (s'il n'y a pas déjà 3 monstres)</td>
+    </tr>
+</table>
+
+### Idées visuelles
+
+Vrai monstre : Boules de lumière pures collées entre elles (style Smogogo ou Magnéton).
