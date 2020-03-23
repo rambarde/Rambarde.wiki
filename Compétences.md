@@ -622,4 +622,44 @@ Il existe également des compétences négatives, les [incompétences](https://g
         <td>Aspiration d’endurance</td>
         <td>ATQ 20% ; tous les autres monstres + Soin 40 ; soi</td>
     </tr>
+    <tr>
+        <td>Le Brasier</td>
+        <td>Drain de l'âme</td>
+        <td>ATQ 100% ; un client + Soin d’autant de dégâts ; soi</td>
+    </tr>
+    <tr>
+        <td>Le Brasier</td>
+        <td>Lumière absolue</td>
+        <td>ATQ 150% + <i>Étourdi 1</i> ; un client</td>
+    </tr>
+    <tr>
+        <td>Le Brasier</td>
+        <td>Moisson des âmes</td>
+        <td>ATQ 40% ; tous les clients + Soin d’autant de dégâts ; soi</td>
+    </tr>
+    <tr>
+        <td>Le Brasier</td>
+        <td>Radiance</td>
+        <td>ATQ 50% + ATQ ⮟⮟ ; tous les clients</td>
+    </tr>
+    <tr>
+        <td>Le Brasier</td>
+        <td>Aspiration de vitalité</td>
+        <td>PROT ⮝⮝⮝ ; soi + PROT ⮟⮟ ; tous les clients</td>
+    </tr>
+    <tr>
+        <td>Le Brasier</td>
+        <td>Fin promise</td>
+        <td><i>Condamné 5</i> ; un client</td>
+    </tr>
+    <tr>
+        <td>Le Brasier</td>
+        <td>Lumière au bout du tunnel</td>
+        <td><i>Inapte 1</i> ; tous les clients</td>
+    </tr>
+    <tr>
+        <td>Le Brasier</td>
+        <td>Éclat</td>
+        <td>Appel d'un Feu Follet (s'il n'y a pas déjà 3 monstres)</td>
+    </tr>
 </table>
