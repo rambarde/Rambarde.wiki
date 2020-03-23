@@ -5,12 +5,12 @@ Les morceaux sont les aptitudes que [Théodore](https://github.com/rambarde/ramb
 
 Le joueur a à sa disposition des morceaux innés, disponibles en permanence (effets simples, généralistes), et des morceaux dépendant de l'[instrument](https://github.com/rambarde/rambarde/wiki/Instruments) équipé (effets spécialisés, puissants).
 
-Lorsqu'ils sont placés sur la [partition](https://github.com/rambarde/rambarde/wiki/Partition), les morceaux de Tier 1 occupent un slot, tandis que ceux de Tier 2 et 3 occupent deux slots.
+Lorsqu'ils sont placés sur la [partition](https://github.com/rambarde/rambarde/wiki/Partition), les morceaux de Tier 1 occupent un slot, tandis que ceux de Tier 2 et 3 occupent deux slots. Chaque morceau ne peut être utilisé qu'une seule fois par tour, à l'exception des morceaux innés de Tier 1 s'ils ont été équipés deux fois (voir paragraphe suivant).
 
 
 ## Morceaux innés
 
-Théodore peut emporter avec lui deux morceaux de Tier 1, un de Tier 2 et un de Tier 3 au cours de chaque expédition. Le joueur peut changer les morceaux équipés par Théodore à [la Guilde™](https://github.com/rambarde/rambarde/wiki/La-Guilde%E2%84%A2), dans le [menu Théodore](https://github.com/rambarde/rambarde/wiki/La-Guilde%E2%84%A2#menu-th%C3%A9odore).
+Théodore peut emporter avec lui quatre morceaux innés, quelque soit leur Tier. Chaque morceau de Tier 1 peut être sélectionné jusqu'à deux fois (et ainsi être utilisé deux fois par tour), tandis que ceux de Tier 2 et 3 ne peuvent être sélectionnés qu'une seule fois. Le joueur peut changer les morceaux équipés par Théodore à [la Guilde™](https://github.com/rambarde/rambarde/wiki/La-Guilde%E2%84%A2), dans le [menu Théodore](https://github.com/rambarde/rambarde/wiki/La-Guilde%E2%84%A2#menu-th%C3%A9odore).
 
 <table>
     <tbody>
