@@ -544,7 +544,7 @@ Il existe également des compétences négatives, les [incompétences](https://g
     </tr>
     <tr>
         <td>Squelette enrhumé</td>
-        <td>Mange tes morts</td>
+        <td>Agression maladive</td>
         <td>ATQ 200% + <i>Poison 5</i> ; un client</td>
     </tr>
     <tr>
