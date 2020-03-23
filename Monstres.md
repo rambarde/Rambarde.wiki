@@ -443,7 +443,7 @@ Vrai monstre : Même modèle que le Squelette, mais avec des couleurs jaunes et 
         <td><b>Effet</b></td>
     </tr>
     <tr>
-        <td>Mange tes morts</td>
+        <td>Agression maladive</td>
         <td>ATQ 200% + <i>Poison 5</i> ; un client</td>
     </tr>
     <tr>
