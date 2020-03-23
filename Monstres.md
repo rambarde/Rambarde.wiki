@@ -78,15 +78,7 @@ Tant qu'il est en vie, tous les autres gobelins reçoivent ATQ ⮝ + PROT ⮝ + 
     </tr>
     <tr>
         <td>Bougez-vous !</td>
-        <td>ATQ ⮝⮝ ; tous les autres monstres</td>
-    </tr>
-    <tr>
-        <td>Maintenez votre garde !</td>
-        <td>PROT ⮝⮝ ; tous les autres monstres</td>
-    </tr>
-    <tr>
-        <td>Appliquez-vous !</td>
-        <td>CRIT ⮝⮝ ; tous les autres monstres</td>
+        <td>ATQ ⮝⮝⮝ + CRIT ⮝⮝⮝ ; tous les autres monstres</td>
     </tr>
     <tr>
         <td>Plans confus</td>
@@ -94,7 +86,7 @@ Tant qu'il est en vie, tous les autres gobelins reçoivent ATQ ⮝ + PROT ⮝ + 
     </tr>
     <tr>
         <td>C’est pas moi c’est lui !</td>
-        <td><i>Marqué 2</i> ; un autre monstre</td>
+        <td><i>Marqué 2</i> + PROT ⮝⮝⮝ ; un autre monstre</td>
     </tr>
     <tr>
         <td>C’est qu’une égratignure !</td>
