@@ -345,17 +345,7 @@ Il existe également des compétences négatives, les [incompétences](https://g
     <tr>
         <td>Commandant Gobelin</td>
         <td>Bougez-vous !</td>
-        <td>ATQ ⮝⮝ ; tous les autres monstres</td>
-    </tr>
-    <tr>
-        <td>Commandant Gobelin</td>
-        <td>Maintenez votre garde !</td>
-        <td>PROT ⮝⮝ ; tous les autres monstres</td>
-    </tr>
-    <tr>
-        <td>Commandant Gobelin</td>
-        <td>Appliquez-vous !</td>
-        <td>CRIT ⮝⮝ ; tous les autres monstres</td>
+        <td>ATQ ⮝⮝⮝ + CRIT ⮝⮝⮝ ; tous les autres monstres</td>
     </tr>
     <tr>
         <td>Commandant Gobelin</td>
@@ -365,7 +355,7 @@ Il existe également des compétences négatives, les [incompétences](https://g
     <tr>
         <td>Commandant Gobelin</td>
         <td>C’est pas moi c’est lui !</td>
-        <td><i>Marqué 2</i> ; un autre monstre</td>
+        <td><i>Marqué 2</i> + PROT ⮝⮝⮝ ; un autre monstre</td>
     </tr>
     <tr>
         <td>Commandant Gobelin</td>
