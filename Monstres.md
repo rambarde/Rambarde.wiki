@@ -619,24 +619,28 @@ Vrai monstre : Boule de lumière pure.
         <td>ATQ 100% ; un client + Soin d’autant de dégâts ; soi</td>
     </tr>
     <tr>
+        <td>Lumière absolue</td>
+        <td>ATQ 150% + <i>Étourdi 1</i> ; un client</td>
+    </tr>
+    <tr>
         <td>Moisson des âmes</td>
         <td>ATQ 40% ; tous les clients + Soin d’autant de dégâts ; soi</td>
     </tr>
     <tr>
-        <td>Lumière au bout du tunnel</td>
-        <td><i>Inapte 1</i> ; tous les clients</td>
-    </tr>
-    <tr>
-        <td>Lumière absolue</td>
-        <td>ATQ 40% + <i>Étourdi 1</i> ; tous les clients</td>
+        <td>Radiance</td>
+        <td>ATQ 50% + ATQ ⮟⮟ ; tous les clients</td>
     </tr>
     <tr>
         <td>Aspiration de vitalité</td>
-        <td>PROT ⮝⮝⮝ ; soi + PROT ⮟ ; tous les clients</td>
+        <td>PROT ⮝⮝⮝ ; soi + PROT ⮟⮟ ; tous les clients</td>
     </tr>
     <tr>
-        <td>Radiance</td>
-        <td>ATQ 50% + PROT ⮟⮟ ; tous les clients</td>
+        <td>Fin promise</td>
+        <td><i>Condamné 5</i> ; un client</td>
+    </tr>
+    <tr>
+        <td>Lumière au bout du tunnel</td>
+        <td><i>Inapte 1</i> ; tous les clients</td>
     </tr>
     <tr>
         <td>Éclat</td>
