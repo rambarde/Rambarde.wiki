@@ -48,19 +48,22 @@ Chaque expédition prend place dans un [parcours](https://github.com/rambarde/ra
 
 Les groupes de monstres que le joueur croisera en combat dépend à la fois du parcours sélectionné et du niveau de celui-ci.
 ### Dans le Haut-Bois
-Si l'expédition est de niveau 1 : <br>
+**Si l'expédition est de niveau 1 :** <br>
 A chaque combat (sauf le dernier combat), on a : <br>
 * 40% chances de tomber sur un combat facile
 * 40% chances de tomber sur un combat normal
-* 20% chances de tomber sur un combat difficile <br>
+* 20% chances de tomber sur un combat difficile
+
 Au dernier combat, on a :
 * 70% chances de tomber sur un combat difficile
 * 30% chances de tomber sur un combat BOSS
-Si l'expédition est de niveau 2 :
+
+**Si l'expédition est de niveau 2 :** <br>
 A chaque combat (sauf le dernier combat), on a : <br>
 * 10% chances de tomber sur un combat facile
 * 50% chances de tomber sur un combat normal
-* 40% chances de tomber sur un combat difficile <br>
+* 40% chances de tomber sur un combat difficile
+
 Au dernier combat, on a :
 * 30% chances de tomber sur un combat difficile
 * 70% chances de tomber sur un combat BOSS
@@ -108,18 +111,21 @@ Au dernier combat, on a :
 ***
 
 ### Dans le Tombour
-Si l'expédition est de niveau 1 : <br>
+**Si l'expédition est de niveau 1 :** <br>
 A chaque combat (sauf le dernier combat), on a :
 * 40% chances de tomber sur un combat facile
 * 40% chances de tomber sur un combat normal
-* 20% chances de tomber sur un combat difficile <br>
+* 20% chances de tomber sur un combat difficile
+
 	Au dernier combat, on a :
 * 100% chances de tomber sur un combat difficile
-Si l'expédition est de niveau 2 : <br>
+
+**Si l'expédition est de niveau 2 :** <br>
 A chaque combat (sauf le dernier combat), on a :
 * 10% chances de tomber sur un combat facile
 * 50% chances de tomber sur un combat normal
-* 40% chances de tomber sur un combat difficile <br>
+* 40% chances de tomber sur un combat difficile
+
 Au dernier combat, on a :
 * 100% chances de tomber sur un combat BOSS
 
