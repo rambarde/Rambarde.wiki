@@ -42,3 +42,117 @@ Chaque expédition prend place dans un [parcours](https://github.com/rambarde/ra
 * Récompenses
 * Ennemis
 * Évènements aléatoires
+
+
+## Liste des encounters possibles
+
+Les groupes de monstres que le joueur croisera en combat dépend à la fois du parcours sélectionné et du niveau de celui-ci.
+### Dans le Haut-Bois
+Si l'expédition est de niveau 1 : <br>
+A chaque combat (sauf le dernier combat), on a : <br>
+* 40% chances de tomber sur un combat facile
+* 40% chances de tomber sur un combat normal
+* 20% chances de tomber sur un combat difficile
+Au dernier combat, on a :
+* 70% chances de tomber sur un combat difficile
+* 30% chances de tomber sur un combat BOSS
+Si l'expédition est de niveau 2 :
+A chaque combat (sauf le dernier combat), on a : <br>
+* 10% chances de tomber sur un combat facile
+* 50% chances de tomber sur un combat normal
+* 40% chances de tomber sur un combat difficile
+Au dernier combat, on a :
+* 30% chances de tomber sur un combat difficile
+* 70% chances de tomber sur un combat BOSS
+
+### Combats faciles (le Haut-Bois)
+* 3 gobelins
+* 1 commandant gobelin + 1 gobelin
+* 2 orques Gourdin
+* 2 orques Archers
+* 1 orque Gourdin + 1 orque Archer
+* 1 golem + 1 orque Gourdin
+* 1 golem + 1 orque Archer
+* 2 golems
+
+### Combats normaux (le Haut-Bois)
+* 1 commandant gobelin + 2 gobelins
+* 3 orques Gourdins
+* 3 orques Archers
+* 2 orques Gourdins + 1 orque Archer
+* 1 commandant gobelin + 1 gobelin + 1 orque Gourdin
+* 1 commandant gobelin + 1 gobelin + 1 golem
+* 1 golem + 2 orques Gourdins
+* 2 golems + 1 orque Archer
+* 2 tréants
+* 1 tréant + 1 orque Gourdin + 1 gobelin
+
+### Combats difficiles (le Haut-Bois)
+* 1 commandant gobelin + 2 orques Gourdins
+* 1 commandant gobelin + 2 orques Archers
+* 1 commandant gobelin + 1 orque Gourdin + 1 orque Archer
+* 3 golems
+* 2 golems + 1 tréant
+* 2 tréants + 1 orque Archer
+* 1 commandant gobelin + 1 golem + 1 orque Gourdin
+* 1 tréant + 1 golem + 1 orque Gourdin
+
+### Combats BOSS (le Haut-Bois)
+* 1 chef orque + 2 orques Gourdins
+* 1 chef orque + 2 orques Archers
+* 1 chef orque + 1 orque Gourdin + 1 orque Archer
+* 1 chef orque + 1 commandant gobelin + 1 gobelin
+* 3 tréants
+* 2 tréants + 1 commandant gobelin
+
+***
+
+### Dans le Tombour
+Si l'expédition est de niveau 1 : <br>
+A chaque combat (sauf le dernier combat), on a :
+* 40% chances de tomber sur un combat facile
+* 40% chances de tomber sur un combat normal
+* 20% chances de tomber sur un combat difficile
+	Au dernier combat, on a :
+* 100% chances de tomber sur un combat difficile
+Si l'expédition est de niveau 2 : <br>
+A chaque combat (sauf le dernier combat), on a :
+* 10% chances de tomber sur un combat facile
+* 50% chances de tomber sur un combat normal
+* 40% chances de tomber sur un combat difficile
+Au dernier combat, on a :
+* 100% chances de tomber sur un combat BOSS
+
+
+### Combats faciles (le Tombour)
+* 3 squelettes
+* 2 squelettes enrhumés
+* 2 âmes en peine
+* 2 feux follets
+* 1 âme en peine + 2 squelettes
+* 2 squelettes + 1 squelette enrhumé
+
+### Combats normaux (le Tombour)
+* 2 squelettes énervés
+* 1 squelette énervé + 2 squelettes
+* 3 âmes en peine
+* 1 âme en peine + 2 feux follets
+* 1 fantôme + 1 feu follet + 1 squelette
+* 1 fantôme + 2 âmes en peine
+* 1 fantôme + 1 squelette enrhumé + 1 squelette
+* 1 fantôme + 1 feu follet + 1 âme en peine
+* 1 squelette énervé + 1 squelette + 1 feu follet
+* 1 squelette énervé + 1 squelette enrhumé + 1 squelette
+
+### Combats difficiles (le Tombour)
+* 1 squelette énervé + 1 âme en peine + 1 squelette enrhumé
+* 1 squelette énervé + 1 fantôme + 1 feu follet
+* 2 squelettes énervés + 1 fantôme
+* 3 squelettes énervés
+* 3 squelettes enrhumés
+* 3 feux follets
+
+### Combats BOSS (le Tombour)
+* Le Brasier + 2 feux follets
+* Le Brasier + 2 squelettes énervés
+* Le Brasier + 1 âme en peine + 1 fantôme
