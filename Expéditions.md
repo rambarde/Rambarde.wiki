@@ -52,7 +52,7 @@ Si l'expédition est de niveau 1 : <br>
 A chaque combat (sauf le dernier combat), on a : <br>
 * 40% chances de tomber sur un combat facile
 * 40% chances de tomber sur un combat normal
-* 20% chances de tomber sur un combat difficile
+* 20% chances de tomber sur un combat difficile <br>
 Au dernier combat, on a :
 * 70% chances de tomber sur un combat difficile
 * 30% chances de tomber sur un combat BOSS
@@ -60,7 +60,7 @@ Si l'expédition est de niveau 2 :
 A chaque combat (sauf le dernier combat), on a : <br>
 * 10% chances de tomber sur un combat facile
 * 50% chances de tomber sur un combat normal
-* 40% chances de tomber sur un combat difficile
+* 40% chances de tomber sur un combat difficile <br>
 Au dernier combat, on a :
 * 30% chances de tomber sur un combat difficile
 * 70% chances de tomber sur un combat BOSS
@@ -112,14 +112,14 @@ Si l'expédition est de niveau 1 : <br>
 A chaque combat (sauf le dernier combat), on a :
 * 40% chances de tomber sur un combat facile
 * 40% chances de tomber sur un combat normal
-* 20% chances de tomber sur un combat difficile
+* 20% chances de tomber sur un combat difficile <br>
 	Au dernier combat, on a :
 * 100% chances de tomber sur un combat difficile
 Si l'expédition est de niveau 2 : <br>
 A chaque combat (sauf le dernier combat), on a :
 * 10% chances de tomber sur un combat facile
 * 50% chances de tomber sur un combat normal
-* 40% chances de tomber sur un combat difficile
+* 40% chances de tomber sur un combat difficile <br>
 Au dernier combat, on a :
 * 100% chances de tomber sur un combat BOSS
 
