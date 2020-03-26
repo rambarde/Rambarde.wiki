@@ -26,7 +26,7 @@ _Voir les règles sur l'[inspiration](https://github.com/rambarde/rambarde/wiki/
             <td><b>Transe</b></td>
         </tr>
         <tr>
-            <td>Forte</td>
+            <td>Rythme entraînant</td>
             <td><b>1</b></td>
             <td>Attaque ⮝⮝ ; un client</td>
             <td>--------</td>
@@ -34,7 +34,7 @@ _Voir les règles sur l'[inspiration](https://github.com/rambarde/rambarde/wiki/
             <td>Transe</td>
         </tr>
         <tr>
-            <td>Diminuendo</td>
+            <td>Tapage</td>
             <td><b>1</b></td>
             <td>Protection ⮟⮟ ; un monstre</td>
             <td>--------</td>
@@ -42,7 +42,7 @@ _Voir les règles sur l'[inspiration](https://github.com/rambarde/rambarde/wiki/
             <td>Transe</td>
         </tr>
         <tr>
-            <td>Fortissimo</td>
+            <td>Rythme exaltant</td>
             <td><b>2</b></td>
             <td>Attaque ⮝⮝⮝, Critique ⮝⮝ ; un client</td>
             <td>--------</td>
@@ -50,7 +50,7 @@ _Voir les règles sur l'[inspiration](https://github.com/rambarde/rambarde/wiki/
             <td>Transe</td>
         </tr>
         <tr>
-            <td>Dissonanza</td>
+            <td>Brouhaha</td>
             <td><b>3</b></td>
             <td>Protection ⮟⮟⮟ ; tous les monstres</td>
             <td>--------</td>
@@ -76,7 +76,7 @@ _Voir les règles sur l'[inspiration](https://github.com/rambarde/rambarde/wiki/
             <td><b>Transe</b></td>
         </tr>
         <tr>
-            <td>Allegro</td>
+            <td>Galvanisation</td>
             <td><b>1</b></td>
             <td>Critique ⮝⮝⮝ ; un client</td>
             <td>--------</td>
@@ -84,7 +84,7 @@ _Voir les règles sur l'[inspiration](https://github.com/rambarde/rambarde/wiki/
             <td>Transe</td>
         </tr>
         <tr>
-            <td>Crescendo</td>
+            <td>Rythme inspirant</td>
             <td><b>1</b></td>
             <td>Attaque ⮝, Critique ⮝⮝ ; tous les clients</td>
             <td>--------</td>
@@ -92,7 +92,7 @@ _Voir les règles sur l'[inspiration](https://github.com/rambarde/rambarde/wiki/
             <td>Transe</td>
         </tr>
         <tr>
-            <td>Decrescendo</td>
+            <td>Battement menaçant</td>
             <td><b>2</b></td>
             <td>Protection ⮟⮟ ; tous les monstres</td>
             <td>--------</td>
@@ -100,7 +100,7 @@ _Voir les règles sur l'[inspiration](https://github.com/rambarde/rambarde/wiki/
             <td>Transe</td>
         </tr>
         <tr>
-            <td>Fortississimo</td>
+            <td>Cadence martiale</td>
             <td><b>3</b></td>
             <td>Attaque ⮝⮝⮝ ; tous les clients</td>
             <td>--------</td>
@@ -126,7 +126,7 @@ _Voir les règles sur l'[inspiration](https://github.com/rambarde/rambarde/wiki/
             <td><b>Transe</b></td>
         </tr>
         <tr>
-            <td>Risoluto</td>
+            <td>Accords fortifiants</td>
             <td><b>1</b></td>
             <td>Protection ⮝⮝ ; un client</td>
             <td>--------</td>
@@ -134,7 +134,7 @@ _Voir les règles sur l'[inspiration](https://github.com/rambarde/rambarde/wiki/
             <td>Transe</td>
         </tr>
         <tr>
-            <td>Moderato</td>
+            <td>Changement de rythme</td>
             <td><b>1</b></td>
             <td>Attaque ⮟⮟, Protection ⮝⮝⮝ ; une cible</td>
             <td>--------</td>
@@ -142,7 +142,7 @@ _Voir les règles sur l'[inspiration](https://github.com/rambarde/rambarde/wiki/
             <td>Transe</td>
         </tr>
         <tr>
-            <td>Dolcissimo</td>
+            <td>Envolée fortifiante</td>
             <td><b>2</b></td>
             <td>Protection ⮝⮝ ; tous les clients</td>
             <td>--------</td>
@@ -150,7 +150,7 @@ _Voir les règles sur l'[inspiration](https://github.com/rambarde/rambarde/wiki/
             <td>Transe</td>
         </tr>
         <tr>
-            <td>Sforzando</td>
+            <td>Air perturbant</td>
             <td><b>3</b></td>
             <td><i>Déstabilisé 3</i> ; tous les monstres</td>
             <td>--------</td>
@@ -176,7 +176,7 @@ _Voir les règles sur l'[inspiration](https://github.com/rambarde/rambarde/wiki/
             <td><b>Transe</b></td>
         </tr>
         <tr>
-            <td>Dolce</td>
+            <td>Mélodie protectrice</td>
             <td><b>1</b></td>
             <td>Protection ⮝ ; tous les clients</td>
             <td>--------</td>
@@ -184,7 +184,7 @@ _Voir les règles sur l'[inspiration](https://github.com/rambarde/rambarde/wiki/
             <td>Transe</td>
         </tr>
         <tr>
-            <td>Adagietto</td>
+            <td>Complainte</td>
             <td><b>1</b></td>
             <td>Attaque ⮟⮟ ; un monstre</td>
             <td>--------</td>
@@ -192,7 +192,7 @@ _Voir les règles sur l'[inspiration](https://github.com/rambarde/rambarde/wiki/
             <td>Transe</td>
         </tr>
         <tr>
-            <td>Da Capo</td>
+            <td>Louanges</td>
             <td><b>2</b></td>
             <td><i>Grâce 1, Discipliné 2</i> ; un client</td>
             <td>--------</td>
@@ -200,7 +200,7 @@ _Voir les règles sur l'[inspiration](https://github.com/rambarde/rambarde/wiki/
             <td>Transe</td>
         </tr>
         <tr>
-            <td>Adagio</td>
+            <td>Ritournelle décourageante</td>
             <td><b>3</b></td>
             <td>Attaque ⮟⮟ ; tous les monstres</td>
             <td>--------</td>
@@ -226,7 +226,7 @@ _Voir les règles sur l'[inspiration](https://github.com/rambarde/rambarde/wiki/
             <td><b>Transe</b></td>
         </tr>
         <tr>
-            <td>Fuocoso</td>
+            <td>Air encourageant</td>
             <td><b>1</b></td>
             <td>Attaque ⮝, Critique ⮝⮝ ; un client</td>
             <td>--------</td>
@@ -234,7 +234,7 @@ _Voir les règles sur l'[inspiration](https://github.com/rambarde/rambarde/wiki/
             <td>Transe</td>
         </tr>
         <tr>
-            <td>Pausa di croma</td>
+            <td>Mélodie réconfortante</td>
             <td><b>1</b></td>
             <td>Soin 15 ; un client</td>
             <td>--------</td>
@@ -242,7 +242,7 @@ _Voir les règles sur l'[inspiration](https://github.com/rambarde/rambarde/wiki/
             <td>Transe</td>
         </tr>
         <tr>
-            <td>Staccatissimo</td>
+            <td>Aria revivifiante</td>
             <td><b>2</b></td>
             <td><i>Régénération 5</i> ; tous les clients</td>
             <td>--------</td>
@@ -250,7 +250,7 @@ _Voir les règles sur l'[inspiration](https://github.com/rambarde/rambarde/wiki/
             <td>Transe</td>
         </tr>
         <tr>
-            <td>Pausa di breve</td>
+            <td>Mélopée de guérison</td>
             <td><b>3</b></td>
             <td>Soin 30 ; un client</td>
             <td>--------</td>
@@ -276,7 +276,7 @@ _Voir les règles sur l'[inspiration](https://github.com/rambarde/rambarde/wiki/
             <td><b>Transe</b></td>
         </tr>
         <tr>
-            <td>Staccato</td>
+            <td>Air revigorant</td>
             <td><b>1</b></td>
             <td><i>Régénération 5</i> ; un client</td>
             <td>--------</td>
@@ -284,7 +284,7 @@ _Voir les règles sur l'[inspiration](https://github.com/rambarde/rambarde/wiki/
             <td>Transe</td>
         </tr>
         <tr>
-            <td>Leggiero</td>
+            <td>Mélodie apaisante</td>
             <td><b>1</b></td>
             <td>Soin 5, Soigne <i>Poison, Confus, Déstabilisé</i> ; un client</td>
             <td>--------</td>
@@ -292,7 +292,7 @@ _Voir les règles sur l'[inspiration](https://github.com/rambarde/rambarde/wiki/
             <td>Transe</td>
         </tr>
         <tr>
-            <td>Pausa di minima</td>
+            <td>Envolée revigorante</td>
             <td><b>2</b></td>
             <td>Soin 15 ; tous les clients</td>
             <td>--------</td>
@@ -300,7 +300,7 @@ _Voir les règles sur l'[inspiration](https://github.com/rambarde/rambarde/wiki/
             <td>Transe</td>
         </tr>
         <tr>
-            <td>Leggierissimo</td>
+            <td>Aria apaisante</td>
             <td><b>3</b></td>
             <td>Soin 10, <i>Soigne Poison, Confus, Déstabilisé</i> ; tous les clients</td>
             <td>--------</td>
