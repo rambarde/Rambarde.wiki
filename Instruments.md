@@ -109,11 +109,11 @@ _Voir les règles sur l'[inspiration](https://github.com/rambarde/rambarde/wiki/
         </tr>
 </table>
 
-### Luth
+### Luth fétiche (anciennement “Luth”)
 
 ➞ Instrument de défense de début de jeu
 
-**Passif :** Tant que le Luth est l'instrument actif, tous les gains d'Inspiration sont augmentés de 25%.
+**Passif :** Tant que le Luth fétiche est l'instrument actif, tous les gains d'Inspiration sont augmentés de 25%.
 
 <table>
     <tbody>
@@ -159,11 +159,11 @@ _Voir les règles sur l'[inspiration](https://github.com/rambarde/rambarde/wiki/
         </tr>
 </table>
 
-### Oud
+### Luth spirituel (anciennement “Oud”)
 
 ➞ Instrument de défense de fin de jeu
 
-**Passif :** Tant que l'Oud est l'instrument actif, un monstre affecté par un de vos morceaux reçoit en plus <i>Déstabilisé 1</i>.
+**Passif :** Tant que le luth spirituel est l'instrument actif, un monstre affecté par un de vos morceaux reçoit en plus <i>Déstabilisé 1</i>.
 
 <table>
     <tbody>
@@ -209,11 +209,11 @@ _Voir les règles sur l'[inspiration](https://github.com/rambarde/rambarde/wiki/
         </tr>
 </table>
 
-### Flûte champêtre
+### Flûte sylvestre (anciennement “Flûte champêtre”) 
 
 ➞ Instrument de soin de début de jeu
 
-**Passif :** Un client affecté par un morceau de soin de la Flûte champêtre est aussi guéri du <i>Poison</i>.
+**Passif :** Un client affecté par un morceau de soin de la Flûte sylvestre est aussi guéri du <i>Poison</i>.
 
 <table>
     <tbody>
