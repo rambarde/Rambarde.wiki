@@ -23,7 +23,7 @@ Théodore peut emporter avec lui quatre morceaux innés, quelque soit leur Tier.
             <td><b>Transe</b></td>
         </tr>
         <tr>
-            <td>Jam</td>
+            <td>Cacophonie</td>
             <td><b>1</b></td>
             <td>Réarrange les compétence de la roue dans un ordre aléatoire ; une cible</td>
             <td>--------</td>
@@ -31,7 +31,7 @@ Théodore peut emporter avec lui quatre morceaux innés, quelque soit leur Tier.
             <td>Transe</td>
         </tr>
         <tr>
-            <td>Ostinato Saturato</td>
+            <td>On reprend !</td>
             <td><b>1</b></td>
             <td>Recule d’un cran la roue, <i>Assourdi 2</i> ; une cible</td>
             <td>--------</td>
@@ -39,7 +39,7 @@ Théodore peut emporter avec lui quatre morceaux innés, quelque soit leur Tier.
             <td>Transe</td>
         </tr>
         <tr>
-            <td>Presto</td>
+            <td>Passe !</td>
             <td><b>1</b></td>
             <td>Avance d'un cran la roue ; une cible</td>
             <td>--------</td>
@@ -47,7 +47,7 @@ Théodore peut emporter avec lui quatre morceaux innés, quelque soit leur Tier.
             <td>Transe</td>
         </tr>
         <tr>
-            <td>Contrattempo</td>
+            <td>Focus</td>
             <td><b>1</b></td>
             <td>Choisissez la cible parmi celles valides pour la prochaine compétence ; une cible</td>
             <td>--------</td>
@@ -55,7 +55,7 @@ Théodore peut emporter avec lui quatre morceaux innés, quelque soit leur Tier.
             <td>Transe</td>
         </tr>
         <tr>
-            <td>Ostinato Armonioso</td>
+            <td>Encore !</td>
             <td><b>2</b></td>
             <td>Recule d’un cran la roue ; une cible</td>
             <td>--------</td>
@@ -63,7 +63,7 @@ Théodore peut emporter avec lui quatre morceaux innés, quelque soit leur Tier.
             <td>Transe</td>
         </tr>
         <tr>
-            <td>Rondellus</td>
+            <td>Cacophonie générale</td>
             <td><b>2</b></td>
             <td>Réarrange les compétence de la roue dans un ordre aléatoire ; tout le monde</td>
             <td>--------</td>
@@ -71,7 +71,7 @@ Théodore peut emporter avec lui quatre morceaux innés, quelque soit leur Tier.
             <td>Transe</td>
         </tr>
         <tr>
-            <td>Accelerando</td>
+            <td>Passez !</td>
             <td><b>2</b></td>
             <td>Avance d’un cran la roue ; tout le monde</td>
             <td>--------</td>
@@ -79,7 +79,7 @@ Théodore peut emporter avec lui quatre morceaux innés, quelque soit leur Tier.
             <td>Transe</td>
         </tr>
          <tr>
-            <td>Scherzo</td>
+            <td>Éloge</td>
             <td><b>3</b></td>
             <td>Se cible soi-même pour la prochaine compétence ; une cible</td>
             <td>--------</td>
@@ -87,7 +87,7 @@ Théodore peut emporter avec lui quatre morceaux innés, quelque soit leur Tier.
             <td>Transe</td>
         </tr>
          <tr>
-            <td>Kyrielle</td>
+            <td>Répétition générale</td>
             <td><b>3</b></td>
             <td>Les roues n’avancent pas à la fin du tour ; tout le monde</td>
             <td>--------</td>
@@ -111,7 +111,7 @@ Théodore peut emporter avec lui quatre morceaux innés, quelque soit leur Tier.
             <td><b>Transe</b></td>
         </tr>
         <tr>
-            <td>Forte</td>
+            <td>Rythme entraînant</td>
             <td><b>1</b></td>
             <td>Attaque ⮝⮝ ; un client</td>
             <td>--------</td>
@@ -119,7 +119,7 @@ Théodore peut emporter avec lui quatre morceaux innés, quelque soit leur Tier.
             <td>Transe</td>
         </tr>
         <tr>
-            <td>Diminuendo</td>
+            <td>Tapage</td>
             <td><b>1</b></td>
             <td>Protection ⮟⮟ ; un monstre</td>
             <td>--------</td>
@@ -127,7 +127,7 @@ Théodore peut emporter avec lui quatre morceaux innés, quelque soit leur Tier.
             <td>Transe</td>
         </tr>
         <tr>
-            <td>Fortissimo</td>
+            <td>Rythme exaltant</td>
             <td><b>2</b></td>
             <td>Attaque ⮝⮝⮝, Critique ⮝⮝ ; un client</td>
             <td>--------</td>
@@ -135,7 +135,7 @@ Théodore peut emporter avec lui quatre morceaux innés, quelque soit leur Tier.
             <td>Transe</td>
         </tr>
         <tr>
-            <td>Dissonanza</td>
+            <td>Brouhaha</td>
             <td><b>3</b></td>
             <td>Protection ⮟⮟⮟ ; tous les monstres</td>
             <td>--------</td>
@@ -143,7 +143,7 @@ Théodore peut emporter avec lui quatre morceaux innés, quelque soit leur Tier.
             <td>Transe</td>
         </tr>
         <tr>
-            <td>Allegro</td>
+            <td>Galvanisation</td>
             <td><b>1</b></td>
             <td>Critique ⮝⮝⮝ ; un client</td>
             <td>--------</td>
@@ -151,7 +151,7 @@ Théodore peut emporter avec lui quatre morceaux innés, quelque soit leur Tier.
             <td>Transe</td>
         </tr>
         <tr>
-            <td>Crescendo</td>
+            <td>Rythme inspirant</td>
             <td><b>1</b></td>
             <td>Attaque ⮝, Critique ⮝⮝ ; tous les clients</td>
             <td>--------</td>
@@ -159,7 +159,7 @@ Théodore peut emporter avec lui quatre morceaux innés, quelque soit leur Tier.
             <td>Transe</td>
         </tr>
         <tr>
-            <td>Decrescendo</td>
+            <td>Battement menaçant</td>
             <td><b>2</b></td>
             <td>Protection ⮟⮟ ; tous les monstres</td>
             <td>--------</td>
@@ -167,7 +167,7 @@ Théodore peut emporter avec lui quatre morceaux innés, quelque soit leur Tier.
             <td>Transe</td>
         </tr>
         <tr>
-            <td>Fortississimo</td>
+            <td>Cadence martiale</td>
             <td><b>3</b></td>
             <td>Attaque ⮝⮝⮝ ; tous les clients</td>
             <td>--------</td>
@@ -175,7 +175,7 @@ Théodore peut emporter avec lui quatre morceaux innés, quelque soit leur Tier.
             <td>Transe</td>
         </tr>
         <tr>
-            <td>Risoluto</td>
+            <td>Accords fortifiants</td>
             <td><b>1</b></td>
             <td>Protection ⮝⮝ ; un client</td>
             <td>--------</td>
@@ -183,7 +183,7 @@ Théodore peut emporter avec lui quatre morceaux innés, quelque soit leur Tier.
             <td>Transe</td>
         </tr>
         <tr>
-            <td>Moderato</td>
+            <td>Changement de rythme</td>
             <td><b>1</b></td>
             <td>Attaque ⮟⮟, Protection ⮝⮝⮝ ; une cible</td>
             <td>--------</td>
@@ -191,7 +191,7 @@ Théodore peut emporter avec lui quatre morceaux innés, quelque soit leur Tier.
             <td>Transe</td>
         </tr>
         <tr>
-            <td>Dolcissimo</td>
+            <td>Envolée fortifiante</td>
             <td><b>2</b></td>
             <td>Protection ⮝⮝ ; tous les clients</td>
             <td>--------</td>
@@ -199,7 +199,7 @@ Théodore peut emporter avec lui quatre morceaux innés, quelque soit leur Tier.
             <td>Transe</td>
         </tr>
         <tr>
-            <td>Sforzando</td>
+            <td>Air perturbant</td>
             <td><b>3</b></td>
             <td><i>Déstabilisé 3</i> ; tous les monstres</td>
             <td>--------</td>
@@ -207,7 +207,7 @@ Théodore peut emporter avec lui quatre morceaux innés, quelque soit leur Tier.
             <td>Transe</td>
         </tr>
         <tr>
-            <td>Dolce</td>
+            <td>Mélodie protectrice</td>
             <td><b>1</b></td>
             <td>Protection ⮝ ; tous les clients</td>
             <td>--------</td>
@@ -215,7 +215,7 @@ Théodore peut emporter avec lui quatre morceaux innés, quelque soit leur Tier.
             <td>Transe</td>
         </tr>
         <tr>
-            <td>Adagietto</td>
+            <td>Complainte</td>
             <td><b>1</b></td>
             <td>Attaque ⮟⮟ ; un monstre</td>
             <td>--------</td>
@@ -223,7 +223,7 @@ Théodore peut emporter avec lui quatre morceaux innés, quelque soit leur Tier.
             <td>Transe</td>
         </tr>
         <tr>
-            <td>Da Capo</td>
+            <td>Louanges</td>
             <td><b>2</b></td>
             <td><i>Grâce 1, Discipliné 2</i> ; un client</td>
             <td>--------</td>
@@ -231,7 +231,7 @@ Théodore peut emporter avec lui quatre morceaux innés, quelque soit leur Tier.
             <td>Transe</td>
         </tr>
         <tr>
-            <td>Adagio</td>
+            <td>Ritournelle décourageante</td>
             <td><b>3</b></td>
             <td>Attaque ⮟⮟ ; tous les monstres</td>
             <td>--------</td>
@@ -239,7 +239,7 @@ Théodore peut emporter avec lui quatre morceaux innés, quelque soit leur Tier.
             <td>Transe</td>
         </tr>
         <tr>
-            <td>Fuocoso</td>
+            <td>Air encourageant</td>
             <td><b>1</b></td>
             <td>Attaque ⮝, Critique ⮝⮝ ; un client</td>
             <td>--------</td>
@@ -247,7 +247,7 @@ Théodore peut emporter avec lui quatre morceaux innés, quelque soit leur Tier.
             <td>Transe</td>
         </tr>
         <tr>
-            <td>Pausa di croma</td>
+            <td>Mélodie réconfortante</td>
             <td><b>1</b></td>
             <td>Soin 15 ; un client</td>
             <td>--------</td>
@@ -255,7 +255,7 @@ Théodore peut emporter avec lui quatre morceaux innés, quelque soit leur Tier.
             <td>Transe</td>
         </tr>
         <tr>
-            <td>Staccatissimo</td>
+            <td>Aria revivifiante</td>
             <td><b>2</b></td>
             <td><i>Régénération 5</i> ; tous les clients</td>
             <td>--------</td>
@@ -263,7 +263,7 @@ Théodore peut emporter avec lui quatre morceaux innés, quelque soit leur Tier.
             <td>Transe</td>
         </tr>
         <tr>
-            <td>Pausa di breve</td>
+            <td>Mélopée de guérison</td>
             <td><b>3</b></td>
             <td>Soin 30 ; un client</td>
             <td>--------</td>
@@ -271,7 +271,7 @@ Théodore peut emporter avec lui quatre morceaux innés, quelque soit leur Tier.
             <td>Transe</td>
         </tr>
         <tr>
-            <td>Staccato</td>
+            <td>Air revigorant</td>
             <td><b>1</b></td>
             <td><i>Régénération 5</i> ; un client</td>
             <td>--------</td>
@@ -279,7 +279,7 @@ Théodore peut emporter avec lui quatre morceaux innés, quelque soit leur Tier.
             <td>Transe</td>
         </tr>
         <tr>
-            <td>Leggiero</td>
+            <td>Mélodie apaisante</td>
             <td><b>1</b></td>
             <td>Soin 5, Soigne <i>Poison, Confus, Déstabilisé</i> ; un client</td>
             <td>--------</td>
@@ -287,7 +287,7 @@ Théodore peut emporter avec lui quatre morceaux innés, quelque soit leur Tier.
             <td>Transe</td>
         </tr>
         <tr>
-            <td>Pausa di minima</td>
+            <td>Envolée revigorante</td>
             <td><b>2</b></td>
             <td>Soin 15 ; tous les clients</td>
             <td>--------</td>
@@ -295,7 +295,7 @@ Théodore peut emporter avec lui quatre morceaux innés, quelque soit leur Tier.
             <td>Transe</td>
         </tr>
         <tr>
-            <td>Leggierissimo</td>
+            <td>Aria apaisante</td>
             <td><b>3</b></td>
             <td>Soin 10, <i>Soigne Poison, Confus, Déstabilisé</i> ; tous les clients</td>
             <td>--------</td>
@@ -317,32 +317,32 @@ Les morceaux de Transe ne sont pas des mélodies jouées par le joueur. Lorsqu'e
             <td><b>Effet</b></td>
         </tr>
         <tr>
-            <td>Coda</td>
+            <td>Requiem</td>
             <td>Attaque - Attaque</td>
             <td>ATQ ⮝⮝⮝ + <i>Implacable 1, Précipitation 1, Discipliné 1</i> ; tous les clients</td>
         </tr>
         <tr>
-            <td>Con Bravura</td>
+            <td>Hymne à la bravoure</td>
             <td>Attaque - Protection </td>
             <td>ATQ ⮝⮝ + PROT ⮝⮝ + <i>Riposte 2</i> ; tous les clients</td>
         </tr>
         <tr>
-            <td>Prestissimo</td>
+            <td>Harmonie parfaite</td>
             <td>Attaque - Soin</td>
             <td>Soin 20, <i>Discipliné 1, Exalté 1</i> ; tous les clients</td>
         </tr>
         <tr>
-            <td>Pianissimo</td>
+            <td>Accords discrets</td>
             <td>Protection - Protection</td>
             <td><i>Invisible 2</i> ; tous les clients</td>
         </tr>
         <tr>
-            <td>Maestoso Da Capo</td>
+            <td>Symphonie divine</td>
             <td>Protection - Soin</td>
             <td><i>Grâce P</i> ; tous les clients</td>
         </tr>
         <tr>
-            <td>Pacato</td>
+            <td>Aria salvatrice</td>
             <td>Soin - Soin</td>
             <td><i>Régénération 5</i>, Soigne tous les états négatifs (<i>Poison, Déstabilisé, Étourdi, Confus, Inapte, Maudit</i>) ; tous les clients</td>
         </tr>
