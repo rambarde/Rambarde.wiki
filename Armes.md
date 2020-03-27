@@ -44,12 +44,12 @@ Les armes ont des "tiers", qu'on peut représenter in game par exemple par des �
             <td>ATQ +9</td>
         </tr>
         <tr>
-            <td>T3</td>
+            <td>T2</td>
             <td>Épée et bouclier royaux</td>
             <td>ATQ +4 ; PROT +10%</td>
         </tr>
         <tr>
-            <td>T4</td>
+            <td>T3</td>
             <td>Épée et bouclier sacrés</td>
             <td>ATQ +14 ; PROT +15%</td>
         </tr>
