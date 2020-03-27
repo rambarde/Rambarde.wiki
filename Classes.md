@@ -9,8 +9,8 @@ Lorsqu'un [client](https://github.com/rambarde/rambarde/wiki/Clients) est géné
 ### Statistiques de base
 
 * Endurance 90
-* Attaque 14
-* Protection 10%
+* Attaque 18
+* Protection 20%
 * Précision 90%
 * Critique 5%
 
@@ -69,8 +69,8 @@ Lorsqu'un [client](https://github.com/rambarde/rambarde/wiki/Clients) est géné
 ### Statistiques de base
 
 * Endurance 95
-* Attaque 13
-* Protection 5%
+* Attaque 17
+* Protection 15%
 * Précision 90%
 * Critique 10%
 
@@ -130,7 +130,7 @@ Lorsqu'un [client](https://github.com/rambarde/rambarde/wiki/Clients) est géné
 ### Statistiques de base
 
 * Endurance 70
-* Attaque 17
+* Attaque 22
 * Protection 5%
 * Précision 90%
 * Critique 10%
@@ -190,7 +190,7 @@ Lorsqu'un [client](https://github.com/rambarde/rambarde/wiki/Clients) est géné
 ### Statistiques de base
 
 * Endurance 60
-* Attaque 19
+* Attaque 23
 * Protection 0%
 * Précision 90%
 * Critique 15%
@@ -250,8 +250,8 @@ Lorsqu'un [client](https://github.com/rambarde/rambarde/wiki/Clients) est géné
 
 ### Statistiques de base
 
-* Endurance 55
-* Attaque 15
+* Endurance 60
+* Attaque 20
 * Protection 0%
 * Précision 90%
 * Critique 5%
@@ -310,8 +310,8 @@ Lorsqu'un [client](https://github.com/rambarde/rambarde/wiki/Clients) est géné
 
 ### Statistiques de base
 
-* Endurance 50
-* Attaque 20
+* Endurance 55
+* Attaque 25
 * Protection 0%
 * Précision 90%
 * Critique 10%
