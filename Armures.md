@@ -41,7 +41,7 @@ Les armes ont des "tiers", qu'on peut représenter in game par exemple par des �
         <tr>
             <td>T2</td>
             <td>Armure en acier trempé</td>
-            <td>END +15 ; PROT +10%</td>
+            <td>END +15 ; PROT +5%</td>
         </tr>
         <tr>
             <td>T2</td>
