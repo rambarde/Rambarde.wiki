@@ -11,9 +11,8 @@ Les armures ont une influence sur les [statistiques](https://github.com/rambarde
 Les armes ont des "tiers", qu'on peut représenter in game par exemple par des étoiles ou par des couleurs de loot. Les tiers définissent quand est-ce qu'ils apparaissent dans la boutique : 
 * T0 = équipement de base, pas besoin d'acheter, automatiquement équipé à tous les clients
 * T1 = disponible dès le début, peu cher
-* T2 = disponible dès le début, un peu plus cher
-* T3 = débloqué en même temps que le Tombour, plus cher
-* T4 = débloqué en endgame, très cher
+* T2 = débloqué en même temps que le Tombour, plus cher
+* T3 = débloqué en endgame, très cher
 
 ## Liste complète des armures (sans les passifs)
 ### Armures pour les Stratèges (Capitaines et Paladins)
@@ -31,32 +30,28 @@ Les armes ont des "tiers", qu'on peut représenter in game par exemple par des �
         </tr>
         <tr>
             <td>T1</td>
-            <td>Armure en carton rigide</td>
-            <td>PROT +10%</td></tr>
-        <tr>
-            <td>T2</td>
             <td>Armure rouillée</td>
-            <td>PROT +15%</td>
+            <td>PROT +10%</td>
+        </tr>
+        <tr>
+            <td>T1</td>
+            <td>Armure d'entraînement</td>
+            <td>END +5 ; PROT +5%</td>
         </tr>
         <tr>
             <td>T2</td>
-            <td>Armure d'entraînement</td>
-            <td>END +5 ; PROT +10%</td>
-        </tr>
-        <tr>
-            <td>T3</td>
             <td>Armure en acier trempé</td>
             <td>END +15 ; PROT +10%</td>
         </tr>
         <tr>
-            <td>T3</td>
+            <td>T2</td>
             <td>Armure royale</td>
-            <td>PROT +25%</td>
+            <td>PROT +20%</td>
         </tr>
         <tr>
-            <td>T4</td>
+            <td>T3</td>
             <td>Armure sacrée</td>
-            <td>END +20 ; PROT +20%</td>
+            <td>END +20 ; PROT +15%</td>
         </tr>
 </table>
 
@@ -75,30 +70,26 @@ Les armes ont des "tiers", qu'on peut représenter in game par exemple par des �
         </tr>
         <tr>
             <td>T1</td>
-            <td>Tablier de cuisine</td>
-            <td>PROT +5%</td></tr>
-        <tr>
-            <td>T2</td>
             <td>Cape en cuir mal lavée</td>
             <td>END +10 ; PROT +5%</td>
         </tr>
         <tr>
-            <td>T2</td>
+            <td>T1</td>
             <td>Cape de garde en solde</td>
             <td>END +15</td>
         </tr>
         <tr>
-            <td>T3</td>
+            <td>T2</td>
             <td>Cape elfique</td>
             <td>END +20 ; CRIT +5%</td>
         </tr>
         <tr>
-            <td>T3</td>
+            <td>T2</td>
             <td>Cape royale</td>
             <td>END +15 ; PROT +10%</td>
         </tr>
         <tr>
-            <td>T4</td>
+            <td>T3</td>
             <td>Cape de Kass</td>
             <td>END +25 ; PROT +10% ; CRIT +5%</td>
         </tr>
@@ -119,31 +110,27 @@ Les armes ont des "tiers", qu'on peut représenter in game par exemple par des �
         </tr>
         <tr>
             <td>T1</td>
-            <td>Robe démodée</td>
-            <td>END +5</td></tr>
-        <tr>
-            <td>T2</td>
             <td>Robe parfumée à la lavande</td>
-            <td>END +15</td>
+            <td>END +10</td>
+        </tr>
+        <tr>
+            <td>T1</td>
+            <td>Robe d'apprenti</td>
+            <td>END +5 ; ATQ +2</td>
         </tr>
         <tr>
             <td>T2</td>
-            <td>Robe d'apprenti</td>
-            <td>END +10 ; ATQ +2</td>
-        </tr>
-        <tr>
-            <td>T3</td>
             <td>Robe arcanique</td>
-            <td>ATQ +8</td>
+            <td>ATQ +6</td>
+        </tr>
+        <tr>
+            <td>T2</td>
+            <td>Robe ornée</td>
+            <td>END +20</td>
         </tr>
         <tr>
             <td>T3</td>
-            <td>Robe ornée</td>
-            <td>END +25</td>
-        </tr>
-        <tr>
-            <td>T4</td>
             <td>Robe divine</td>
-            <td>END +30 ; ATQ +10</td>
+            <td>END +25 ; ATQ +10</td>
         </tr>
 </table>
