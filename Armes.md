@@ -11,9 +11,8 @@ Les armes ont une influence sur les [statistiques](https://github.com/rambarde/r
 Les armes ont des "tiers", qu'on peut représenter in game par exemple par des étoiles ou par des couleurs de loot. Les tiers définissent quand est-ce qu'ils apparaissent dans la boutique : 
 * T0 = équipement de base, pas besoin d'acheter, automatiquement équipé à tous les clients
 * T1 = disponible dès le début, peu cher
-* T2 = disponible dès le début, un peu plus cher
-* T3 = débloqué en même temps que le Tombour, plus cher
-* T4 = débloqué en endgame, très cher
+* T2 = débloqué en même temps que le Tombour, plus cher
+* T3 = débloqué en endgame, très cher
 * Sp = Spécial, pas disponible en boutique, objet qu'on peut uniquement obtenir dans un [événement aléatoire](https://github.com/rambarde/rambarde/wiki/%C3%89v%C3%A8nements-al%C3%A9atoires)
 
 ## Liste complète des armes (sans les passifs)
@@ -30,34 +29,29 @@ Les armes ont des "tiers", qu'on peut représenter in game par exemple par des �
             <td>Épée et bouclier en carton</td>
             <td>-</td>
         </tr>
+            <td>T1</td>
+            <td>Épée et bouclier d'entraînement</td>
+            <td>ATQ +4</td>
+        </tr>
         <tr>
             <td>T1</td>
-            <td>Épée et bouclier en carton rigide</td>
-            <td>ATQ +4</td></tr>
-        <tr>
-            <td>T2</td>
-            <td>Épée et bouclier d'entraînement</td>
-            <td>ATQ +8</td>
-        </tr>
-        <tr>
-            <td>T2</td>
             <td>Épée et bouclier rouillés</td>
-            <td>ATQ +4 ; PROT +10%</td>
+            <td>PROT +10%</td>
         </tr>
         <tr>
-            <td>T3</td>
+            <td>T2</td>
             <td>Épée et bouclier en acier trempé</td>
-            <td>ATQ +13</td>
+            <td>ATQ +9</td>
         </tr>
         <tr>
             <td>T3</td>
             <td>Épée et bouclier royaux</td>
-            <td>ATQ +8 ; PROT +10%</td>
+            <td>ATQ +4 ; PROT +10%</td>
         </tr>
         <tr>
             <td>T4</td>
             <td>Épée et bouclier sacrés</td>
-            <td>ATQ +18 ; PROT +15%</td>
+            <td>ATQ +14 ; PROT +15%</td>
         </tr>
 </table>
 
@@ -71,42 +65,38 @@ Les armes ont des "tiers", qu'on peut représenter in game par exemple par des �
         </tr>
         <tr>
             <td>T0</td>
-            <td>Couteaux en carton</td>
+            <td>Couteaux à beurre</td>
             <td>-</td>
         </tr>
         <tr>
             <td>T1</td>
-            <td>Couteaux à beurre</td>
-            <td>ATQ +5</td></tr>
-        <tr>
-            <td>T2</td>
             <td>Dagues en bois</td>
-            <td>ATQ +8 ; CRIT +5%</td>
+            <td>ATQ +3 ; CRIT +5%</td>
+        </tr>
+        <tr>
+            <td>T1</td>
+            <td>Couteaux rouillés</td>
+            <td>ATQ +5</td>
         </tr>
         <tr>
             <td>T2</td>
-            <td>Couteaux rouillés</td>
-            <td>ATQ +10</td>
-        </tr>
-        <tr>
-            <td>T3</td>
             <td>Dagues en acier</td>
-            <td>ATQ +15 ; CRIT +5%</td>
+            <td>ATQ +10 ; CRIT +5%</td>
+        </tr>
+        <tr>
+            <td>T2</td>
+            <td>Dagues elfiques</td>
+            <td>ATQ +7 ; CRIT +10%</td>
         </tr>
         <tr>
             <td>T3</td>
-            <td>Dagues elfiques</td>
-            <td>ATQ +12 ; CRIT +10%</td>
-        </tr>
-        <tr>
-            <td>T4</td>
             <td>Dagues serties d'émeraudes</td>
-            <td>ATQ +20 ; CRIT +15%</td>
+            <td>ATQ +15 ; CRIT +15%</td>
         </tr>
         <tr>
             <td>Sp</td>
             <td>Dagues de sacrifice</td>
-            <td>ATQ +16 ; CRIT +10%</td>
+            <td>ATQ +11 ; CRIT +10%</td>
         </tr>
 </table>
 
@@ -125,36 +115,32 @@ Les armes ont des "tiers", qu'on peut représenter in game par exemple par des �
         </tr>
         <tr>
             <td>T1</td>
-            <td>Bâton de randonnée</td>
-            <td>ATQ +5</td></tr>
-        <tr>
-            <td>T2</td>
             <td>Bâton en bois sculpté</td>
-            <td>ATQ +9 ; CRIT +5%</td>
+            <td>ATQ +4 ; CRIT +5%</td>
+        </tr>
+        <tr>
+            <td>T1</td>
+            <td>Gros bâton</td>
+            <td>ATQ +6</td>
         </tr>
         <tr>
             <td>T2</td>
-            <td>Gros bâton</td>
-            <td>ATQ +11</td>
-        </tr>
-        <tr>
-            <td>T3</td>
             <td>Bâton arcanique</td>
-            <td>ATQ +25 ; PROT -10% ; PREC -20% ; CRIT +10%</td>
+            <td>ATQ +20 ; PROT -10% ; PREC -20% ; CRIT +10%</td>
+        </tr>
+        <tr>
+            <td>T2</td>
+            <td>Bâton orné</td>
+            <td>ATQ +13</td>
         </tr>
         <tr>
             <td>T3</td>
-            <td>Bâton orné</td>
-            <td>ATQ +18</td>
-        </tr>
-        <tr>
-            <td>T4</td>
             <td>Bâton divin</td>
-            <td>ATQ +22 ; CRIT +10%</td>
+            <td>ATQ +17 ; CRIT +10%</td>
         </tr>
         <tr>
             <td>Sp</td>
             <td>Bâton de l'Archimage</td>
-            <td>ATQ +20 ; CRIT +5%</td>
+            <td>ATQ +15 ; CRIT +5%</td>
         </tr>
 </table>
