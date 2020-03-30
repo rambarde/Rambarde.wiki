@@ -31,7 +31,7 @@ L’un des membres de votre troupe porte une main tremblante à sa bourse, alors
         <tr>
             <td>Laisser votre équipe attaquer les voleurs.
 
-> _Un client possède au moins X d’ATQ._</td>
+> _Un client possède au moins 25 d’ATQ._</td>
             <td>Laisser les voleurs dérober vos biens.</td>
         </tr>
         <tr>
@@ -50,7 +50,7 @@ Tout le monde se sent fier de cette réussite inespérée.
 Vous prenez le bras de la personne prête à se battre et la tirez en arrière, laissant celle apeurée donner sa bourse aux brigands. <br>
 Ceux-ci acceptent l’offrande, presque déçus de ne pas s’être battus et s’enfuient en trottinant.
 
-**Un des membres de l’équipe paiera X d’or en moins à la fin de l'expédition.**</td></tr>
+**Un des membres de l’équipe paiera 150 or en moins à la fin de l'expédition.**</td></tr>
         <tr>
             <td>
 
@@ -61,7 +61,7 @@ Votre groupe manque de force de frappe. <br>
 Vous êtes tous rapidement mis à terre par les brigands. <br>
 Ceux-ci dérobent la bourse de l’un d’entre vous et s’enfuient en courant et en ricanant.
 
-**Tous les membres de l’équipe perdent 10% de leur END et l’un des membres paiera X d’or en moins à la fin de l'expédition.**
+**Tous les membres de l’équipe perdent 10% de leur END et l’un des membres paiera 150 or en moins à la fin de l'expédition.**
 </td>
             <td>-</td>
         </tr>
@@ -165,7 +165,7 @@ Il se penche au dessus de la bourse de l’homme pendant que les autres font div
 Il réussit à subtiliser la sacoche et se relève en sifflotant. <br>
 Vous quittez l’homme, toujours en pleurs, particulièrement satisfaits de la tournure des événements. 
 
-**Un membre de l’équipe paiera X d’or en plus à la fin de l’expédition.**
+**Un membre de l’équipe paiera 150 or en plus à la fin de l’expédition.**
 
 </td></tr>
         <tr>
@@ -311,14 +311,14 @@ Vous êtes étonné de voir votre équipe se ruer sur lui pour le détrousser.
 Vous vous interposez et empêchez vos brutes de maltraiter votre comédien. Vous leur expliquez qu’ils n’ont pas tous les droits dans une expédition à la Guilde™. <br>
 L’un des membres du groupe est déçu. Un autre, très envieux des biens du marchand, se résigne à faire ses emplettes.
 
-**Un membre de l’équipe reçoit _Imprévisible 3_ et vous obtenez X d’or.**
+**Un membre de l’équipe reçoit _Imprévisible 3_ et vous obtenez 200 or.**
 </td>
             <td>
 
 Vos brutes sont fières d’avoir obtenu un grand butin. Vous les regardez, dépité, se partageant la maigre sacoche de votre comédien. <br>
 Ruel mettra un peu de temps à s’en remettre.
 
-**Tous les membres de l’équipe reçoivent _Exalté 1_ et vous perdez X d’or.**
+**Tous les membres de l’équipe reçoivent _Exalté 1_ et vous perdez 200 or.**
 </td></tr>
 </table>
 
@@ -389,7 +389,7 @@ Vous savez qu’il y a une potion de soin dans le lot qui pourrait être utile a
         <tr>
             <td>Proposer à votre équipe de goûter les potions.
 
-> _La somme des END de vos clients est inférieure à X._</td>
+> _La somme des END de vos clients est inférieure à 120._</td>
             <td>
 Proposer à votre équipe de saccager le repère.
 </td>
@@ -465,7 +465,7 @@ Votre cortège passe à côté sans rien suspecter. Vous êtes satisfait de votr
 De peur que votre troupe ne découvre la supercherie, vous poussez tout le monde à prendre un chemin dérobé dans les bois. Cela provoque des protestations, mais le calme finit par revenir. <br>
 Votre petite escapade champêtre vous aura coûté du temps et de l’énergie. Vous retiendrez ça sur la paye de Patrice.
 
-**Tous les membres de l’équipe reçoivent _Déstabilisé 2_ et vous obtenez X d’or.**
+**Tous les membres de l’équipe reçoivent _Déstabilisé 2_ et vous obtenez 100 or.**
 </td></tr>
         <tr>
             <td>
@@ -642,7 +642,7 @@ C’est sans compter sur la maladresse de l’un des membres de votre groupe qui
         <tr>
             <td> Impressionné par le budget investi dans la création des environnements des expéditions et la qualité de la mise en scène, l’un des membres de votre équipe est définitivement prêt à mettre la main à la poche pour ce moment mémorable. Les malentendus sont parfois profitables.
 
-**Un membre de l’équipe paiera X d’or en plus à la fin de l’expédition.**
+**Un membre de l’équipe paiera 100 or en plus à la fin de l’expédition.**
 </td>
             <td>
 
@@ -651,7 +651,7 @@ C’est sans compter sur la maladresse de l’un des membres de votre groupe qui
 Les Téméraires ne constituent pas une majorité dans votre groupe. <br>
 Vous réprimandez activement votre troupe. Tout le monde vous promet de participer financièrement ou manuellement à la reconstruction du décor. L’ambiance dans le groupe en pâtit. 
 
-**Tous les membres de l’équipe reçoivent _Déstabilisé 2_ et un membre paiera X d’or en plus à la fin de l’expédition.**
+**Tous les membres de l’équipe reçoivent _Déstabilisé 2_ et un membre paiera 300 or en plus à la fin de l’expédition.**
 </td></tr>
         <tr>
             <td>-</td>
@@ -688,7 +688,7 @@ Vous voyez l’un des membres de votre troupe poser le pied à un endroit qui po
 > _Théodore possède un luth._</td>
             <td>Plaquer au sol la personne imprudente.
 
-> _La somme des END de vos clients est inférieure à X._
+> _La somme des END de vos clients est inférieure à 120._
 </td>
         </tr>
         <tr>
@@ -1089,7 +1089,7 @@ Quelqu’un pousse le couvercle du tombeau et découvre… <br>
 De l’or ! <br>
 Le groupe rafle les trésors, mais quelques pièces sont oubliées dans la précipitation. Vous vérifiez que personne ne vous regarde, et vous attrapez les deniers.
 
-**Vous obtenez X pièces d’or.**
+**Vous obtenez 300 or.**
 </td>
             <td>-</td>
         </tr>
@@ -1139,7 +1139,7 @@ Dire à votre équipe que le mausolée ne fait pas partie du parcours.
 Un des membres de votre groupe est Roublard. <br>
 Les pièges du mausolée sont complètement inefficaces face à la volonté et l’avarice de l’individu qui les évite tous sans souci et revient avec une poignée de pièces. Malgré le maigre butin, la troupe repart le sourire aux lèvres.
 
-**Le membre Roublard de l’équipe reçoit ATQ ⮝⮝ et paiera X d’or en plus à la fin de l’expédition.**
+**Le membre Roublard de l’équipe reçoit ATQ ⮝⮝ et paiera 300 or en plus à la fin de l’expédition.**
 </td>
             <td>
 
@@ -1251,14 +1251,14 @@ Il devrait se montrer pacifique mais vous ne savez pas si ce sera le cas de votr
             <td>
 Suggérer à votre équipe d’attaquer le golem par surprise.
 
-> _Le CRIT total de l’équipe est supérieur à X._
+> _Le CRIT moyen de l'équipe est supérieur ou égal à 15%._
 </td>
         </tr>
         <tr>
             <td> Le golem détecte et salue respectueusement votre groupe. <br>
 Durant la conversation qui s’en suit, un des membres, radieux, pose de nombreuses questions techniques à la machine. Quand vous reprenez la route, vous savez que cet enthousiasme se traduira par un petit bonus sur votre paie.
 
-**Un membre de l’équipe paiera X d’or en plus à la fin de l’expédition.**
+**Un membre de l’équipe paiera 200 or en plus à la fin de l’expédition.**
 </td>
             <td>
 
