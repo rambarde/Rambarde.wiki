@@ -102,7 +102,7 @@ Un trait représente un effet passif qui peut être positif ou négatif. Un clie
 ## Envies
 Les envies peuvent remplacer un trait. Un client a donc soit un trait, soit une envie.
 
-Une envie représente un objectif secondaire. Si l'objectif est accompli, le joueur reçoit un bonus de +20% d'or de la part de ce client à la fin de l'expédition.
+Une envie représente un objectif secondaire. Si l'objectif est accompli, le joueur reçoit un bonus d'[or](https://github.com/rambarde/rambarde/wiki/Or) de la part de ce client à la fin de l'expédition.
 ## Liste des envies
 <table>
     <tr>
