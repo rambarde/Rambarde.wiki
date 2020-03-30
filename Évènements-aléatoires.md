@@ -50,7 +50,7 @@ Tout le monde se sent fier de cette réussite inespérée.
 Vous prenez le bras de la personne prête à se battre et la tirez en arrière, laissant celle apeurée donner sa bourse aux brigands. <br>
 Ceux-ci acceptent l’offrande, presque déçus de ne pas s’être battus et s’enfuient en trottinant.
 
-**Un des membres de l’équipe paiera 150 or en moins à la fin de l'expédition.**</td></tr>
+**Un membre de l’équipe paiera 150 or en moins à la fin de l'expédition.**</td></tr>
         <tr>
             <td>
 
