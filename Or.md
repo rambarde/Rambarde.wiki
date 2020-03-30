@@ -29,6 +29,8 @@ Si l'expédition est un échec et qu'une envie est respectée, le joueur ne reç
 ### Évènements aléatoires
 Certains [évènements aléatoires](https://github.com/rambarde/rambarde/wiki/%C3%89v%C3%A8nements-al%C3%A9atoires) apportent une récompense supplémentaire à la fin de l'expédition, indépendamment de la progression de chaque client, ou de la réussite ou non de l'expédition.
 
+On différencie récompenses immédiates et paiements supplémentaires. Dans le premier cas, certains évènements (comme "Le marchand ambulant") provoquent un gain ou une perte d'or qui s'applique immédiatement (sur les réserves d'or de la Guilde). Ce gain ou cette perte est notée dans l'écran de récompenses en fin d'expédition. Dans le deuxième cas, certains évènements (comme "Les brigands malveillants") augmentent ou réduisent la somme d'or qu'un ou plusieurs clients donneront à la fin de l'expédition. Ce bonus ou ce malus ne s'applique qu'après le calcul de la récompense "de base" (après division en cas d'épuisement ou d'échec). Un client donne toujours au minimum 0 or.
+
 ## Utilisation
 
 ### Achat d'équipement
