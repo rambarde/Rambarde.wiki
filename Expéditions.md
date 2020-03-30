@@ -14,7 +14,7 @@ Les expéditions sont une suite de [combats](https://github.com/rambarde/rambard
 * Une restriction du nombre de tours pour considérer le combat une victoire.
 * De manière générale, des combats plus difficiles (ennemis plus puissants / nombreux).
 
-Le joueur aura connaissance à l'avance de la difficulté relative des différents chemins qui lui sont proposés. Prendre les chemins plus difficiles augmente la récompense reçue en fin d'expédition. Il est impossible de passer d’un embranchement à l’autre une fois le groupe engagé dans l’un d’eux.
+Le joueur aura connaissance à l'avance de la difficulté relative des différents chemins qui lui sont proposés. **Prendre les chemins plus difficiles augmente la récompense reçue en fin d'expédition**. Il est impossible de passer d’un embranchement à l’autre une fois le groupe engagé dans l’un d’eux.
 
 ![Mockup choix de chemins en expédition](https://imagizer.imageshack.com/img921/7160/1RHfxq.jpg)
 
