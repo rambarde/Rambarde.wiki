@@ -843,7 +843,7 @@ Il se penche au dessus de la bourse de l’homme pendant que les autres font div
 Il réussit à subtiliser la sacoche et se relève en sifflotant. <br>
 Vous quittez l’homme, toujours en pleurs, particulièrement satisfaits de la tournure des événements. 
 
-**Un membre de l’équipe paiera X d’or en plus à la fin de l’expédition.**
+**Un membre de l’équipe paiera 150 or en plus à la fin de l’expédition.**
 
 </td></tr>
         <tr>
