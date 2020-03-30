@@ -4,15 +4,48 @@
 L'or est la ressource principale du jeu.
 
 ## Acquisition
+
 ### Récompense de fin d'expédition
-Les [clients](https://github.com/rambarde/rambarde/wiki/Clients) récompensent [Théodore](https://github.com/rambarde/rambarde/wiki/Th%C3%A9odore) à  la fin d'une [expédition](https://github.com/rambarde/rambarde/wiki/Exp%C3%A9ditions) en fonction de leur réussite : si le client a accompli l'objectif de l'expédition et s'il n'est pas épuisé, il est satisfait et paye le prix initial de l'expédition. Si l'objectif n'est pas rempli, ou si le client s'est retrouvé épuisé, il paye une fraction du prix initial de l'expédition.
-### Pourboire (à définir)
-Chaque client peut avoir une envie particulière. Si cette envie est accomplie pendant l'expédition, celui-ci paye un pourboire en plus du prix initial de l'expédition.
-### Vente d'équipement (à définir)
-Il est possible de vendre de l'équipement ([armes](https://github.com/rambarde/rambarde/wiki/Armes), [armures](https://github.com/rambarde/rambarde/wiki/Armures) et [instruments](https://github.com/rambarde/rambarde/wiki/Instruments)) pour une fraction de leur prix d'achat.
+
+Chaque [client](https://github.com/rambarde/rambarde/wiki/Clients) récompense [Théodore](https://github.com/rambarde/rambarde/wiki/Th%C3%A9odore) à la fin d'une [expédition](https://github.com/rambarde/rambarde/wiki/Exp%C3%A9ditions) en fonction de leur réussite, du [parcours](https://github.com/rambarde/rambarde/wiki/Parcours) et de son niveau. Les récompenses pour chaque client qui n'est pas épuisé lorsque l'expédition est réussie sont : 
+* Haut Bois (niveau 1) : 400 par client
+* Haut Bois (niveau 2) : 600 par client
+* Tombour (niveau 1) : 700 par client
+* Tombour (niveau 2) : 1000 par client
+
+Si un client s'épuise au cours de l'expédition, il ne donne qu'une partie de cette somme, proportionnellement à son propre avancement : récompense * (combat au cours duquel il s'épuise / nb de combats total). Par exemple, un client qui épuise au cours du 4e combat lors d'une expédition du Haut Bois niveau 1 qui en comporte 5, donnera 400*(4/5) = 320 or.
+
+Si l'expédition est un échec, chaque client ne donnera que la moitié de son paiement.
+
+### Pourboire
+Les clients peuvent arriver avec une envie particulière. Si cette envie est accomplie pendant l'expédition, celui-ci paye un pourboire en plus du prix initial de l'expédition, dont la valeur dépend du parcours et de son niveau : 
+* Haut Bois (niveau 1) : 300 or
+* Haut Bois (niveau 2) : 450 or
+* Tombour (niveau 1) : 550 or
+* Tombour (niveau 2) : 700 or
+
+Si l'expédition est un échec et qu'une envie est respectée, le joueur ne reçoit que la moitié de la récompense.
+
+### Évènements aléatoires
+Certains [évènements aléatoires](https://github.com/rambarde/rambarde/wiki/%C3%89v%C3%A8nements-al%C3%A9atoires) apportent une récompense supplémentaire à la fin de l'expédition, indépendamment de la progression de chaque client, ou de la réussite ou non de l'expédition.
 
 ## Utilisation
+
 ### Achat d'équipement
-Il est possible d'acheter de l'équipement (armes, armures et instruments).
+Il est possible d'acheter de l'équipement ([armes](https://github.com/rambarde/rambarde/wiki/Armes), [armures](https://github.com/rambarde/rambarde/wiki/Armures) et [instruments](https://github.com/rambarde/rambarde/wiki/Instruments)) : 
+* Armes / Armures T1 : 250 or
+* Armes / Armures T2 : 600 or
+* Armes / Armures T3 : 1500 or
+* Instruments : 1000 or
+
+Chaque arme et armure ne peut être achetée que trois fois au maximum. Chaque instrument ne peut être acheté qu'une seule fois.
+
 ### Amélioration des parcours
-_Voir la_ [_page détaillée de l'amélioration des parcours_](https://github.com/rambarde/rambarde/wiki/Exp%C3%A9ditions#am%C3%A9lioration-des-parcours).
+Chaque parcours peut être [amélioré](https://github.com/rambarde/rambarde/wiki/Exp%C3%A9ditions#am%C3%A9lioration-des-parcours) au niveau 2 : 
+* Haut Bois niveau 2 : 2000 or
+* Tombour niveau 2 : 6000 or
+
+
+## Phase de "tutoriel"
+
+Le joueur est guidé lors de ses premières minutes de jeu, où il devra réaliser une expédition dans le Haut Bois de "niveau 0" (scriptée). Il commence avec 300 or, remporte 1200 or à l'issue de la première expédition, et améliore le Haut Bois au niveau 1 pour 1000 or. Le joueur commence donc à jouer librement avec 500 or.
