@@ -307,7 +307,8 @@ Théodore peut emporter avec lui quatre morceaux innés, quelque soit leur Tier.
 ## Morceaux de Transe
 
 Lorsque la jauge de Transe de Théodore est pleine, le morceau de Transe devient disponible et peut être placé dans la partition lors de la [phase composition](https://github.com/rambarde/rambarde/wiki/Combat#phase-composition). Le morceau de Transe disponible au cours de chaque [expédition](https://github.com/rambarde/rambarde/wiki/Exp%C3%A9ditions) dépend de la combinaison des types des deux instruments transportés par Théodore.
-Les morceaux de Transe ne sont pas des mélodies jouées par le joueur. Lorsqu'elles sont utilisées, leurs effets s'activent automatiquement.
+
+Les morceaux de Transe ne sont pas des mélodies jouées par le joueur. Lorsqu'elles sont utilisées, leurs effets s'activent automatiquement. Les morceaux de Transe sont toujours joués seuls (on ne peut pas jouer au cours d'un même tour un morceau de Transe ET un autre morceau).
 
 <table>
     <tbody>
