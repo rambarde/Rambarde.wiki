@@ -17,7 +17,7 @@ Il existe également des compétences négatives, les [incompétences](https://g
     <tr>
         <td>Paladin</td>
         <td>1</td>
-        <td>Coup d’épée </td>
+        <td>Coup vertueux</td>
         <td>ATQ 100% ; un monstre</td>
     </tr>
     <tr>
