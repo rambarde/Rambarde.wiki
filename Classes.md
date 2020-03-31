@@ -24,7 +24,7 @@ Lorsqu'un [client](https://github.com/rambarde/rambarde/wiki/Clients) est géné
     </tr>
     <tr>
         <td>1</td>
-        <td>Coup d’épée </td>
+        <td>Coup vertueux</td>
         <td>ATQ 100% ; un monstre</td>
     </tr>
     <tr>
