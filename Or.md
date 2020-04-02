@@ -19,19 +19,19 @@ Si l'expédition est un échec (si **tous** les clients sont épuisés), chaque 
 
 ### Chemins alternatifs
 
-Si le joueur prend un ou plusieurs chemins alternatifs (plus faciles ou difficiles) au cours de l'expédition, le paiement de base de chaque client est modifié en fonction du parcours et du nombre de combats compris dans le chemin (noté chemin difficile / chemin facile) : 
+Si le joueur prend un ou plusieurs chemins alternatifs (plus difficiles) au cours de l'expédition, le paiement de base de chaque client est modifié en fonction du parcours et du nombre de combats compris dans le chemin : 
 
 Pour le Haut Bois : 
-* Un combat : +100 / -80
-* Deux combats : +200 / -150
-* Trois combats : +300 / -220
-* Quatre combats : +400 / -300
+* Un combat : +100
+* Deux combats : +200
+* Trois combats : +300
+* Quatre combats : +400
 
 Pour le Tombour : 
-* Un combat : +200 / -150
-* Deux combats : +300 / -250
-* Trois combats : +500 / -400
-* Quatre combats : +600 / -500
+* Un combat : +200
+* Deux combats : +300
+* Trois combats : +500
+* Quatre combats : +600
 
 ### Pourboire
 Les clients peuvent arriver avec une envie particulière. Si cette envie est accomplie pendant l'expédition, celui-ci paye un pourboire en plus du prix initial de l'expédition, dont la valeur dépend du parcours et de son niveau : 
