@@ -24,7 +24,7 @@ Les statuts peuvent affecter les [statistiques](https://github.com/rambarde/ramb
             <td>0</td>
 <td><b>Points de vie</b></td>
             <td>Régénération</td>
-            <td>La cible récupère une partie de son endurance au début de son tour.</td>
+            <td>La cible récupère 5% de son endurance maximum au début de son tour.</td>
             <td>✔️</td>
             <td>❌</td>
         </tr>
@@ -32,7 +32,7 @@ Les statuts peuvent affecter les [statistiques](https://github.com/rambarde/ramb
             <td>1</td>
 <td><b>Points de vie</b></td>
             <td>Poison</td>
-            <td>La cible perd une partie de son endurance au début de son tour.</td>
+            <td>La cible perd 5% de son endurance maximum au début de son tour.</td>
             <td>❌</td>
             <td>✔️</td>
         </tr>
