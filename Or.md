@@ -13,9 +13,9 @@ Chaque [client](https://github.com/rambarde/rambarde/wiki/Clients) récompense [
 * Tombour (niveau 1) : 700 par client
 * Tombour (niveau 2) : 1000 par client
 
-Si un client s'épuise au cours de l'expédition, il ne donne qu'une partie de cette somme, proportionnellement à son propre avancement : récompense * (combat au cours duquel il s'épuise / nb de combats total). Par exemple, un client qui épuise au cours du 4e combat lors d'une expédition du Haut Bois niveau 1 qui en comporte 5, donnera 400*(4/5) = 320 or.
+Si un client s'épuise au cours de l'expédition, il ne donne qu'une partie de cette somme, proportionnellement à son propre avancement : récompense * (combat au cours duquel il s'épuise / nb de combats total). Par exemple, un client qui épuise au cours du 3e combat lors d'une expédition du Haut Bois niveau 1 qui en comporte 4, donnera 400*(3/4) = 300 or.
 
-Si l'expédition est un échec, chaque client ne donnera que la moitié de son paiement.
+Si l'expédition est un échec (si **tous** les clients sont épuisés), chaque client ne donnera que la moitié de son paiement.
 
 ### Chemins alternatifs
 
@@ -45,7 +45,7 @@ Si l'expédition est un échec et qu'une envie est respectée, le joueur ne reç
 ### Évènements aléatoires
 Certains [évènements aléatoires](https://github.com/rambarde/rambarde/wiki/%C3%89v%C3%A8nements-al%C3%A9atoires) apportent une récompense supplémentaire à la fin de l'expédition, indépendamment de la progression de chaque client, ou de la réussite ou non de l'expédition.
 
-On différencie récompenses immédiates et paiements supplémentaires. Dans le premier cas, certains évènements (comme "Le marchand ambulant") provoquent un gain ou une perte d'or qui s'applique immédiatement (sur les réserves d'or de la Guilde). Ce gain ou cette perte est notée dans l'écran de récompenses en fin d'expédition. Dans le deuxième cas, certains évènements (comme "Les brigands malveillants") augmentent ou réduisent la somme d'or qu'un ou plusieurs clients donneront à la fin de l'expédition. Ce bonus ou ce malus ne s'applique qu'après le calcul de la récompense "de base" (après division en cas d'épuisement ou d'échec). Un client donne toujours au minimum 0 or.
+On différencie récompenses immédiates et paiements supplémentaires. Dans le premier cas, certains évènements (comme "Le marchand ambulant") provoquent un gain ou une perte d'or qui s'applique immédiatement (sur les réserves d'or de la Guilde). Ce gain ou cette perte est notée dans l'écran de récompenses en fin d'expédition. Dans le deuxième cas, certains évènements (comme "Les brigands malveillants") augmentent ou réduisent la somme d'or qu'un ou plusieurs clients donneront à la fin de l'expédition. Ce bonus ou ce malus ne s'applique qu'après le calcul de la récompense "de base" (après division en cas d'épuisement ou d'échec) sur les récompenses d'un client. Un client donne toujours au minimum 0 or.
 
 ### Ordre de calcul
 
