@@ -126,7 +126,7 @@ Lorsqu'un [client](https://github.com/rambarde/rambarde/wiki/Clients) est géné
 
 # Les Téméraires
 ## Duelliste
-
+![Logo Duelliste](https://imagizer.imageshack.com/img923/552/TnHEcR.png)
 ### Statistiques de base
 
 * Endurance 70
@@ -186,7 +186,7 @@ Lorsqu'un [client](https://github.com/rambarde/rambarde/wiki/Clients) est géné
 </table>
 
 ## Roublard
-
+![Logo Roublard](https://imagizer.imageshack.com/img921/5061/KYJp8N.png)
 ### Statistiques de base
 
 * Endurance 60
@@ -247,7 +247,7 @@ Lorsqu'un [client](https://github.com/rambarde/rambarde/wiki/Clients) est géné
 
 # Les Mages
 ## Astromancien
-
+![Logo Astromancien](https://imagizer.imageshack.com/img922/6181/0ZVVar.png)
 ### Statistiques de base
 
 * Endurance 60
@@ -307,7 +307,7 @@ Lorsqu'un [client](https://github.com/rambarde/rambarde/wiki/Clients) est géné
 </table>
 
 ## Élémentaliste
-
+![Logo Elementaliste](https://imagizer.imageshack.com/img924/8224/CnBz1A.png)
 ### Statistiques de base
 
 * Endurance 55
