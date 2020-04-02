@@ -25,13 +25,11 @@ Pour le Haut Bois :
 * Un combat : +100
 * Deux combats : +200
 * Trois combats : +300
-* Quatre combats : +400
 
 Pour le Tombour : 
 * Un combat : +200
 * Deux combats : +300
 * Trois combats : +500
-* Quatre combats : +600
 
 ### Pourboire
 Les clients peuvent arriver avec une envie particulière. Si cette envie est accomplie pendant l'expédition, celui-ci paye un pourboire en plus du prix initial de l'expédition, dont la valeur dépend du parcours et de son niveau : 
@@ -54,7 +52,7 @@ En résumé, pour calculer la récompense de chaque client :
 ( ( (récompense de base + embranchements) / progression si épuisé) + envie) / échec
 
 * Récompense de base : dépend du parcours et du niveau de l'expédition
-* Embranchements : bonus ou malus pour chaque chemin alternatif facile ou difficile, dépend du parcours et de la longueur du chemin
+* Embranchements : bonus pour chaque chemin alternatif, dépend du parcours et de la longueur du chemin
 * Progression si épuisé : si le client est épuisé au cours de l'expédition, diminution de son paiement en fonction du nombre de combats auquel il a participé
 * Envie : si le client avait une envie et qu'elle a été respecté, bonus à son paiement, dépend du parcours et du niveau de l'expédition
 * Échec : si l'expédition se solde par un échec, les paiements de tous les clients sont divisés par deux
