@@ -17,6 +17,22 @@ Si un client s'épuise au cours de l'expédition, il ne donne qu'une partie de c
 
 Si l'expédition est un échec, chaque client ne donnera que la moitié de son paiement.
 
+### Chemins alternatifs
+
+Si le joueur prend un ou plusieurs chemins alternatifs (plus faciles ou difficiles) au cours de l'expédition, le paiement de base de chaque client est modifié en fonction du parcours et du nombre de combats compris dans le chemin (noté chemin difficile / chemin facile) : 
+
+Pour le Haut Bois : 
+* Un combat : +100 / -80
+* Deux combats : +200 / -150
+* Trois combats : +300 / -220
+* Quatre combats : +400 / -300
+
+Pour le Tombour : 
+* Un combat : +200 / -150
+* Deux combats : +300 / -250
+* Trois combats : +500 / -400
+* Quatre combats : +600 / -500
+
 ### Pourboire
 Les clients peuvent arriver avec une envie particulière. Si cette envie est accomplie pendant l'expédition, celui-ci paye un pourboire en plus du prix initial de l'expédition, dont la valeur dépend du parcours et de son niveau : 
 * Haut Bois (niveau 1) : 300 or
@@ -30,6 +46,18 @@ Si l'expédition est un échec et qu'une envie est respectée, le joueur ne reç
 Certains [évènements aléatoires](https://github.com/rambarde/rambarde/wiki/%C3%89v%C3%A8nements-al%C3%A9atoires) apportent une récompense supplémentaire à la fin de l'expédition, indépendamment de la progression de chaque client, ou de la réussite ou non de l'expédition.
 
 On différencie récompenses immédiates et paiements supplémentaires. Dans le premier cas, certains évènements (comme "Le marchand ambulant") provoquent un gain ou une perte d'or qui s'applique immédiatement (sur les réserves d'or de la Guilde). Ce gain ou cette perte est notée dans l'écran de récompenses en fin d'expédition. Dans le deuxième cas, certains évènements (comme "Les brigands malveillants") augmentent ou réduisent la somme d'or qu'un ou plusieurs clients donneront à la fin de l'expédition. Ce bonus ou ce malus ne s'applique qu'après le calcul de la récompense "de base" (après division en cas d'épuisement ou d'échec). Un client donne toujours au minimum 0 or.
+
+### Ordre de calcul
+
+En résumé, pour calculer la récompense de chaque client : 
+
+( ( (récompense de base + embranchements) / progression si épuisé) + envie) / échec
+
+* Récompense de base : dépend du parcours et du niveau de l'expédition
+* Embranchements : bonus ou malus pour chaque chemin alternatif facile ou difficile, dépend du parcours et de la longueur du chemin
+* Progression si épuisé : si le client est épuisé au cours de l'expédition, diminution de son paiement en fonction du nombre de combats auquel il a participé
+* Envie : si le client avait une envie et qu'elle a été respecté, bonus à son paiement, dépend du parcours et du niveau de l'expédition
+* Échec : si l'expédition se solde par un échec, les paiements de tous les clients sont divisés par deux
 
 ## Utilisation
 
