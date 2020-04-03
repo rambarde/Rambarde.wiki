@@ -49,7 +49,7 @@ On différencie récompenses immédiates et paiements supplémentaires. Dans le 
 
 En résumé, pour calculer la récompense de chaque client : 
 
-( ( (récompense de base + embranchements) / progression si épuisé) + envie) / échec
+( ( (récompense de base + embranchements) * progression si épuisé) + envie) / échec
 
 * Récompense de base : dépend du parcours et du niveau de l'expédition
 * Embranchements : bonus pour chaque chemin alternatif, dépend du parcours et de la longueur du chemin
