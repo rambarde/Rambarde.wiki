@@ -49,13 +49,14 @@ On différencie récompenses immédiates et paiements supplémentaires. Dans le 
 
 En résumé, pour calculer la récompense de chaque client : 
 
-( ( (récompense de base + embranchements) * progression si épuisé) + envie) / échec
+( ( ( (récompense de base + embranchements) * progression si épuisé) + envie) / échec) + évènements
 
 * Récompense de base : dépend du parcours et du niveau de l'expédition
 * Embranchements : bonus pour chaque chemin alternatif, dépend du parcours et de la longueur du chemin
 * Progression si épuisé : si le client est épuisé au cours de l'expédition, diminution de son paiement en fonction du nombre de combats auquel il a participé
 * Envie : si le client avait une envie et qu'elle a été respecté, bonus à son paiement, dépend du parcours et du niveau de l'expédition
 * Échec : si l'expédition se solde par un échec, les paiements de tous les clients sont divisés par deux
+* Évènements : si le joueur a été confronté à un ou plusieurs évènements aléatoires augmentant ou réduisant le paiement d'un ou plusieurs clients (un paiement ne peut jamais descendre en dessous de zéro)
 
 ## Utilisation
 
