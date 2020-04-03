@@ -11,7 +11,7 @@ Chaque [client](https://github.com/rambarde/rambarde/wiki/Clients) récompense [
 * Haut Bois (niveau 1) : 400 par client
 * Haut Bois (niveau 2) : 600 par client
 * Tombour (niveau 1) : 700 par client
-* Tombour (niveau 2) : 1000 par client
+* Tombour (niveau 2) : 1050 par client
 
 Si un client s'épuise au cours de l'expédition, il ne donne qu'une partie de cette somme, proportionnellement à son propre avancement : récompense * (combat au cours duquel il s'épuise / nb de combats total). Par exemple, un client qui épuise au cours du 3e combat lors d'une expédition du Haut Bois niveau 1 qui en comporte 4, donnera 400*(3/4) = 300 or.
 
