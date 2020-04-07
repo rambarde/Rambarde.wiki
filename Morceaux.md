@@ -175,7 +175,7 @@ Théodore peut emporter avec lui quatre morceaux innés, quelque soit leur Tier.
             <td>Transe</td>
         </tr>
         <tr>
-            <td>Accords fortifiants</td>
+            <td>Envolée fortifiante</td>
             <td><b>1</b></td>
             <td>Protection ⮝⮝ ; un client</td>
             <td>--------</td>
@@ -191,7 +191,7 @@ Théodore peut emporter avec lui quatre morceaux innés, quelque soit leur Tier.
             <td>Transe</td>
         </tr>
         <tr>
-            <td>Envolée fortifiante</td>
+            <td>Accords fortifiants</td>
             <td><b>2</b></td>
             <td>Protection ⮝⮝ ; tous les clients</td>
             <td>--------</td>
