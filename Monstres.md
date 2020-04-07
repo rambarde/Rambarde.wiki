@@ -331,7 +331,7 @@ Faux monstre : Prop de rocher avec des faux yeux googly eyes. Les attaques sont 
 Faux monstre : Quelqu'un dans une prop d’arbre en carton.
 
 
-# Monstres du Tombour
+# Monstres de La Ballade Nocturne
 
 ## Squelette
 
