@@ -17,7 +17,31 @@ Idées supplémentaires (qui ne seront pas dans la vertical slice) :
 * Plage à l’aube avec le jour qui se lève (couleurs chaudes orangées)
 * Zone de neige puis ruines glaciales (couleurs froides bleutées)
 
-##  Textes d'expéditions (présents dans le [menu expéditions de La Guilde™](https://github.com/rambarde/rambarde/wiki/La-Guilde%E2%84%A2#%EF%B8%8F-menu-exp%C3%A9ditions)
+## Embranchements possibles (pré-visualisables dans le [menu expéditions de La Guilde™](https://github.com/rambarde/rambarde/wiki/La-Guilde%E2%84%A2#%EF%B8%8F-menu-exp%C3%A9ditions))
+### Expédition de niveau 1 (4 combats)
+![Embranchement 1-1](http://imageshack.com/a/img921/6614/yChm2Y.png)
+
+![Embranchement 1-2](http://imageshack.com/a/img924/9048/cfuNPF.png)
+
+![Embranchement 1-3](http://imageshack.com/a/img923/1598/Furcxz.png)
+
+![Embranchement 1-4](http://imageshack.com/a/img924/7563/I7hCbX.png)
+
+### Expédition de niveau 2 (6 combats)
+![Embranchement 2-1](http://imageshack.com/a/img923/9274/7zAhQv.png)
+
+![Embranchement 2-2](http://imageshack.com/a/img921/3903/coLpeY.png)
+
+![Embranchement 2-3](http://imageshack.com/a/img924/4341/padlhP.png)
+
+![Embranchement 2-4](http://imageshack.com/a/img921/7798/slx1s5.png)
+
+![Embranchement 2-5](http://imageshack.com/a/img923/9011/YkVG8h.png)
+
+![Embranchement 2-6](http://imageshack.com/a/img921/7163/rVrDjF.png)
+
+
+##  Textes d'expéditions (présents dans le menu expéditions de La Guilde™)
 
 Chaque expédition possible a un texte aléatoire parmi ceux-ci : 
 
