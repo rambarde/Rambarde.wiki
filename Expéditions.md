@@ -123,7 +123,7 @@ Au dernier combat, on a :
 
 ***
 
-### Dans le Tombour
+### Dans la Ballade Nocturne
 **Si l'expédition est de niveau 1 :** <br>
 A chaque combat (sauf le dernier combat), on a :
 * 40% chances de tomber sur un combat facile
@@ -143,7 +143,7 @@ Au dernier combat, on a :
 * 100% chances de tomber sur un combat BOSS
 
 
-### Combats faciles (le Tombour)
+### Combats faciles (La Ballade Nocturne)
 * 3 squelettes
 * 2 squelettes enrhumés
 * 2 âmes en peine
@@ -151,7 +151,7 @@ Au dernier combat, on a :
 * 1 âme en peine + 2 squelettes
 * 2 squelettes + 1 squelette enrhumé
 
-### Combats normaux (le Tombour)
+### Combats normaux (La Ballade Nocturne)
 * 2 squelettes énervés
 * 1 squelette énervé + 2 squelettes
 * 3 âmes en peine
@@ -163,7 +163,7 @@ Au dernier combat, on a :
 * 1 squelette énervé + 1 squelette + 1 feu follet
 * 1 squelette énervé + 1 squelette enrhumé + 1 squelette
 
-### Combats difficiles (le Tombour)
+### Combats difficiles (La Ballade Nocturne)
 * 1 squelette énervé + 1 âme en peine + 1 squelette enrhumé
 * 1 squelette énervé + 1 fantôme + 1 feu follet
 * 2 squelettes énervés + 1 fantôme
@@ -171,7 +171,7 @@ Au dernier combat, on a :
 * 3 squelettes enrhumés
 * 3 feux follets
 
-### Combats BOSS (le Tombour)
+### Combats BOSS (La Ballade Nocturne)
 * Le Brasier + 2 feux follets
 * Le Brasier + 2 squelettes énervés
 * Le Brasier + 1 âme en peine + 1 fantôme
