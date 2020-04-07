@@ -21,8 +21,8 @@ La progression du joueur du début à la fin de la slice est la suivante :
 * Premier lancement du jeu, le Haut Bois est le seul [parcours](https://github.com/rambarde/rambarde/wiki/Parcours) déverrouillé et propose une seule expédition scriptée de "niveau 0" (tutoriel).
 * Le joueur est invité (obligé) à améliorer le Haut Bois au niveau 1. À partir d'ici, deux expéditions de niveau 1 lui seront proposées.
 * Lorsqu'il aura assez d'or, le joueur pourra améliorer le Haut Bois au niveau 2, qui propose maintenant trois expéditions de niveau 1 ou 2.
-* Compléter sa première expédition de niveau 2 dans le Haut Bois déverrouille le Tombour, au niveau 1.
-* Le joueur économise jusqu'à améliorer le Tombour au niveau 2.
-* Compléter sa première expédition de niveau 2 dans le Tombour marque l'entrée dans le endgame.
+* Compléter sa première expédition de niveau 2 dans le Haut Bois déverrouille la Ballade Nocturne, au niveau 1.
+* Le joueur économise jusqu'à améliorer la Ballade Nocturne au niveau 2.
+* Compléter sa première expédition de niveau 2 dans la Ballade Nocturne marque l'entrée dans le endgame.
 
 [Flowchart walkthrough](https://www.draw.io/#G1aol2jIGGFEJwkyIUcq2Xs1QCFXLNQvel)
