@@ -7,12 +7,25 @@ Lors des expéditions, les clients et le joueur devront faire face à des [comba
 
 ## Déroulement
 
-Les expéditions sont une suite de [combats](https://github.com/rambarde/rambarde/wiki/Combat). Remporter un combat permet au joueur de progresser dans l'expédition. Il se déplace sur la carte jusqu'au combat suivant. De temps à autre, plusieurs routes seront proposées au joueur, celui-ci devra alors en choisir une avant de passer au combat suivant. Parmi les routes proposées, une seule se conforme aux règles normales, les autres sont toutes soumises à des règles spéciales. Cela peut signifier : 
-* L’application de statuts sur une partie ou l’ensemble des combattants (_Poison_ / _Déstabilisé_ / _Régénération_ etc …).
-* L’application de modifications de stats plus directes telles que des dégâts périodiques, une réduction de stats max … En gros, des influences directes sur le système de combat.
-* L’arrivée de renforts sous certaines conditions (trop de temps à passé, tous les ennemis doivent être vaincus simultanément …).
-* Une restriction du nombre de tours pour considérer le combat une victoire.
-* De manière générale, des combats plus difficiles (ennemis plus puissants / nombreux).
+Les expéditions sont une suite de [combats](https://github.com/rambarde/rambarde/wiki/Combat). Remporter un combat permet au joueur de progresser dans l'expédition. Il se déplace sur la carte jusqu'au combat suivant. 
+
+De temps à autre, deux routes seront proposées au joueur, celui-ci devra alors en choisir une avant de passer au combat suivant. Parmi les routes proposées, une seule se conforme aux règles normales, l'autre sera soumise à une règle spéciale parmi : 
+### Haut-Bois
+* **Marais nauséabond :** Tous les membres de votre équipe commencent le combat avec _Poison P_.
+* **Totem monstrueux :** Tous les ennemis commencent le combat avec _Implacable 1_.
+* **Réserve naturelle des rapaces :** Au début de chaque tour, un membre de votre équipe aléatoire subit 10 dégâts.
+* **Route boueuse :** Tous les membres de votre équipe commencent le combat avec _Traînard P_.
+* **Champignons entêtants :** Tout le monde commence le combat avec _Confus P_.
+* **Allergie saisonnière :** Un membre de votre équipe commence le combat avec _Imprévisible P_.
+* **Brume sournoise :** Au début de chaque tour, un monstre aléatoire reçoit _Invisible 1_.
+### Ballade nocturne
+* **Âmes vengeresses :** Tous les ennemis commencent le combat avec _Grâce 3_. 
+* **Fête des morts :** Un Squelette arrive tous les 4 tours tant qu’il reste un ennemi sur le terrain.
+* **Coup du sort :** Tous les membres de votre équipe commencent le combat avec _Inapte 1_.
+* **Dépouille de nécromancien :** Un membre de votre équipe commence le combat avec _Maudit P_.
+* **Diplomatie d’outre-tombe :** Chaque fois qu’un Squelette énervé est vaincu, il est remplacé par un Squelette.
+* **Mémorial militaire :** Un ennemi commence le combat avec _Riposte P_.
+* **Compte à rebours final :** Tous les membres de votre équipe commencent le combat avec _Condamné 10_.
 
 Le joueur aura connaissance à l'avance de la difficulté relative des différents chemins qui lui sont proposés. **Prendre les chemins plus difficiles augmente la récompense reçue en fin d'expédition**. Il est impossible de passer d’un embranchement à l’autre une fois le groupe engagé dans l’un d’eux.
 
