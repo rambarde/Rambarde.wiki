@@ -10,8 +10,8 @@ L'or est la ressource principale du jeu.
 Chaque [client](https://github.com/rambarde/rambarde/wiki/Clients) récompense [Théodore](https://github.com/rambarde/rambarde/wiki/Th%C3%A9odore) à la fin d'une [expédition](https://github.com/rambarde/rambarde/wiki/Exp%C3%A9ditions) en fonction de leur réussite, du [parcours](https://github.com/rambarde/rambarde/wiki/Parcours) et de son niveau. Les récompenses pour chaque client qui n'est pas épuisé lorsque l'expédition est réussie sont : 
 * Haut Bois (niveau 1) : 400 par client
 * Haut Bois (niveau 2) : 600 par client
-* Tombour (niveau 1) : 700 par client
-* Tombour (niveau 2) : 1050 par client
+* La Ballade Nocturne (niveau 1) : 700 par client
+* La Ballade Nocturne (niveau 2) : 1050 par client
 
 Si un client s'épuise au cours de l'expédition, il ne donne qu'une partie de cette somme, proportionnellement à son propre avancement : récompense * (combat au cours duquel il s'épuise / nb de combats total). Par exemple, un client qui épuise au cours du 3e combat lors d'une expédition du Haut Bois niveau 1 qui en comporte 4, donnera 400*(3/4) = 300 or.
 
@@ -26,7 +26,7 @@ Pour le Haut Bois :
 * Deux combats : +200
 * Trois combats : +300
 
-Pour le Tombour : 
+Pour La Ballade Nocturne : 
 * Un combat : +200
 * Deux combats : +300
 * Trois combats : +500
@@ -35,8 +35,8 @@ Pour le Tombour :
 Les clients peuvent arriver avec une envie particulière. Si cette envie est accomplie pendant l'expédition, celui-ci paye un pourboire en plus du prix initial de l'expédition, dont la valeur dépend du parcours et de son niveau : 
 * Haut Bois (niveau 1) : 300 or
 * Haut Bois (niveau 2) : 450 or
-* Tombour (niveau 1) : 550 or
-* Tombour (niveau 2) : 700 or
+* La Ballade Nocturne (niveau 1) : 550 or
+* La Ballade Nocturne (niveau 2) : 700 or
 
 Si l'expédition est un échec et qu'une envie est respectée, le joueur ne reçoit que la moitié de la récompense.
 
@@ -72,7 +72,7 @@ Chaque arme et armure ne peut être achetée que trois fois au maximum. Chaque i
 ### Amélioration des parcours
 Chaque parcours peut être [amélioré](https://github.com/rambarde/rambarde/wiki/Exp%C3%A9ditions#am%C3%A9lioration-des-parcours) au niveau 2 : 
 * Haut Bois niveau 2 : 2000 or
-* Tombour niveau 2 : 6000 or
+* La Ballade Nocturne niveau 2 : 6000 or
 
 
 ## Phase de "tutoriel"
