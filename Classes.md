@@ -5,7 +5,7 @@ Lorsqu'un [client](https://github.com/rambarde/rambarde/wiki/Clients) est géné
 
 # Les Stratèges
 ## Paladin
-
+![Logo Paladin](https://imagizer.imageshack.com/img921/2639/08z8X9.png)
 ### Statistiques de base
 
 * Endurance 90
@@ -65,7 +65,7 @@ Lorsqu'un [client](https://github.com/rambarde/rambarde/wiki/Clients) est géné
 </table>
 
 ## Capitaine
-
+![Logo Capitaine](https://imagizer.imageshack.com/img924/1896/TZs0Bd.png)
 ### Statistiques de base
 
 * Endurance 95
