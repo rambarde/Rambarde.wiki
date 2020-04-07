@@ -11,7 +11,7 @@ Les armures ont une influence sur les [statistiques](https://github.com/rambarde
 Les armes ont des "tiers", qu'on peut représenter in game par exemple par des étoiles ou par des couleurs de loot. Les tiers définissent quand est-ce qu'ils apparaissent dans la boutique : 
 * T0 = équipement de base, pas besoin d'acheter, automatiquement équipé à tous les clients
 * T1 = disponible dès le début, peu cher
-* T2 = débloqué en même temps que le Tombour, plus cher
+* T2 = débloqué en même temps que La Ballade Nocturne, plus cher
 * T3 = débloqué en endgame, très cher
 
 ## Liste complète des armures (sans les passifs)
