@@ -44,7 +44,7 @@ Les brigands ne font pas le poids contre vous. <br>
 Le dernier voleur ramasse tant bien que mal son arme avant se prendre la fuite. <br>
 Tout le monde se sent fier de cette réussite inespérée.
 
-**Tous les membres de l’équipe reçoivent _Implacable_.**</td>
+**Tous les membres de l’équipe reçoivent _Implacable_ pour 1 tour.**</td>
             <td>
 
 Vous prenez le bras de la personne prête à se battre et la tirez en arrière, laissant celle apeurée donner sa bourse aux brigands. <br>
@@ -61,7 +61,7 @@ Votre groupe manque de force de frappe. <br>
 Vous êtes tous rapidement mis à terre par les brigands. <br>
 Ceux-ci dérobent la bourse de l’un d’entre vous et s’enfuient en courant et en ricanant.
 
-**Tous les membres de l’équipe perdent 10% de leur END et l’un des membres paiera 150 or en moins à la fin de l'expédition.**
+**Tous les membres de l’équipe perdent 10% de leur Endurance max et l’un des membres paiera 150 or en moins à la fin de l'expédition.**
 </td>
             <td>-</td>
         </tr>
@@ -98,7 +98,7 @@ Vous êtes inspiré. <br>
 Les abeilles se calment instantanément à l’écoute de votre douce musique. <br>
 Tout le monde en profite pour prendre une léchée de miel dans la ruche.
 
-**Tous les membres de l’équipe récupèrent 20% de leur END.**
+**Tous les membres de l’équipe récupèrent 20% de leur Endurance max.**
 </td>
             <td>
 
@@ -115,7 +115,7 @@ Vous encaissez toutes les piqûres des abeilles enragées. Vous vous en sortez, 
 Vous n’êtes pas inspiré. <br>
 Votre musique ne fait qu’aggraver l’état déjà inquiétant des abeilles, qui se mettent à piquer violemment tout le monde.
 
-**Tous les membres de l’équipe perdent 10% de leur END et reçoivent _Poison 2_.**
+**Tous les membres de l’équipe perdent 10% de leur Endurance max et reçoivent _Poison_ pour 2 tours.**
 </td>
             <td>-</td>
         </tr>
@@ -153,7 +153,7 @@ Vous remarquez que le regard des membres de votre groupe se porte sur la bourse 
 Un des membres de votre groupe est capable de soigner l’homme. <br>
 Il se penche sur le blessé et ferme les yeux. La douleur quitte le visage de l’homme, qui se relève et vous remercie chaudement. Vous reprenez votre route, sentant les effets du soin se propager à toute l’équipe.
 
-**Tous les membres de l’équipe reçoivent _Régénération 3_.**
+**Tous les membres de l’équipe reçoivent _Régénération_ pour 3 tours.**
 
 </td>
             <td>
@@ -177,7 +177,7 @@ Aucun membre de votre groupe n’est capable de soigner l’homme. <br>
 L’un d’entre eux se penche tout de même sur lui pour essayer de soigner la blessure, mais ne fait qu’empirer la situation. L’homme se tord de douleur et vous décidez de l’abandonner à son sort. <br>
 Les regards de jugement pèsent lourd sur la personne s’étant ridiculisée.
 
-**Un membre de l’équipe reçoit  _Inapte 1_.**
+**Un membre de l’équipe reçoit _Inapte_ pour 1 tour.**
 </td>
             <td>
 
@@ -186,7 +186,7 @@ Les regards de jugement pèsent lourd sur la personne s’étant ridiculisée.
 Aucun membre de votre groupe n’est Roublard. <br> 
 Maladroitement, l’un d’entre eux tente de porter sa main à la sacoche de l’homme. Celui-ci s’en rend compte et commence à se débattre, donnant des coups de poing et de pied à tout va. Votre troupe est obligée de s’éloigner de lui, après avoir encaissé quelques chocs.
 
-**Tous les membres de l’équipe perdent 10% de leur END.**
+**Tous les membres de l’équipe perdent 10% de leur Endurance max.**
 </td>
         </tr>
 </table>
@@ -222,7 +222,7 @@ Conseiller à votre équipe de contourner l’obstacle en passant par les fourr�
 Un des membres de votre groupe est Elémentaliste. <br>
 Sans vraiment maîtriser ses gestes, il crée une boule de feu et la propulse en direction de l’arbre, qui explose instantanément en mille morceaux. Radical, mais efficace.
 
-**L'Élémentaliste reçoit _Implacable_.**
+**L'Élémentaliste reçoit _Implacable_ pour 1 tour.**
 </td>
             <td>
 
@@ -230,7 +230,7 @@ L’équipe tente de progresser tant bien que mal à l’extérieur du chemin. <
 Tout le monde se marche dessus, des cris s’élevant lorsqu’une ronce effleure une jambe, qu’une brindille griffe un bout de peau ou qu’une branche frappe un visage.
 
 
-**Tous les membres de l’équipe perdent 10% de leur END.**
+**Tous les membres de l’équipe perdent 10% de leur Endurance max.**
 </td></tr>
         <tr>
             <td>
@@ -241,7 +241,7 @@ Tout le monde se marche dessus, des cris s’élevant lorsqu’une ronce effleur
 Aucun membre de votre groupe n’est Elémentaliste. <br>
 Les coups portés à l’arbre sont très peu efficaces. L’opération prend une heure et tout le monde finit dans un état de fatigue non négligeable. 
 
-**Tous les membres de l’équipe perdent 10% de leur END et reçoivent _Traînard 1_.**
+**Tous les membres de l’équipe perdent 10% de leur Endurance max et reçoivent _Traînard_ pour 1 tour.**
 </td>
             <td>-</td>
         </tr>
@@ -272,14 +272,14 @@ Quelqu'un exprime sa volonté de faire une pause pour récupérer un peu d’én
 Le groupe passe plusieurs minutes à se reposer et retrouve ses forces au prix d’un petit retard et d’une certaine léthargie. <br>
 Finalement, tout le monde se remet gaiement en route.
 
-**Tous les membres de l’équipe récupèrent 10% de leur END et reçoivent _Traînard 2_.**
+**Tous les membres de l’équipe récupèrent 10% de leur Endurance max et reçoivent _Traînard_ pour 2 tours.**
 </td>
             <td>
 
 Malgré leurs protestations, les membres de votre troupe vous écoutent et vous poursuivez votre chemin. <br>
 Leur santé physique en prend un coup, mais la frustration les rend plus combatifs.
 
-**Tous les membres de l’équipe perdent 10% de leur END et reçoivent _Riposte 1_.**
+**Tous les membres de l’équipe perdent 10% de leur Endurance max et reçoivent _Riposte_ pour 1 tour.**
 </td></tr>
 </table>
 
@@ -311,14 +311,14 @@ Vous êtes étonné de voir votre équipe se ruer sur lui pour le détrousser.
 Vous vous interposez et empêchez vos brutes de maltraiter votre comédien. Vous leur expliquez qu’ils n’ont pas tous les droits dans une expédition à la Guilde™. <br>
 L’un des membres du groupe est déçu. Un autre, très envieux des biens du marchand, se résigne à faire ses emplettes.
 
-**Un membre de l’équipe reçoit _Imprévisible 3_ et vous obtenez 200 or.**
+**Un membre de l’équipe reçoit _Imprévisible_ pour 3 tours et vous obtenez 200 or.**
 </td>
             <td>
 
 Vos brutes sont fières d’avoir obtenu un grand butin. Vous les regardez, dépité, se partageant la maigre sacoche de votre comédien. <br>
 Ruel mettra un peu de temps à s’en remettre.
 
-**Tous les membres de l’équipe reçoivent _Exalté 1_ et vous perdez 200 or.**
+**Tous les membres de l’équipe reçoivent _Exalté_ pour 1 tour et vous perdez 200 or.**
 </td></tr>
 </table>
 
@@ -366,7 +366,7 @@ Un membre de votre équipe donne la réponse et le lutin vous jette un regard am
 Vous faites un signe de la main à votre collègue pour qu’il vous laisse passer. <br>
 Patrice s’écarte, non sans un sourire. Votre groupe se demande quand même s’il s’agissait de la bonne réponse.
 
-**Tous les membres de l’équipe reçoivent _Confus 2_ et votre jauge d’Inspiration augmente d’un niveau.**
+**Tous les membres de l’équipe reçoivent _Confus_ pour 2 tours et votre jauge d’Inspiration monte d’un niveau.**
 </td></tr>
 </table>
 
@@ -402,14 +402,14 @@ Proposer à votre équipe de saccager le repère.
 Il reste peu d’endurance aux membres de votre groupe. <br>
 Ceux-ci, soucieux de leur santé, décident d’être prudents quant au choix des potions qu’ils ingèrent. Ils finissent par trouver la potion de soin et la boivent goulûment.
 
-**Tous les membres de l’équipe reçoivent _Régénération 4_.**
+**Tous les membres de l’équipe reçoivent _Régénération_ pour 4 tours.**
 </td>
             <td>
 
 Votre petit cortège prend un malin plaisir à endommage le repère, tous les membres persuadés d’effectuer un acte héroïque. Saboter le plan d’une sorcière démoniaque, quelle audace ! <br>
 Vous ne leur dites pas que le budget de la Guilde™ n’est pas suffisant pour engager unratisse telle actrice. 
 
-**Tous les membres de l’équipe reçoivent _Exalté 1_.**
+**Tous les membres de l’équipe reçoivent _Exalté_ pour 1 tour.**
 </td></tr>
         <tr>
             <td>
@@ -420,7 +420,7 @@ Vous ne leur dites pas que le budget de la Guilde™ n’est pas suffisant pour 
 Il reste beaucoup d’endurance aux membres de votre groupe. <br>
 Ils sont très confiants quant à leur capacité à supporter l’effet des potions. Trop confiants. Après l’ingestion de la septième potion, leur ventre commence à faire des bruits étranges. Ce n’était sans doute pas une bonne idée.
 
-**Tous les membres de l’équipe reçoivent _Poison 3_.**
+**Tous les membres de l’équipe reçoivent _Poison_ pour 3 tours.**
 </td>
             <td>-</td>
         </tr>
@@ -458,14 +458,14 @@ Vous possédez un tambour. <br>
 A la grande surprise de votre troupe, vous commencez à taper dessus frénétiquement. Patrice a l’air de vous avoir entendu. Il se jette dans le tas de feuilles qu’il venait de ratisser. <br>
 Votre cortège passe à côté sans rien suspecter. Vous êtes satisfait de votre capacité d’adaptation.
 
-**Votre jauge d’Inspiration augmente d’un niveau.**
+**Votre jauge d’Inspiration monte d’un niveau.**
 </td>
             <td>
 
 De peur que votre troupe ne découvre la supercherie, vous poussez tout le monde à prendre un chemin dérobé dans les bois. Cela provoque des protestations, mais le calme finit par revenir. <br>
 Votre petite escapade champêtre vous aura coûté du temps et de l’énergie. Vous retiendrez ça sur la paye de Patrice.
 
-**Tous les membres de l’équipe reçoivent _Déstabilisé 2_ et vous obtenez 100 or.**
+**Tous les membres de l’équipe reçoivent _Déstabilisé_ pour 2 tours et vous obtenez 100 or.**
 </td></tr>
         <tr>
             <td>
@@ -518,7 +518,7 @@ Cela ne satisfait pas votre troupe, toujours décidée à affronter le gobelin.
 Un des membres de votre groupe est Stratège. <br>
 Il écoute attentivement le plan du gobelin, organise l’embuscade du campement des Peaux-Vertes et perfectionne le placement des troupes et le choix des points d’entrée. Le plan est infaillible. 
 
-**Au prochain combat contre des Gobelins, ceux-ci recevront tous _Condamné 3_.**
+**Au prochain combat contre des Gobelins, ceux-ci recevront tous _Condamné_ pour 3 tours.**
 
 </td>
             <td>
@@ -540,7 +540,7 @@ Toute votre troupe célèbre cette victoire et reprend la marche. Vous êtes un 
 Aucun membre de votre groupe n’est Stratège. <br>
 Tout le monde écoute attentivement le plan du gobelin, mais personne n’y comprend rien. Les conseils du gobelin sont si flous que chacun les interprète à sa manière, ce qui sème l’incompréhension dans le groupe.
 
-**Au prochain combat contre des Gobelins, tous les membres de l’équipe  recevront _Imprévisible 1_.**
+**Au prochain combat contre des Gobelins, tous les membres de l’équipe recevront _Imprévisible_ pour 1 tour.**
 </td>
             <td>
 
@@ -549,7 +549,7 @@ Tout le monde écoute attentivement le plan du gobelin, mais personne n’y comp
 Aucun membre de votre groupe n’est Duelliste. <br>
 Votre équipe choisit son champion, qui se rue sur le gobelin. Celui-ci, paniqué, a le temps de sortir une lame de sa poche et de le toucher. En quelques secondes, le gobelin est néanmoins vaincu. 
 
-**Un membre de l’équipe perd 10% de son END.**
+**Un membre de l’équipe perd 10% de son Endurance max.**
 </td>
         </tr>
 </table>
@@ -598,7 +598,7 @@ Un sanglier sauvage. <br>
 Celui-ci se rue alors sur les membres de votre groupe, qui commencent à courir dans tous les sens. Il vous effleure et vous perdez aussi votre sang froid. <br>
 Il abandonne sa course au bout d’un moment, vous laissant tous éreintés.
 
-**Votre jauge d’Inspiration descend d’un niveau et tous les membres du groupe reçoivent _Traînard 1_.**
+**Votre jauge d’Inspiration descend d’un niveau et tous les membres de l'équipe reçoivent _Traînard_ pour 1 tour.**
 
 </td>
             <td>-</td>
@@ -610,7 +610,7 @@ Des oiseaux. <br>
 Ceux-ci prennent leur envol en chantant, offrant à tout votre groupe un spectacle fort agréable. <br>
 Vous vous sentez apaisé et votre troupe est égayée.
 
-**Votre jauge d’Inspiration augmente d’un niveau et tous les membres de l’équipe reçoivent _Discipliné 1_.**
+**Votre jauge d’Inspiration monte d’un niveau et tous les membres de l’équipe reçoivent _Discipliné_ pour 1 tour.**
 
 </td>
             <td>-</td>
@@ -651,7 +651,7 @@ C’est sans compter sur la maladresse de l’un des membres de votre groupe qui
 Les Téméraires ne constituent pas une majorité dans votre groupe. <br>
 Vous réprimandez activement votre troupe. Tout le monde vous promet de participer financièrement ou manuellement à la reconstruction du décor. L’ambiance dans le groupe en pâtit. 
 
-**Tous les membres de l’équipe reçoivent _Déstabilisé 2_ et un membre paiera 300 or en plus à la fin de l’expédition.**
+**Tous les membres de l’équipe reçoivent _Déstabilisé_ pour 2 tours et un membre paiera 300 or en plus à la fin de l’expédition.**
 </td></tr>
         <tr>
             <td>-</td>
@@ -721,7 +721,7 @@ Sa chute est inévitable, mais elle est amortie par les herbes hautes. Vous avez
 Vous ne possédez pas de luth. <br>
 L’individu marche immanquablement sur le piège à ours. Autant ne pas vous décrire l’étendue des dégâts.
 
-**Un membre de l’équipe perd 30% de son END.**
+**Un membre de l’équipe perd 30% de son Endurance max.**
 </td>
             <td>
 
@@ -730,7 +730,7 @@ L’individu marche immanquablement sur le piège à ours. Autant ne pas vous d�
 L’individu en question n’était pas faible et ne vacille pas sous votre poids. <br>
 Cela a cependant suffit à déséquilibrer la pauvre âme, qui marche sur le bord du piège à ours. Celui-ci se déclenche dans le vide. Plus de peur que de mal !
 
-**Un membre de l’équipe obtient _Étourdi 1_.**
+**Un membre de l’équipe obtient _Étourdi_ pour 1 tour.**
 </td>
         </tr>
 </table>
@@ -771,13 +771,13 @@ Allumer vous-même le feu.
 Aucun membre de votre groupe n’est Élémentaliste. <br>
 L’allume-feu est utilisé normalement. Tout le monde passe une bonne soirée en dégustant de la viande cuite à la broche. Le ventre plein, vous dormez tous sur vos deux oreilles.
 
-**Tous les membres de l’équipe récupèrent 20% de leur END.**
+**Tous les membres de l’équipe récupèrent 20% de leur Endurance max.**
 </td>
             <td>
 
 Tout le monde passe une bonne soirée en dégustant de la viande cuite à la broche. Le ventre plein, vous dormez tous sur vos deux oreilles.
 
-**Tous les membres de l’équipe récupèrent 10% de leur END.**
+**Tous les membres de l’équipe récupèrent 10% de leur Endurance max.**
 </td></tr>
         <tr>
             <td>
@@ -789,7 +789,7 @@ Un membre de votre groupe est Élémentaliste. <br>
 Il saisit l’allume-feu et l’utilise pour amplifier ses capacités. Evidemment, la situation dérape. <br>
 Une énorme boule incandescente s’échappe de l’allume-feu, blessant tous les membres de l’équipe. Bonne nuit tout le monde !
 
-**Tous les membres de l’équipe perdent 10% de leur END.**
+**Tous les membres de l’équipe perdent 10% de leur Endurance max.**
 </td>
             <td>-</td>
         </tr>
@@ -831,7 +831,7 @@ Vous remarquez que le regard des membres de votre groupe se porte sur la bourse 
 Un des membres de votre groupe est capable de soigner l’homme. <br>
 Il se penche sur le blessé et ferme les yeux. La douleur quitte le visage de l’homme, qui se relève et vous remercie chaudement. Vous reprenez votre route, sentant les effets du soin se propager à toute l’équipe.
 
-**Tous les membres de l’équipe reçoivent _Régénération 3_.**
+**Tous les membres de l’équipe reçoivent _Régénération_ pour 3 tours.**
 
 </td>
             <td>
@@ -855,7 +855,7 @@ Aucun membre de votre groupe n’est capable de soigner l’homme. <br>
 L’un d’entre eux se penche tout de même sur lui pour essayer de soigner la blessure, mais ne fait qu’empirer la situation. L’homme se tord de douleur et vous décidez de l’abandonner à son sort. <br>
 Les regards de jugement pèsent lourd sur la personne s’étant ridiculisée.
 
-**Un membre de l’équipe reçoit  _Inapte 1_.**
+**Un membre de l’équipe reçoit _Inapte_ pour 1 tour.**
 </td>
             <td>
 
@@ -864,7 +864,7 @@ Les regards de jugement pèsent lourd sur la personne s’étant ridiculisée.
 Aucun membre de votre groupe n’est Roublard. <br> 
 Maladroitement, l’un d’entre eux tente de porter sa main à la sacoche de l’homme. Celui-ci s’en rend compte et commence à se débattre, donnant des coups de poing et de pied à tout va. Votre troupe est obligée de s’éloigner de lui, après avoir encaissé quelques chocs.
 
-**Tous les membres de l’équipe perdent 10% de leur END.**
+**Tous les membres de l’équipe perdent 10% de leur Endurance max.**
 </td>
         </tr>
 </table>
@@ -910,7 +910,7 @@ L’âme envoûtée disparaît à l'intérieur de la caverne. <br>
 Une créature semble l'attaquer aussitôt et vous la voyez s’extirper avant que les blessures ne deviennent trop sérieuses. <br>
 La douleur est vive, mais rien de très grave.
 
-**Un membre de l’équipe perd 20% de son END.**
+**Un membre de l’équipe perd 20% de son Endurance max.**
 </td></tr>
         <tr>
             <td>
@@ -923,7 +923,7 @@ Vos chants guérisseurs semblent inefficaces face à la force de l’enchantemen
 L’âme envoûtée disparaît entièrement dans la caverne et pousse immédiatement un cri strident, avant de s’en échapper, paniquée. Une créature semble l'avoir attaquée. <br>
 Les blessures sont peu profondes mais le traumatisme est bien réel. Vous conduisez immédiatement la compagnie le plus loin possible de cette falaise.
 
-**Un membre de l’équipe perd 10% de son END et reçoit _Maudit_ pour le reste de l’expédition.**
+**Un membre de l’équipe perd 10% de son Endurance max et reçoit _Maudit_ pour le reste de l’expédition.**
 </td>
             <td>-</td>
         </tr>
@@ -961,7 +961,7 @@ Aucun membre de votre groupe n’est Paladin. <br>
 Toute l’équipe se lance dans une longue prière au pied de la statue. <br>
 Après un long silence, vous voyez la compagnie se relever, brillant d’une légère lueur rouge. Cette étrange divinité leur a bel et bien accordé sa bénédiction, les renforçant… mais à quel prix ?
 
-**Tous les membres de l’équipe reçoivent ATQ ⮝⮝⮝ et PROT ⮟⮟⮟.**
+**L'Attaque de tous les membres de l’équipe augmente fortement et leur Protection diminue fortement.**
 </td>
             <td>
 
@@ -979,7 +979,7 @@ Un des membres de votre groupe est Paladin. <br>
 “Quelle honte ! Quel genre d’hérétiques accordent leur foi si facilement à une divinité inconnue ?” s’exclame l’individu outré par ses compagnons. <br>
 Décidé à perturber leur prière, il se met à frapper son épée sur son bouclier de manière répétée. Le vacarme qui en résulte résonne dans toute la forêt, empêchant les autres membres de l’équipe de prier en paix et alertant les occupants des bois alentours.
 
-**Au prochain combat, tous les monstres recevront _Précipitation 1_ et _Exalté 1_.**
+**Au prochain combat, tous les monstres recevront _Précipitation_ et _Exalté_ pour 1 tour.**
 </td>
             <td>-</td>
         </tr>
@@ -1134,7 +1134,7 @@ Dire à votre équipe que le mausolée ne fait pas partie du parcours.
 Un des membres de votre groupe est Roublard. <br>
 Les pièges du mausolée sont complètement inefficaces face à la volonté et l’avarice de l’individu qui les évite tous sans souci et revient avec une poignée de pièces. Malgré le maigre butin, la troupe repart le sourire aux lèvres.
 
-**Le membre Roublard de l’équipe reçoit ATQ ⮝⮝ et paiera 300 or en plus à la fin de l’expédition.**
+**Le membre Roublard de l’équipe paiera 300 or en plus à la fin de l’expédition et son Attaque augmente modérément.**
 </td>
             <td>
 
@@ -1151,7 +1151,7 @@ L’enthousiasme seul ne suffit pas et tout le monde n’a pas l’oeil pour dé
 Aucun membre de votre groupe n’est Roublard. <br>
 Malgré toute sa bonne volonté, le courageux individu qui a pénétré dans le caveau tombe dans l’un des rares pièges. Il revient blessé et les mains vides.
 
-**Un membre de l’équipe perd 20% d’END.**
+**Un membre de l’équipe perd 20% de son Endurance max.**
 </td>
             <td>-</td>
         </tr>
@@ -1212,7 +1212,7 @@ Aucun membre de votre groupe n’est Mage. <br>
 L’un d’entre eux se rapproche cependant de l’autel de manière insouciante. Il ne voit qu'au dernier moment là créature gigantesque sortir du lac. Celle-ci le griffe violemment. Il rebrousse instantanément chemin, en se relevant péniblement. <br>
 Ce bâton restera intact un jour de plus.
 
-**Un membre de l’équipe perd 10% de son END et reçoit _Etourdi 2_.**
+**Un membre de l’équipe perd 10% de son Endurance max et reçoit _Etourdi_ pour 2 tours.**
 </td>
             <td>
 
@@ -1222,7 +1222,7 @@ Les membres Roublards constituent une majorité dans votre groupe. <br>
 Vous ordonnez à votre troupe d’ignorer l’autel et de continuer l’expédition, mais cela ne plaît pas aux membres les plus avides du groupe qui se lancent ensemble sur l’autel. Vous n’avez pas le temps de les retenir qu’une créature gigantesque sort du lac et les griffe. Ils rebroussent chemin, en se relevant péniblement. <br>
 Ce bâton restera intact un jour de plus.
 
-**Tous les membres Roublards de l’équipe perdent 10% de leur END.**
+**Tous les membres Roublards de l’équipe perdent 10% de leur Endurance max.**
 </td>
         </tr>
 </table>
@@ -1262,7 +1262,7 @@ Durant la conversation qui s’en suit, un des membres, radieux, pose de nombreu
 L’assaut de votre groupe est une réussite critique. <br>
 Il est rapide et précis. Avant que la machine n’ait le temps de répliquer, un coup remarquablement précis brise la gemme magique en son centre. Le golem s'écroule, inerte. Votre groupe en profite pour fixer certaines parties métalliques à leur armure avant de partir. 
 
-**Tous les membres de l’équipe reçoivent PROT ⮝⮝.**
+**La Protection de tous les membres de l’équipe augmente modérément.**
 </td></tr>
         <tr>
             <td>-</td>
@@ -1273,7 +1273,7 @@ Il est rapide et précis. Avant que la machine n’ait le temps de répliquer, u
 L’assaut de votre groupe n’est pas une réussite critique. <br>
 Votre troupe est trop désorganisée et peine à endommager la solide armure du golem. Le combat est long mais la machine finit par céder. Vous reprenez la route mais les blessures et la fatigue se font sentir.
 
-**Tous les membre de l’équipe perdent 10% d’END.**
+**Tous les membre de l’équipe perdent 10% de leur Endurance max.**
 </td>
         </tr>
 </table>
@@ -1309,14 +1309,14 @@ Avancer avec votre équipe à travers la nuée.
 Vous possédez un tambour. <br>
 Vous jouez un rythme et cela fait partir les rongeurs. Votre groupe est impressionné par votre exploit. Vous reprenez votre route de plus belle. 
 
-**Tous les membres de l’équipe reçoivent CRIT ⮝⮝⮝.**
+**Les chances de Critique de tous les membres de l’équipe augmentent fortement.**
 </td>
             <td>
 
 Votre groupe et vous-même traversez à contre-coeur la marée de rongeurs. Même en se dépêchant, il est impossible d’éviter les dizaines de morsures qui meurtrissent vos jambes. <br>
 Vous parvenez à vous éloigner des rats mais vos blessures, bien que légères, ne sont définitivement pas saines. 
 
-**Tous les membres de l’équipe reçoivent _Poison 3_.**
+**Tous les membres de l’équipe reçoivent _Poison_ pour 3 tours.**
 </td></tr>
         <tr>
             <td>
@@ -1328,7 +1328,7 @@ Vous ne possédez pas de tambour. <br>
 Vous jouez un morceau de tout votre coeur mais les rats ne sont pas un très bon public. <br>
 Vous et votre équipe n’avez d’autre choix que d’attendre. Les rongeurs finissent par partir mais certains membres du groupe se sont assoupis et ont du mal à se réveiller.
 
-**Tous les membres de l’équipe reçoivent _Inapte 1_.**
+**Tous les membres de l’équipe reçoivent _Inapte_ pour 1 tour.**
 </td>
             <td>-</td>
         </tr>
@@ -1366,7 +1366,7 @@ Conseiller à votre équipe d’ignorer les peintures.
 Aucun membre de votre groupe n’est Astromancien. <br>
 Tous abandonnent rapidement l’examen devant leur incapacité à résoudre le mystère des peintures. En tout cas, les qualités artistiques de l’oeuvre ont un peu remonté le moral de la troupe.
 
-**Tous les membres de l’équipe reçoivent CRIT ⮝⮝.**
+**Les chances de Critique de tous les membres de l’équipe augmentent modérément.**
 </td>
             <td>
 
@@ -1384,7 +1384,7 @@ Un des membres de votre groupe est Astromancien. <br>
 Alors que les autres membres abandonnent un à un devant leur incapacité à résoudre le mystère des peintures, il s’entête à chercher une solution. <br>
 Malheureusement, le secret qu'il découvre et les connaissances qu'il en tire le dérangent profondément.
 
-**Un membre Astromancien reçoit ATQ ⮟, CRIT ⮟ et PROT ⮟⮟.**
+**L'Attaque et les chances de Critique d'un membre Astromancien diminuent légèrement et sa Protection diminue modérément.**
 </td>
             <td>-</td>
         </tr>
