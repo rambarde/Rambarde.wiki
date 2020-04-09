@@ -799,7 +799,7 @@ Une énorme boule incandescente s’échappe de l’allume-feu, blessant tous le
 
 ***
 
-## Le Tombour
+## La Ballade Nocturne
 
 **La douleur de l’homme en pleurs**
 
@@ -871,12 +871,12 @@ Maladroitement, l’un d’entre eux tente de porter sa main à la sacoche de l�
 
 ***
 
-**Enfer en fer**
+**La falaise du malaise**
 
-Dans un coin d’une pièce isolée se tient un grand sarcophage de fer, dont l’intérieur est hérissé de pointes en métal ensanglantées. L’un des membres de votre groupe, trop curieux, s'approche de l’instrument de torture puis marque une pause avant de se tourner vers vous, le regard intense. <br>
-“Il m’appelle… Je dois m’offrir à lui…” <br>
-Apparemment sous le charme d’un quelconque esprit, l’individu se glisse à l’intérieur de la vierge de fer.
-
+Vous apercevez l'entrée d'une caverne sur la paroi d'une falaise. <br>
+L’un des membres de votre groupe, trop curieux, s'approche de la cavité lugubre puis marque une pause avant de se tourner vers vous, le regard intense. <br>
+“Elle m’appelle… Je dois m’offrir à elle…” <br>
+Apparemment sous le charme d’un quelconque esprit, l’individu se dirige vers l’intérieur de la grotte.
 
 
 <table>
@@ -906,8 +906,8 @@ Le membre de votre troupe inconscient réalise le besoin d’être vigilant lors
 </td>
             <td>
 
-L’âme envoûtée pénètre à l’intérieur du sarcophage et referme lentement la trappe. <br>
-Aussitôt que le douleur se fait ressentir, vous la voyez s’extirper avant que les blessures ne deviennent trop sérieuses. <br>
+L’âme envoûtée disparaît à l'intérieur de la caverne. <br>
+Une créature semble l'attaquer aussitôt et vous la voyez s’extirper avant que les blessures ne deviennent trop sérieuses. <br>
 La douleur est vive, mais rien de très grave.
 
 **Un membre de l’équipe perd 20% de son END.**
@@ -920,8 +920,8 @@ La douleur est vive, mais rien de très grave.
 
 Vous ne possédez pas de flûte. <br>
 Vos chants guérisseurs semblent inefficaces face à la force de l’enchantement. Ils semblent même le renforcer. <br>
-L’âme envoûtée s’enferme à l’intérieur de l’instrument de torture et pousse immédiatement un cri strident, avant de s’en échapper, paniquée. <br>
-Les blessures sont peu profondes mais le traumatisme est bien réel. Vous conduisez immédiatement la compagnie le plus loin possible de ce sarcophage maudit.
+L’âme envoûtée disparaît entièrement dans la caverne et pousse immédiatement un cri strident, avant de s’en échapper, paniquée. Une créature semble l'avoir attaquée. <br>
+Les blessures sont peu profondes mais le traumatisme est bien réel. Vous conduisez immédiatement la compagnie le plus loin possible de cette falaise.
 
 **Un membre de l’équipe perd 10% de son END et reçoit _Maudit_ pour le reste de l’expédition.**
 </td>
@@ -933,10 +933,9 @@ Les blessures sont peu profondes mais le traumatisme est bien réel. Vous condui
 
 **La statue du Mal déchu**
 
-Vous traversez un petit sanctuaire au milieu duquel se trouve une étrange statue difficilement identifiable. <br>
+Vous découvrez un petit sanctuaire au milieu duquel se trouve un étrange totem en bois difficilement identifiable. <br>
 Dès que votre torche l’illumine, vous réalisez avec effroi que cette statue représente Gora, le Grand Mal, votre ennemi juré. <br>
 Certains membres de votre compagnie, inconscients, semblent enthousiastes à l’idée de lui accorder une prière. Vous ignorez quel genre de bénédiction pourrait leur être accordée...
-
 
 
 <table>
@@ -978,7 +977,7 @@ Vous expliquez aux membres ignorants de votre équipe que cette statue représen
 
 Un des membres de votre groupe est Paladin. <br>
 “Quelle honte ! Quel genre d’hérétiques accordent leur foi si facilement à une divinité inconnue ?” s’exclame l’individu outré par ses compagnons. <br>
-Décidé à perturber leur prière, il se met à frapper son épée sur son bouclier de manière répétée. Le vacarme qui en résulte résonne dans tout l’édifice, empêchant les autres membres de l’équipe de prier en paix et alertant les occupants de la crypte.
+Décidé à perturber leur prière, il se met à frapper son épée sur son bouclier de manière répétée. Le vacarme qui en résulte résonne dans toute la forêt, empêchant les autres membres de l’équipe de prier en paix et alertant les occupants des bois alentours.
 
 **Au prochain combat, tous les monstres recevront _Précipitation 1_ et _Exalté 1_.**
 </td>
@@ -990,11 +989,9 @@ Décidé à perturber leur prière, il se met à frapper son épée sur son bouc
 > ### Attention consignes particulières pour l'événement suivant : toutes les occurrences du mot "Patrice" qui sont en italique doivent avoir [l'effet suivant](https://youtu.be/t090X5L5BV8)
 **Les cierges du concierge**
 
-Vous surprenez _Patrice_ en train d'allumer des bougies partout dans la pièce. Il tient sous son _bras_ un jeune homme qui hurle et se débat de toutes ses forces. <br>
-Il le couche sur le sol, sort une dague de sa poche et lui chuchote à l’oreille : “Ressste tranquille… Tout va bien ssse passser…”. <br>
+Vous surprenez _Patrice_ en train d'allumer des bougies en cercle sur le sol. Il tient sous son _bras_ un jeune homme qui hurle et se débat de toutes ses forces. <br>
+Il le couche par terre, sort une dague de sa poche et lui chuchote à l’oreille : “Ressste tranquille… Tout va bien ssse passser…”. <br>
 Vous connaissez bien Patrice, il ne ferait pas de mal à une mouche. Est-ce un événement de l’expédition dont vous n’avez pas été prévenu ? Les personnes à votre charge commencent à s'inquiéter.
-
-
 
 
 <table>
@@ -1110,11 +1107,9 @@ Celui-ci n’a pas l’air très content d’être dérangé durant sa sieste…
 
 **Le mausolée désolé**
 
-Vous remarquez un petit mausolée pauvre en décorations délabré au loin. Le groupe évoque l’idée de le piller, tous s’imaginant être face au repaire d’un quelconque vampire. <br>
-Cela vous rappelle le bon vieux temps où vous parcouriez le monde avec vos compagnons d’aventure. Vous vous souvenez alors que ce genre de lieu est souvent piégé pour repousser les pillards. <br>
+Vous remarquez un petit mausolée délabré au loin, dans un cimetière. <br>
+Le groupe évoque l’idée de le piller, tous s’imaginant être face au repaire d’un quelconque vampire. Cela vous rappelle le bon vieux temps où vous parcouriez le monde avec vos compagnons d’aventure. Vous vous souvenez alors que ce genre de lieu est souvent piégé pour repousser les pillards. <br>
 Quelqu’un de suffisamment alerte pourrait peut-être progresser dans cet humble tombeau. Ou vaut-il mieux suivre le trajet prévu ? 
-
-
 
 
 <table>
@@ -1166,8 +1161,8 @@ Malgré toute sa bonne volonté, le courageux individu qui a pénétré dans le 
 
 **L'artefact intact**
 
-La salle dans laquelle vous vous engouffrez est spacieuse et très joliment décorée. En son centre se trouve un piédestal sur lequel repose un grand bâton de mage. Il semble fait d’or et est orné de pierres précieuses. <br>
-Le trésor est tentant, mais vous vous demandez si vous êtes prêt à risquer le déclenchement d’un piège pour un artefact de ce type. La compagnie se rapproche lentement du piédestal.
+Vous arrivez en bordure d'un lac embrumé, avec sur la berge un grand belvédère macabre. En son centre se trouve un piédestal sur lequel repose un grand bâton de mage. Il semble fait d’or et est orné de pierres précieuses. <br>
+Le trésor est tentant, mais vous vous demandez si vous êtes prêt à risquer le réveil d'une créature mystique pour un artefact pareil. La compagnie se rapproche lentement du piédestal.
 
 
 <table>
@@ -1192,8 +1187,8 @@ Astromancien._</td>
 > _Si réussite_
 
 Un des membres de votre groupe est Mage. <br>
-Celui-ci se rapproche lentement de l’autel et esquive de justesse un piège arcanique. <br>
-Sa main se rapproche du trésor quand un grand flash lumineux survient. Lorsque le calme revient, vous voyez votre Mage brandir le bâton fièrement. 
+Celui-ci se rapproche lentement de l’autel en psalmodiant, afin de calmer l'éventuel gardien du bâton. Sa main se rapproche du trésor quand un grand flash lumineux survient. <br>
+Lorsque le calme revient, vous voyez votre Mage brandir le bâton fièrement. 
 
 **Un membre Mage remplace son arme par le Bâton de l'Archimage.**
 
@@ -1202,8 +1197,8 @@ Sa main se rapproche du trésor quand un grand flash lumineux survient. Lorsque 
 
 > _Si réussite_
 
-Les membres Roublards ne constituent pas une majorité dans votre groupe. <br> 
-Vous ordonnez à votre troupe d’ignorer l’autel et de continuer l’expédition. Tout le monde vous écoute. Vous sortez de la salle et vous préparez pour la suite.
+Les membres Roublards ne constituent pas une majorité dans votre groupe. <br>
+Vous ordonnez à votre troupe d’ignorer l’autel et de continuer l’expédition. Tout le monde vous écoute. Vous vous éloignez du lac et vous préparez pour la suite.
 
 **Aucun effet.**
 
@@ -1214,7 +1209,7 @@ Vous ordonnez à votre troupe d’ignorer l’autel et de continuer l’expédit
 > _Si échec_
 
 Aucun membre de votre groupe n’est Mage. <br>
-L’un d’entre eux se rapproche cependant de l’autel et déclenche un piège arcanique. Il rebrousse chemin, complètement déboussolé. <br>
+L’un d’entre eux se rapproche cependant de l’autel de manière insouciante. Il ne voit qu'au dernier moment là créature gigantesque sortir du lac. Celle-ci le griffe violemment. Il rebrousse instantanément chemin, en se relevant péniblement. <br>
 Ce bâton restera intact un jour de plus.
 
 **Un membre de l’équipe perd 10% de son END et reçoit _Etourdi 2_.**
@@ -1224,7 +1219,7 @@ Ce bâton restera intact un jour de plus.
 > _Si échec_
 
 Les membres Roublards constituent une majorité dans votre groupe. <br>
-Vous ordonnez à votre troupe d’ignorer l’autel et de continuer l’expédition, mais cela ne plaît pas aux membres les plus avides du groupe qui se lancent ensemble sur l’autel. Vous n’avez pas le temps de les retenir qu’un piège arcanique se déclenche et les blesse. <br>
+Vous ordonnez à votre troupe d’ignorer l’autel et de continuer l’expédition, mais cela ne plaît pas aux membres les plus avides du groupe qui se lancent ensemble sur l’autel. Vous n’avez pas le temps de les retenir qu’une créature gigantesque sort du lac et les griffe. Ils rebroussent chemin, en se relevant péniblement. <br>
 Ce bâton restera intact un jour de plus.
 
 **Tous les membres Roublards de l’équipe perdent 10% de leur END.**
@@ -1287,9 +1282,8 @@ Votre troupe est trop désorganisée et peine à endommager la solide armure du 
 
 **Les rats scélérats**
 
-Les cryptes ne sont pas réputées pour leur hygiène irréprochable, vous le savez. Cependant, vous ne vous attendiez pas à voir débarquer une énorme nuée de rat sales et affamés. <br>
-Vous arrivez à mettre le groupe en sûreté sur une grande tombe. Les rats finiront bien par s’en aller. Seulement, vous préféreriez éviter de rester ici toute la journée.
-
+Les bois hantés ne sont pas réputés pour leur faune accueillante, vous le savez. Cependant, vous ne vous attendiez pas à voir débarquer une énorme nuée de rat sales et affamés. <br>
+Vous arrivez à mettre le groupe en sûreté sur un grand arbre. Les rats finiront bien par s’en aller. Seulement, vous préféreriez éviter de rester ici toute la journée.
 
 
 
@@ -1344,8 +1338,8 @@ Vous et votre équipe n’avez d’autre choix que d’attendre. Les rongeurs fi
 
 **Le désastre des astres**
 
-La caverne que vous traversez est richement décorée d’antiques peintures murales rudimentaires semblant représenter des étoiles, planètes et autres galaxies. <br>
-Il se pourrait qu’elles aient un sens secret mais les tas d’ossements qui jonchent les murs ne vous disent rien qui vaille. Votre groupe est incertain de la marche à suivre.
+Il commence à pleuvoir violemment, et vous décidez de vous abriter dans une caverne. Vous vous rendez compte que cette grotte est richement décorée d’antiques peintures murales rudimentaires semblant représenter des étoiles, planètes et autres galaxies. <br>
+Il se pourrait qu’elles aient un sens secret mais les tas d’ossements qui jonchent les parois ne vous disent rien qui vaille. Votre groupe est incertain de la marche à suivre.
 
 
 
