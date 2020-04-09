@@ -92,11 +92,11 @@ Le capitaine de la garde doit repousser les armées d’un seigneur de guerre. I
 
 ***
 
-### Le Tombour
+### La Ballade Nocturne
 
 ***
 
-Des bruits étranges ont été entendus aux alentours de la crypte. Seuls les aventuriers les plus courageux oseront y enquêter.
+Des bruits étranges ont été entendus aux alentours de la forêt hantée. Seuls les aventuriers les plus courageux oseront y enquêter.
 
 ***
 
@@ -104,7 +104,7 @@ Des pillards ont réveillé une ancienne malédiction qui a réveillé les morts
 
 ***
 
-Le vieux tombeau est envahi de mort-vivants depuis peu. Le roi vous demande de lui rendre sa tranquillité d’antan. 
+Le vieux cimetière est envahi de mort-vivants depuis peu. Le roi vous demande de lui rendre sa tranquillité d’antan. 
 
 ***
 
@@ -116,19 +116,19 @@ Une bande d’occultistes amateurs a lancé un sortilège de nécromancie par m�
 
 ***
 
-Les villageois sont effrayés par de terribles bruits en provenance des vieilles cryptes. Ils ont impérativement besoin de héros pour voir ce qu’il s’y passe et régler le problème.
+Les villageois sont effrayés par de terribles bruits en provenance de cavernes dans les boid. Ils ont impérativement besoin de héros pour voir ce qu’il s’y passe et régler le problème.
 
 ***
 
-Un alignement planétaire imprévu aurait provoqué la résurrection des morts d’un tombeau local. Personne n’est certain de la vérité, menez l’enquête ! 
+Un alignement planétaire imprévu aurait provoqué la résurrection des morts d’un cimetière local. Personne n’est certain de la vérité, menez l’enquête ! 
 
 ***
 
-Les légendes parlent d’un ancien tombeau hanté par ses occupants depuis des siècles. Il serait temps d’en vérifier la véracité.
+Les légendes parlent d’une bâtisse hantée par ses occupants depuis des siècles. Il serait temps d’en vérifier la véracité.
 
 ***
 
-Un ancien tombeau encore intact a récemment été découvert. Il pourrait renfermer d’innombrables trésors.
+Une voix appelle les aventuriers s'approchant trop près du grand lac. Allez enquêter sur cet événement paranormal.
 
 ***
 
