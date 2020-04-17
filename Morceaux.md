@@ -7,6 +7,14 @@ Le joueur a à sa disposition des morceaux innés, disponibles en permanence (ef
 
 Lorsqu'ils sont placés sur la [partition](https://github.com/rambarde/rambarde/wiki/Partition), les morceaux de Tier 1 occupent un slot, tandis que ceux de Tier 2 et 3 occupent deux slots. Chaque morceau ne peut être utilisé qu'une seule fois par tour, à l'exception des morceaux innés de Tier 1 s'ils ont été équipés deux fois (voir paragraphe suivant).
 
+## Affichage
+
+Les compétences et morceaux doivent s'afficher de la façon suivante :
+
+![Double hover](https://i.ibb.co/pd6yB2C/Double-hover.png)
+
+- Une première pop-up pour décrire les effets de la compétence / de morceau. Le nom est inscrit dans une couleur différente, idem pour les statuts (tous de même couleur).
+- Une pop-up supplémentaire par statut. Le nom est inscrit de la même couleur que sur la première pop-up. Chaque pop-up de statut est placée à droite (ou à gauche si plus de place à l'écran) de la pop-up de compétence / morceau. En cas de pop-up multiples, elles sont rangées sur une seule colonne.
 
 ## Morceaux innés
 
