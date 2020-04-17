@@ -5,6 +5,15 @@ Une compétence est une aptitude pouvant être utilisée par un [client](https:/
 
 Il existe également des compétences négatives, les [incompétences](https://github.com/rambarde/rambarde/wiki/Incomp%C3%A9tences).
 
+## Affichage
+
+Les compétences et morceaux doivent s'afficher de la façon suivante :
+
+![Double hover](https://i.ibb.co/pd6yB2C/Double-hover.png)
+
+- Une première pop-up pour décrire les effets de la compétence / de morceau. Le nom est inscrit dans une couleur différente, idem pour les statuts (tous de même couleur).
+- Une pop-up supplémentaire par statut. Le nom est inscrit de la même couleur que sur la première pop-up. Chaque pop-up de statut est placée à droite (ou à gauche si plus de place à l'écran) de la pop-up de compétence / morceau. En cas de pop-up multiples, elles sont rangées sur une seule colonne.
+
 ## Compétences des clients
 
 <table>
