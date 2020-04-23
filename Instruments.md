@@ -126,7 +126,7 @@ _Voir les règles sur l'[inspiration](https://github.com/rambarde/rambarde/wiki/
             <td><b>Transe</b></td>
         </tr>
         <tr>
-            <td>Accords fortifiants</td>
+            <td>Envolée fortifiante</td>
             <td><b>1</b></td>
             <td>Protection ⮝⮝ ; un client</td>
             <td>--------</td>
@@ -142,7 +142,7 @@ _Voir les règles sur l'[inspiration](https://github.com/rambarde/rambarde/wiki/
             <td>Transe</td>
         </tr>
         <tr>
-            <td>Envolée fortifiante</td>
+            <td>Accords fortifiants</td>
             <td><b>2</b></td>
             <td>Protection ⮝⮝ ; tous les clients</td>
             <td>--------</td>
