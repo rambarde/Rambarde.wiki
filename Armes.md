@@ -5,7 +5,7 @@ Les armes sont un type d'équipement attribué aux [clients](https://github.com/
 
 Les armes ont une influence sur les [statistiques](https://github.com/rambarde/rambarde/wiki/Statistiques) des clients. Elles peuvent augmenter l'attaque, la précision, le taux de critique, voire plus. 
 
-**SI ON A LE TEMPS**, certaines armes peuvent avoir des effets passifs ou infliger des [statuts](https://github.com/rambarde/rambarde/wiki/Statuts) aux ennemis attaqués par le client équipé. Dans ce cas le tableau sera mis à jour avec les passifs et des bonus de statistiques différents.
+Certaines armes peuvent avoir des effets passifs ou infliger des [statuts](https://github.com/rambarde/rambarde/wiki/Statuts) aux ennemis attaqués par le client équipé. Dans ce cas le tableau sera mis à jour avec les passifs et des bonus de statistiques différents.
 
 ## Déblocage dans la boutique
 Les armes ont des "tiers", qu'on peut représenter in game par exemple par des étoiles ou par des couleurs de loot. Les tiers définissent quand est-ce qu'ils apparaissent dans la boutique : 
