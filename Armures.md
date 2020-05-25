@@ -5,7 +5,7 @@ Les armures sont un type d'équipement attribué aux [clients](https://github.co
 
 Les armures ont une influence sur les [statistiques](https://github.com/rambarde/rambarde/wiki/Statistiques) des clients. Elles peuvent augmenter l’endurance, la protection, voire plus. 
 
-**SI ON A LE TEMPS**, elles peuvent également offrir une résistance à certains [statuts](https://github.com/rambarde/rambarde/wiki/Statuts), et de manière générale ajouter des effets passifs spécifiques pour chaque armure. Dans ce cas le tableau sera mis à jour avec les passifs et des bonus de statistiques différents.
+Elles peuvent également offrir une résistance à certains [statuts](https://github.com/rambarde/rambarde/wiki/Statuts), et de manière générale ajouter des effets passifs spécifiques pour chaque armure. Dans ce cas le tableau sera mis à jour avec les passifs et des bonus de statistiques différents.
 
 ## Déblocage dans la boutique
 Les armes ont des "tiers", qu'on peut représenter in game par exemple par des étoiles ou par des couleurs de loot. Les tiers définissent quand est-ce qu'ils apparaissent dans la boutique : 
