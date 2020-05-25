@@ -4,4 +4,5 @@ Cassandre, surnommée Kass, est une chasseuse de renom qui a fondé de [La Guild
 
 Elle recrute [Théodore](https://github.com/rambarde/rambarde/wiki/Th%C3%A9odore) au poste de Superviseur pendant un voyage d'affaires à la capitale. 
 
-_A REDIGER J'AI LA FLEMME Kass participe en secret à la ré-invocation de Gora car cela améliore son business (+ de dangers = expéditions plus dangereuses = plus impressionnantes = plus de réputation). Sa cupidité déforme ses idéaux._
+Au fur et à mesure du jeu, de vrais monstres apparaissent dans les expéditions, et le joueur découvre que c'est en réalité Kass qui est derrière tout ça. Elle participe en secret à la ré-invocation de Gora car cela améliore son business. En effet, augmenter le danger des expéditions avec des vrais monstres rend également les expéditions plus impressionnantes pour les clients, ce qui garantit leur satisfaction et la réputation de l'entreprise. Kass est un personnage qui voit ses idéaux déformés par sa cupidité. Théodore doit l'arrêter, pour assurer la sécurité de ce monde de la menace des forces du Mal. Il finira donc par affronter Kass et Gora dans le combat de boss final.
+
